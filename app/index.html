@@ -73,7 +73,7 @@
   .seg2 button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
   /* --- ラテ欄グリッド --- */
   #gridwrap{flex:1;overflow:auto;display:none;background:#fff;-webkit-overflow-scrolling:touch}
-  #gridInner{position:relative}
+  #gridInner{position:relative;width:max-content;min-width:100%}
   #gridHead{display:flex;position:sticky;top:0;z-index:9;background:var(--accent);color:#fff}
   #gridHead .corner{flex:0 0 var(--axisw);position:sticky;left:0;z-index:10;background:var(--accent);font-size:9px;display:flex;align-items:center;justify-content:center}
   #gridHead .hc{flex:0 0 auto;font-size:11px;font-weight:700;padding:5px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:1px solid rgba(255,255,255,.25)}
@@ -105,7 +105,6 @@
   <button class="tab on" data-cat="terrestrial">地デジ</button>
   <button class="tab" data-cat="bs">BS</button>
   <button class="tab" data-cat="cs">CS</button>
-  <button class="tab" data-cat="other">その他</button>
   <button class="tab" data-cat="radio">ラジオ</button>
   <button class="tab" data-cat="talent">タレント</button>
 </nav>
@@ -214,7 +213,9 @@ function renderDates(){
   });
 }
 function visibleChannels(){
-  return curCat==="all" ? channels : channels.filter(c=>c.category===curCat);
+  const base = curCat==="all" ? channels : channels.filter(c=>c.category===curCat);
+  // 全期間で番組が1件も無いチャンネルは出さない（空の列・空のチップを防ぐ）
+  return base.filter(c => (byChannel[c.id] || []).length > 0);
 }
 function renderChannels(){
   const list = visibleChannels();
@@ -388,7 +389,9 @@ function renderKw(){
 /* ---------- タレント ---------- */
 async function loadTalentIndex(){
 if (talentIndex) return talentIndex;
-talentIndex = await (await fetch(DATA+"/talents/index.json")).json();
+const r = await fetch(DATA+"/talents/index.json");
+if (!r.ok) throw new Error("talents index: HTTP "+r.status);
+talentIndex = await r.json();
 return talentIndex;
 }
 async function loadTalentPrograms(tid){
@@ -431,7 +434,9 @@ _talent: p._talentName
 });
 }
 async function renderTalent(){
-const idx = await loadTalentIndex();
+let idx;
+try { idx = await loadTalentIndex(); }
+catch(e){ $("#list").innerHTML = '<p class="meta">タレントデータを読み込めませんでした。データ生成中か取得に失敗しています。時間をおいて開き直してください。</p>'; return; }
 const regs = talentRegs.map(talentEntry).filter(Boolean);
 const q = talentQ.trim();
 let html = `<input class="tsearch" id="t-search" type="search" placeholder="タレント名で絞り込む" value="${q.replace(/"/g,"&quot;")}">`;
