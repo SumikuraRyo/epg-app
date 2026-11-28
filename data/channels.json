@@ -1,0 +1,932 @@
+[
+ {
+  "id": "nhk総合",
+  "name": "NHK総合",
+  "category": "terrestrial"
+ },
+ {
+  "id": "nhkeテレ",
+  "name": "NHK Eテレ",
+  "category": "terrestrial"
+ },
+ {
+  "id": "日本テレビ",
+  "name": "日本テレビ",
+  "category": "terrestrial"
+ },
+ {
+  "id": "テレビ朝日",
+  "name": "テレビ朝日",
+  "category": "terrestrial"
+ },
+ {
+  "id": "tbs",
+  "name": "TBS",
+  "category": "terrestrial"
+ },
+ {
+  "id": "テレビ東京",
+  "name": "テレビ東京",
+  "category": "terrestrial"
+ },
+ {
+  "id": "フジテレビ",
+  "name": "フジテレビ",
+  "category": "terrestrial"
+ },
+ {
+  "id": "tokyomx",
+  "name": "TOKYO MX",
+  "category": "terrestrial"
+ },
+ {
+  "id": "tokyomx2",
+  "name": "TOKYO MX2",
+  "category": "terrestrial"
+ },
+ {
+  "id": "tvk",
+  "name": "tvk",
+  "category": "terrestrial"
+ },
+ {
+  "id": "テレ玉",
+  "name": "テレ玉",
+  "category": "terrestrial"
+ },
+ {
+  "id": "チバテレ",
+  "name": "チバテレ",
+  "category": "terrestrial"
+ },
+ {
+  "id": "放送大学",
+  "name": "放送大学",
+  "category": "terrestrial"
+ },
+ {
+  "id": "tss",
+  "name": "TSS",
+  "category": "terrestrial"
+ },
+ {
+  "id": "nhkbs",
+  "name": "NHK BS",
+  "category": "bs"
+ },
+ {
+  "id": "nhkbsプレミアム",
+  "name": "NHK BSプレミアム",
+  "category": "bs"
+ },
+ {
+  "id": "nhkbs4k",
+  "name": "NHK BS4K",
+  "category": "bs"
+ },
+ {
+  "id": "bs日テレ",
+  "name": "BS日テレ",
+  "category": "bs"
+ },
+ {
+  "id": "bs朝日",
+  "name": "BS朝日",
+  "category": "bs"
+ },
+ {
+  "id": "bs-tbs",
+  "name": "BS-TBS",
+  "category": "bs"
+ },
+ {
+  "id": "bsテレ東",
+  "name": "BSテレ東",
+  "category": "bs"
+ },
+ {
+  "id": "bsフジ",
+  "name": "BSフジ",
+  "category": "bs"
+ },
+ {
+  "id": "bs11",
+  "name": "BS11",
+  "category": "bs"
+ },
+ {
+  "id": "bs12トゥエルビ",
+  "name": "BS12 トゥエルビ",
+  "category": "bs"
+ },
+ {
+  "id": "bs10",
+  "name": "BS10",
+  "category": "bs"
+ },
+ {
+  "id": "bs10スターチャンネル",
+  "name": "BS10スターチャンネル",
+  "category": "bs"
+ },
+ {
+  "id": "bs10プレミアム",
+  "name": "BS10プレミアム",
+  "category": "bs"
+ },
+ {
+  "id": "j:combs",
+  "name": "J:COM BS",
+  "category": "bs"
+ },
+ {
+  "id": "bsよしもと",
+  "name": "BSよしもと",
+  "category": "bs"
+ },
+ {
+  "id": "wowowプライム",
+  "name": "WOWOWプライム",
+  "category": "bs"
+ },
+ {
+  "id": "wowowライブ",
+  "name": "WOWOWライブ",
+  "category": "bs"
+ },
+ {
+  "id": "wowowシネマ",
+  "name": "WOWOWシネマ",
+  "category": "bs"
+ },
+ {
+  "id": "wowowプラス",
+  "name": "WOWOWプラス",
+  "category": "bs"
+ },
+ {
+  "id": "bsアニマックス",
+  "name": "BSアニマックス",
+  "category": "bs"
+ },
+ {
+  "id": "jsports1",
+  "name": "J SPORTS 1",
+  "category": "cs"
+ },
+ {
+  "id": "jsports2",
+  "name": "J SPORTS 2",
+  "category": "cs"
+ },
+ {
+  "id": "jsports3",
+  "name": "J SPORTS 3",
+  "category": "cs"
+ },
+ {
+  "id": "jsports4",
+  "name": "J SPORTS 4",
+  "category": "cs"
+ },
+ {
+  "id": "gaorasports",
+  "name": "GAORA SPORTS",
+  "category": "cs"
+ },
+ {
+  "id": "スカイa",
+  "name": "スカイA",
+  "category": "cs"
+ },
+ {
+  "id": "日テレジータス",
+  "name": "日テレジータス",
+  "category": "cs"
+ },
+ {
+  "id": "ゴルフネットワーク",
+  "name": "ゴルフネットワーク",
+  "category": "cs"
+ },
+ {
+  "id": "スポーツライブ+",
+  "name": "スポーツライブ+",
+  "category": "cs"
+ },
+ {
+  "id": "スポーツライブ+2",
+  "name": "スポーツライブ+2",
+  "category": "cs"
+ },
+ {
+  "id": "fightingtvサムライ",
+  "name": "FIGHTING TV サムライ",
+  "category": "cs"
+ },
+ {
+  "id": "グリーンチャンネル",
+  "name": "グリーンチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "グリーンチャンネル2",
+  "name": "グリーンチャンネル2",
+  "category": "cs"
+ },
+ {
+  "id": "レジャーチャンネル",
+  "name": "レジャーチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "av王",
+  "name": "AV王",
+  "category": "cs"
+ },
+ {
+  "id": "axnミステリー",
+  "name": "AXNミステリー",
+  "category": "cs"
+ },
+ {
+  "id": "bbcニュース",
+  "name": "BBCニュース",
+  "category": "cs"
+ },
+ {
+  "id": "cnnu.s.",
+  "name": "CNN U.S.",
+  "category": "cs"
+ },
+ {
+  "id": "cnnj",
+  "name": "CNNj",
+  "category": "cs"
+ },
+ {
+  "id": "dlife",
+  "name": "Dlife",
+  "category": "cs"
+ },
+ {
+  "id": "fox",
+  "name": "FOX",
+  "category": "cs"
+ },
+ {
+  "id": "j:comチャンネル東京",
+  "name": "J:COMチャンネル東京",
+  "category": "cs"
+ },
+ {
+  "id": "j:comプレミアチャンネル",
+  "name": "J:COMプレミアチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "j:テレ",
+  "name": "J:テレ",
+  "category": "cs"
+ },
+ {
+  "id": "jlc680",
+  "name": "JLC 680",
+  "category": "cs"
+ },
+ {
+  "id": "jlc681",
+  "name": "JLC 681",
+  "category": "cs"
+ },
+ {
+  "id": "jlc682",
+  "name": "JLC 682",
+  "category": "cs"
+ },
+ {
+  "id": "jlc683",
+  "name": "JLC 683",
+  "category": "cs"
+ },
+ {
+  "id": "jlc684",
+  "name": "JLC 684",
+  "category": "cs"
+ },
+ {
+  "id": "kbsworld",
+  "name": "KBS WORLD",
+  "category": "cs"
+ },
+ {
+  "id": "kntv",
+  "name": "KNTV",
+  "category": "cs"
+ },
+ {
+  "id": "lalatv",
+  "name": "LaLa TV",
+  "category": "cs"
+ },
+ {
+  "id": "mondotv",
+  "name": "MONDO TV",
+  "category": "cs"
+ },
+ {
+  "id": "mtv",
+  "name": "MTV",
+  "category": "cs"
+ },
+ {
+  "id": "musicon!tv(エムオン!)",
+  "name": "MUSIC ON! TV（エムオン!）",
+  "category": "cs"
+ },
+ {
+  "id": "mnet",
+  "name": "Mnet",
+  "category": "cs"
+ },
+ {
+  "id": "nhkworldpremium",
+  "name": "NHK World Premium",
+  "category": "cs"
+ },
+ {
+  "id": "nhkワールドjapan",
+  "name": "NHKワールド JAPAN",
+  "category": "cs"
+ },
+ {
+  "id": "qvc",
+  "name": "QVC",
+  "category": "cs"
+ },
+ {
+  "id": "sora―お天気チャンネル―",
+  "name": "SORA―お天気チャンネル―",
+  "category": "cs"
+ },
+ {
+  "id": "speedチャンネル",
+  "name": "SPEEDチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "speedチャンネル690",
+  "name": "SPEEDチャンネル 690",
+  "category": "cs"
+ },
+ {
+  "id": "speedチャンネル691",
+  "name": "SPEEDチャンネル 691",
+  "category": "cs"
+ },
+ {
+  "id": "speedチャンネル692",
+  "name": "SPEEDチャンネル 692",
+  "category": "cs"
+ },
+ {
+  "id": "speedチャンネル693",
+  "name": "SPEEDチャンネル 693",
+  "category": "cs"
+ },
+ {
+  "id": "speedチャンネル694",
+  "name": "SPEEDチャンネル 694",
+  "category": "cs"
+ },
+ {
+  "id": "splash",
+  "name": "Splash",
+  "category": "cs"
+ },
+ {
+  "id": "tbsnews",
+  "name": "TBS NEWS",
+  "category": "cs"
+ },
+ {
+  "id": "tbsチャンネル1",
+  "name": "TBSチャンネル1",
+  "category": "cs"
+ },
+ {
+  "id": "tbsチャンネル2",
+  "name": "TBSチャンネル2",
+  "category": "cs"
+ },
+ {
+  "id": "tv5monde",
+  "name": "TV5MONDE",
+  "category": "cs"
+ },
+ {
+  "id": "venus",
+  "name": "VENUS",
+  "category": "cs"
+ },
+ {
+  "id": "v☆パラダイス",
+  "name": "V☆パラダイス",
+  "category": "cs"
+ },
+ {
+  "id": "zaptv",
+  "name": "Zaptv",
+  "category": "cs"
+ },
+ {
+  "id": "kmpチャンネル",
+  "name": "kmpチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "satonoka4k",
+  "name": "satonoka 4K",
+  "category": "cs"
+ },
+ {
+  "id": "ご案内チャンネル",
+  "name": "ご案内チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "アイドル専門チャンネルpigoo",
+  "name": "アイドル専門チャンネルPigoo",
+  "category": "cs"
+ },
+ {
+  "id": "アクションチャンネル",
+  "name": "アクションチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "アジアドラマチックtv(アジドラ)",
+  "name": "アジアドラマチックTV（アジドラ）",
+  "category": "cs"
+ },
+ {
+  "id": "アニマックス",
+  "name": "アニマックス",
+  "category": "cs"
+ },
+ {
+  "id": "アニマルプラネット",
+  "name": "アニマルプラネット",
+  "category": "cs"
+ },
+ {
+  "id": "アニメシアターx(at-x)",
+  "name": "アニメシアターX（AT-X）",
+  "category": "cs"
+ },
+ {
+  "id": "エキサイティング・グランプリ",
+  "name": "エキサイティング・グランプリ",
+  "category": "cs"
+ },
+ {
+  "id": "エンタ!959",
+  "name": "エンタ!959",
+  "category": "cs"
+ },
+ {
+  "id": "エンタメ~テレ",
+  "name": "エンタメ～テレ",
+  "category": "cs"
+ },
+ {
+  "id": "オンデマンドチャンネル290",
+  "name": "オンデマンドチャンネル290",
+  "category": "cs"
+ },
+ {
+  "id": "オンデマンドチャンネル440",
+  "name": "オンデマンドチャンネル440",
+  "category": "cs"
+ },
+ {
+  "id": "カートゥーンネットワーク",
+  "name": "カートゥーンネットワーク",
+  "category": "cs"
+ },
+ {
+  "id": "キッズステーション",
+  "name": "キッズステーション",
+  "category": "cs"
+ },
+ {
+  "id": "ザ・シネマ",
+  "name": "ザ・シネマ",
+  "category": "cs"
+ },
+ {
+  "id": "ショップチャンネル",
+  "name": "ショップチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ショップチャンネルプラス",
+  "name": "ショップチャンネル プラス",
+  "category": "cs"
+ },
+ {
+  "id": "ジュエリー☆gstv",
+  "name": "ジュエリー☆GSTV",
+  "category": "cs"
+ },
+ {
+  "id": "スカチャン1",
+  "name": "スカチャン1",
+  "category": "cs"
+ },
+ {
+  "id": "スカチャン12",
+  "name": "スカチャン12",
+  "category": "cs"
+ },
+ {
+  "id": "スカチャン5",
+  "name": "スカチャン5",
+  "category": "cs"
+ },
+ {
+  "id": "スカチャン6",
+  "name": "スカチャン6",
+  "category": "cs"
+ },
+ {
+  "id": "スカチャン7",
+  "name": "スカチャン7",
+  "category": "cs"
+ },
+ {
+  "id": "スカパー!プロモ599",
+  "name": "スカパー!プロモ599",
+  "category": "cs"
+ },
+ {
+  "id": "スピードプラスワン695",
+  "name": "スピードプラスワン 695",
+  "category": "cs"
+ },
+ {
+  "id": "スペースシャワーtv",
+  "name": "スペースシャワーTV",
+  "category": "cs"
+ },
+ {
+  "id": "スペースシャワーtvプラス",
+  "name": "スペースシャワーTVプラス",
+  "category": "cs"
+ },
+ {
+  "id": "スーパー!ドラマtv",
+  "name": "スーパー!ドラマTV",
+  "category": "cs"
+ },
+ {
+  "id": "セレクトショッピング",
+  "name": "セレクトショッピング",
+  "category": "cs"
+ },
+ {
+  "id": "タカラヅカ・スカイ・ステージ",
+  "name": "タカラヅカ・スカイ・ステージ",
+  "category": "cs"
+ },
+ {
+  "id": "ダイナマイトtv",
+  "name": "ダイナマイトTV",
+  "category": "cs"
+ },
+ {
+  "id": "ダンスチャンネル",
+  "name": "ダンスチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "チェリーボム",
+  "name": "チェリーボム",
+  "category": "cs"
+ },
+ {
+  "id": "チャンネル銀河",
+  "name": "チャンネル銀河",
+  "category": "cs"
+ },
+ {
+  "id": "テレ朝チャンネル1",
+  "name": "テレ朝チャンネル1",
+  "category": "cs"
+ },
+ {
+  "id": "テレ朝チャンネル2",
+  "name": "テレ朝チャンネル2",
+  "category": "cs"
+ },
+ {
+  "id": "ディスカバリーチャンネル",
+  "name": "ディスカバリーチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ディズニージュニア",
+  "name": "ディズニージュニア",
+  "category": "cs"
+ },
+ {
+  "id": "ディズニー・チャンネル",
+  "name": "ディズニー・チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ナショナルジオグラフィック",
+  "name": "ナショナル ジオグラフィック",
+  "category": "cs"
+ },
+ {
+  "id": "バニラスカイチャンネル",
+  "name": "バニラスカイチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "パチンコ★パチスロtv!",
+  "name": "パチンコ★パチスロTV!",
+  "category": "cs"
+ },
+ {
+  "id": "パチ・スロサイトセブンtv",
+  "name": "パチ・スロ サイトセブンTV",
+  "category": "cs"
+ },
+ {
+  "id": "パラダイステレビ",
+  "name": "パラダイステレビ",
+  "category": "cs"
+ },
+ {
+  "id": "ヒストリーチャンネル",
+  "name": "ヒストリーチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ファミリー劇場",
+  "name": "ファミリー劇場",
+  "category": "cs"
+ },
+ {
+  "id": "フェニックステレビ(鳳凰衛視)",
+  "name": "フェニックステレビ（鳳凰衛視）",
+  "category": "cs"
+ },
+ {
+  "id": "フジテレビnext",
+  "name": "フジテレビNEXT",
+  "category": "cs"
+ },
+ {
+  "id": "フジテレビone",
+  "name": "フジテレビONE",
+  "category": "cs"
+ },
+ {
+  "id": "フジテレビtwo",
+  "name": "フジテレビTWO",
+  "category": "cs"
+ },
+ {
+  "id": "フラミンゴ",
+  "name": "フラミンゴ",
+  "category": "cs"
+ },
+ {
+  "id": "プレイボーイチャンネル",
+  "name": "プレイボーイチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ベターライフチャンネル",
+  "name": "ベターライフチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ホームドラマチャンネル",
+  "name": "ホームドラマチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ミステリーチャンネル",
+  "name": "ミステリーチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "ミッドナイト・ブルー",
+  "name": "ミッドナイト・ブルー",
+  "category": "cs"
+ },
+ {
+  "id": "ミュージック・エア",
+  "name": "ミュージック・エア",
+  "category": "cs"
+ },
+ {
+  "id": "ミュージック・グラフィティtv",
+  "name": "ミュージック・グラフィティTV",
+  "category": "cs"
+ },
+ {
+  "id": "ミュージック・ジャパンtv",
+  "name": "ミュージック・ジャパンTV",
+  "category": "cs"
+ },
+ {
+  "id": "ムービープラス",
+  "name": "ムービープラス",
+  "category": "cs"
+ },
+ {
+  "id": "レインボーチャンネル",
+  "name": "レインボーチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "レッドチェリー",
+  "name": "レッドチェリー",
+  "category": "cs"
+ },
+ {
+  "id": "中国テレビ★大富チャンネル",
+  "name": "中国テレビ★大富チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "刺激ストロングチャンネル",
+  "name": "刺激ストロングチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "南関東地方競馬チャンネル",
+  "name": "南関東地方競馬チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "囲碁・将棋チャンネル",
+  "name": "囲碁・将棋チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "地方競馬ナイン701",
+  "name": "地方競馬ナイン 701",
+  "category": "cs"
+ },
+ {
+  "id": "地方競馬ナイン702",
+  "name": "地方競馬ナイン 702",
+  "category": "cs"
+ },
+ {
+  "id": "地方競馬ナイン703",
+  "name": "地方競馬ナイン 703",
+  "category": "cs"
+ },
+ {
+  "id": "寄席チャンネル",
+  "name": "寄席チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "旅チャンネル",
+  "name": "旅チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "日テレnews24",
+  "name": "日テレNEWS24",
+  "category": "cs"
+ },
+ {
+  "id": "日テレプラス",
+  "name": "日テレプラス",
+  "category": "cs"
+ },
+ {
+  "id": "日本映画+時代劇4k",
+  "name": "日本映画+時代劇 4K",
+  "category": "cs"
+ },
+ {
+  "id": "日本映画専門チャンネル",
+  "name": "日本映画専門チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "日経cnbc",
+  "name": "日経CNBC",
+  "category": "cs"
+ },
+ {
+  "id": "映画・チャンネルneco",
+  "name": "映画・チャンネルNECO",
+  "category": "cs"
+ },
+ {
+  "id": "時代劇専門チャンネル",
+  "name": "時代劇専門チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "東映チャンネル",
+  "name": "東映チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "歌謡ポップスチャンネル",
+  "name": "歌謡ポップスチャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "衛星劇場",
+  "name": "衛星劇場",
+  "category": "cs"
+ },
+ {
+  "id": "釣りビジョン",
+  "name": "釣りビジョン",
+  "category": "cs"
+ },
+ {
+  "id": "鉄道チャンネル",
+  "name": "鉄道チャンネル",
+  "category": "cs"
+ },
+ {
+  "id": "fmヨコハマ",
+  "name": "FMヨコハマ",
+  "category": "radio"
+ },
+ {
+  "id": "ibs茨城放送",
+  "name": "IBS茨城放送",
+  "category": "radio"
+ },
+ {
+  "id": "j-wave",
+  "name": "J-WAVE",
+  "category": "radio"
+ },
+ {
+  "id": "nack5",
+  "name": "NACK5",
+  "category": "radio"
+ },
+ {
+  "id": "tbsラジオ",
+  "name": "TBSラジオ",
+  "category": "radio"
+ },
+ {
+  "id": "tokyofm",
+  "name": "TOKYO FM",
+  "category": "radio"
+ },
+ {
+  "id": "bayfm",
+  "name": "bayfm",
+  "category": "radio"
+ },
+ {
+  "id": "interfm",
+  "name": "interfm",
+  "category": "radio"
+ },
+ {
+  "id": "ニッポン放送",
+  "name": "ニッポン放送",
+  "category": "radio"
+ },
+ {
+  "id": "ラジオnikkei",
+  "name": "ラジオNIKKEI",
+  "category": "radio"
+ },
+ {
+  "id": "ラジオnikkei第2",
+  "name": "ラジオNIKKEI第2",
+  "category": "radio"
+ },
+ {
+  "id": "ラジオ日本",
+  "name": "ラジオ日本",
+  "category": "radio"
+ },
+ {
+  "id": "文化放送",
+  "name": "文化放送",
+  "category": "radio"
+ }
+]

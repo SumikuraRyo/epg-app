@@ -1,0 +1,198 @@
+{
+ "generated_at": "2026-11-28T09:19:33+09:00",
+ "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
+ "channel_count": 173,
+ "channel_by_category": {
+  "terrestrial": 14,
+  "bs": 20,
+  "cs": 139,
+  "other": 0,
+  "radio": 13
+ },
+ "programme_count": 28330,
+ "dates": [
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05"
+ ],
+ "feeds": [
+  {
+   "feed": "epgpw",
+   "channels": 227,
+   "programmes": 37675
+  },
+  {
+   "feed": "japanterebi",
+   "channels": 158,
+   "programmes": 23373
+  }
+ ],
+ "radio": {
+  "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
+  "programme_count": 2888,
+  "by_channel": {
+   "TBSラジオ": 212,
+   "文化放送": 299,
+   "ニッポン放送": 223,
+   "ラジオ日本": 344,
+   "ラジオNIKKEI": 220,
+   "ラジオNIKKEI第2": 74,
+   "interfm": 339,
+   "TOKYO FM": 323,
+   "FMヨコハマ": 200,
+   "bayfm": 253,
+   "NACK5": 207,
+   "IBS茨城放送": 194
+  },
+  "feeds": [
+   {
+    "feed": "radiko:TBS",
+    "channel": "TBSラジオ",
+    "programmes": 371
+   },
+   {
+    "feed": "radiko:QRR",
+    "channel": "文化放送",
+    "programmes": 510
+   },
+   {
+    "feed": "radiko:LFR",
+    "channel": "ニッポン放送",
+    "programmes": 388
+   },
+   {
+    "feed": "radiko:JORF",
+    "channel": "ラジオ日本",
+    "programmes": 587
+   },
+   {
+    "feed": "radiko:RN1",
+    "channel": "ラジオNIKKEI",
+    "programmes": 381
+   },
+   {
+    "feed": "radiko:RN2",
+    "channel": "ラジオNIKKEI第2",
+    "programmes": 125
+   },
+   {
+    "feed": "radiko:INT",
+    "channel": "interfm",
+    "programmes": 592
+   },
+   {
+    "feed": "radiko:FMT",
+    "channel": "TOKYO FM",
+    "programmes": 547
+   },
+   {
+    "feed": "radiko:YFM",
+    "channel": "FMヨコハマ",
+    "programmes": 340
+   },
+   {
+    "feed": "radiko:BAYFM78",
+    "channel": "bayfm",
+    "programmes": 428
+   },
+   {
+    "feed": "radiko:NACK5",
+    "channel": "NACK5",
+    "programmes": 364
+   },
+   {
+    "feed": "radiko:IBS",
+    "channel": "IBS茨城放送",
+    "programmes": 338
+   }
+  ]
+ },
+ "genre": {
+  "total": 28330,
+  "with_category": 4379,
+  "category_rate": 15.5,
+  "with_genre": 19043,
+  "genre_rate": 67.2,
+  "by_source": {
+   "feed": 4379,
+   "title": 6547,
+   "channel": 8117
+  },
+  "by_bucket": {
+   "ニュース／報道": 2454,
+   "スポーツ": 3318,
+   "ドラマ": 1770,
+   "映画": 1092,
+   "アニメ／特撮": 2083,
+   "バラエティ": 670,
+   "音楽": 1287,
+   "ドキュメンタリー／教養": 1704,
+   "情報／ワイドショー": 2991,
+   "趣味／教育": 416,
+   "劇場／公演": 236,
+   "ショッピング": 1022,
+   "その他": 9287
+  },
+  "by_channel_category": {
+   "terrestrial": {
+    "total": 3424,
+    "with_category": 146,
+    "category_rate": 4.3,
+    "with_genre": 737,
+    "genre_rate": 21.5
+   },
+   "bs": {
+    "total": 3510,
+    "with_category": 775,
+    "category_rate": 22.1,
+    "with_genre": 1779,
+    "genre_rate": 50.7
+   },
+   "cs": {
+    "total": 21396,
+    "with_category": 3458,
+    "category_rate": 16.2,
+    "with_genre": 16527,
+    "genre_rate": 77.2
+   }
+  }
+ },
+ "cast": {
+  "total": 31218,
+  "with_cast": 3562,
+  "cast_rate": 11.4,
+  "tv": {
+   "total": 28330,
+   "with_cast": 1365,
+   "cast_rate": 4.8,
+   "by_channel_category": {
+    "terrestrial": {
+     "total": 3424,
+     "with_cast": 20,
+     "cast_rate": 0.6
+    },
+    "bs": {
+     "total": 3510,
+     "with_cast": 48,
+     "cast_rate": 1.4
+    },
+    "cs": {
+     "total": 21396,
+     "with_cast": 1297,
+     "cast_rate": 6.1
+    }
+   }
+  },
+  "radio": {
+   "total": 2888,
+   "with_cast": 2197,
+   "cast_rate": 76.1
+  }
+ }
+}
