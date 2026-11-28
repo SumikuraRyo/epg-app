@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b5fa5">
+<title>マイ番組表（プロトタイプ）</title>
+<style>
+  :root{--accent:#0b5fa5;--now:#e53935;--hit:#fff3a6;--bg:#f6f7f9;--card:#fff;--text:#222;--muted:#777;--border:#dde1e6}
+  @media (prefers-color-scheme:dark){:root{--bg:#14171a;--card:#1e2226;--text:#eee;--muted:#9aa;--border:#333a40;--hit:#5a4d00}}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text)}
+  header{position:sticky;top:0;z-index:20;background:var(--accent);color:#fff;padding:10px 12px}
+  header h1{font-size:17px;margin:0 0 8px}
+  .row{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .row::-webkit-scrollbar{display:none}
+  .pill{flex:0 0 auto;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+  .pill.on{background:#fff;color:var(--accent);font-weight:700}
+  nav.tabs{display:flex;gap:6px;padding:8px 12px 0}
+  .tab{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px 8px 0 0;padding:8px 0;font-size:14px;cursor:pointer}
+  .tab.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+  .toolbar{padding:8px 12px;display:flex;gap:6px}
+  .toolbar input{flex:1;padding:9px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--card);color:var(--text)}
+  #channels{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px;scrollbar-width:none}
+  #channels::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  main{padding:0 12px 90px}
+  .prog{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer}
+  .prog.hit{background:var(--hit)}
+  .prog .t{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .prog .ttl{font-size:15px;font-weight:600;margin:2px 0}
+  .prog .d{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .badge{display:inline-block;font-size:11px;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+  .badge.now{background:var(--now);color:#fff}
+  .badge.cat{background:var(--border);color:var(--text)}
+  .badge.kw{background:#ff9800;color:#fff}
+  #kwbar{padding:0 12px}
+  #kwbar .kw{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:13px;margin:0 4px 6px 0}
+  #kwbar .kw b{color:var(--now)}
+  #kwbar button{margin-left:6px;border:none;background:none;color:var(--muted);cursor:pointer}
+  dialog{border:none;border-radius:14px;max-width:min(92vw,560px);width:92vw;padding:20px;background:var(--card);color:var(--text)}
+  dialog::backdrop{background:rgba(0,0,0,.5)}
+  .line-btn{display:block;text-align:center;background:#06c755;color:#fff;font-weight:700;border-radius:10px;padding:13px;margin-top:14px;text-decoration:none;font-size:16px}
+  .share-btn{display:block;width:100%;text-align:center;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:11px;margin-top:8px;font-size:14px;cursor:pointer}
+  .meta{font-size:12px;color:var(--muted)}
+  #status{padding:6px 12px;font-size:12px;color:var(--muted)}
+  .tsearch{width:100%;padding:9px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--card);color:var(--text);margin:8px 0}
+  .tchip{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 10px;font-size:13px;margin:0 4px 6px 0}
+  .tchip button{margin-left:6px;border:none;background:none;color:#fff;cursor:pointer}
+  .tbtn{border:1px solid var(--accent);background:var(--card);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;white-space:nowrap}
+  .tbtn.on{background:var(--accent);color:#fff}
+  .trow{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer}
+  .trow .nm{font-size:15px;font-weight:600}
+  .trow .sub{font-size:12px;color:var(--muted)}
+  .badge.talent{background:var(--accent);color:#fff}
+  .seg{display:flex;gap:6px;margin:8px 0}
+  .seg button{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:8px 0;font-size:14px;cursor:pointer}
+  .seg button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <h1>マイ番組表 <span style="font-size:11px;opacity:.8">プロトタイプ / 広告なし</span></h1>
+  <div class="row" id="dates"></div>
+</header>
+<nav class="tabs" id="tabs">
+  <button class="tab on" data-cat="all">すべて</button>
+  <button class="tab" data-cat="terrestrial">地デジ</button>
+  <button class="tab" data-cat="bs">BS</button>
+  <button class="tab" data-cat="cs">CS</button>
+  <button class="tab" data-cat="other">その他</button>
+  <button class="tab" data-cat="radio">ラジオ</button>
+  <button class="tab" data-cat="talent">タレント</button>
+</nav>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="番組名・出演者・キーワードで検索（表示中の日）">
+</div>
+<div id="kwbar"></div>
+<div id="channels"></div>
+<div id="status"></div>
+<main id="list"></main>
+
+<dialog id="detail">
+  <div id="detail-body"></div>
+  <a class="line-btn" id="line-btn" href="#" target="_blank" rel="noopener">LINEで録画予約する</a>
+  <button class="share-btn" id="share-btn">共有（LINEなどを選ぶ）</button>
+  <button class="share-btn" id="close-btn">閉じる</button>
+</dialog>
+
+<script>
+const DATA = "../data";
+let channels = [], chMap = {}, index = null;
+let curDate = null, curCat = "all", curChannel = null, dayPrograms = [];
+let keywords = JSON.parse(localStorage.getItem("epg-keywords") || "[]");
+// タレント機能（bangumi.org タレントページ由来。data/talents/ はタレントタブを開いたときに遅延ロード）
+let talentIndex = null, talentCache = {};
+let talentRegs = JSON.parse(localStorage.getItem("epg-talents") || "[]");
+let talentView = "list"; // "list" | "mine" | タレントID
+let talentQ = "";
+
+const $ = s => document.querySelector(s);
+const fmtT = iso => iso ? iso.slice(11,16) : "";
+const nowJST = () => new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Tokyo"}));
+const isoOf = d => d.toISOString().slice(0,10);
+function todayStr(){ const n = nowJST(); return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0"); }
+function isNow(p){ const n = nowJST(); const cur = n.getHours()*60+n.getMinutes();
+  if (curDate !== todayStr()) return false;
+  const [sh,sm] = [ +p.start.slice(11,13), +p.start.slice(14,16) ];
+  const [eh,em] = p.stop ? [ +p.stop.slice(11,13), +p.stop.slice(14,16) ] : [sh, sm+30];
+  return cur >= sh*60+sm && cur < eh*60+em; }
+function hitKw(p){ return keywords.filter(k => (p.title+" "+(p.desc||"")).includes(k)); }
+
+async function load(){
+  index = await (await fetch(DATA+"/index.json")).json();
+  channels = await (await fetch(DATA+"/channels.json")).json();
+  channels.forEach(c => chMap[c.id]=c);
+  curDate = index.dates.includes(todayStr()) ? todayStr() : index.dates[index.dates.length-1];
+  renderDates(); renderChannels();
+  const firstTerr = channels.find(c=>c.category==="terrestrial");
+  curChannel = firstTerr ? firstTerr.id : (channels[0] && channels[0].id);
+  await loadDate(curDate);
+}
+async function loadDate(d){
+  curDate = d;
+  $("#status").textContent = "読み込み中…";
+  dayPrograms = await (await fetch(DATA+"/programs/"+d+".json")).json();
+  $("#status").textContent = d+" の番組 "+dayPrograms.length.toLocaleString()+"件 / 全"+channels.length+"ch";
+  renderDates(); renderKw(); render();
+}
+function renderDates(){
+  $("#dates").innerHTML = index.dates.map(d=>{
+    const dt = new Date(d+"T00:00:00+09:00");
+    const label = (dt.getMonth()+1)+"/"+dt.getDate()+"("+"日月火水木金土"[dt.getDay()]+")";
+    return `<button class="pill ${d===curDate?'on':''}" data-date="${d}">${d===todayStr()?'今日 ':''}${label}</button>`;
+  }).join("");
+  document.querySelectorAll("#dates .pill").forEach(b=>b.onclick=()=>loadDate(b.dataset.date));
+}
+function visibleChannels(){
+  return curCat==="all" ? channels : channels.filter(c=>c.category===curCat);
+}
+function renderChannels(){
+  const list = visibleChannels();
+  if (curChannel && !list.some(c=>c.id===curChannel)) curChannel = list.length?list[0].id:null;
+  $("#channels").innerHTML = list.map(c=>`<button class="chip ${c.id===curChannel?'on':''}" data-ch="${c.id}">${c.name}</button>`).join("");
+  document.querySelectorAll("#channels .chip").forEach(b=>b.onclick=()=>{curChannel=b.dataset.ch; $("#search").value=""; renderChannels(); render();});
+}
+function progCard(p, showCh){
+  const hits = hitKw(p);
+  return `<article class="prog ${hits.length?'hit':''}" data-i="${p._i}">
+    <div class="t">${fmtT(p.start)}–${fmtT(p.stop)}${showCh?" / "+(chMap[p.channel]?.name||""):""}${isNow(p)?'<span class="badge now">放送中</span>':''}${p.category?`<span class="badge cat">${p.category}</span>`:''}${hits.map(k=>`<span class="badge kw">${k}</span>`).join("")}</div>
+    <div class="ttl">${p.title}</div>
+    ${p.desc?`<div class="d">${p.desc}</div>`:""}
+  </article>`;
+}
+async function loadTalentIndex(){
+  if (talentIndex) return talentIndex;
+  talentIndex = await (await fetch(DATA+"/talents/index.json")).json();
+  return talentIndex;
+}
+async function loadTalentPrograms(tid){
+  if (talentCache[tid]) return talentCache[tid];
+  const d = await (await fetch(DATA+"/talents/"+tid+".json")).json();
+  talentCache[tid] = d;
+  return d;
+}
+function talentEntry(tid){ return (talentIndex.talents||[]).find(t=>String(t.talent_id)===String(tid)); }
+function talentIsFuture(p){
+  // 今後の番組のみ（当日分は現在時刻以降の開始時刻）
+  const n = nowJST();
+  const today = todayStr();
+  if (p.date > today) return true;
+  if (p.date < today) return false;
+  const [h,m] = p.start.split(":").map(Number);
+  return h*60+m >= n.getHours()*60+n.getMinutes();
+}
+
+function talentProgCard(p, talentName){
+  const dt = new Date(p.date+"T00:00:00+09:00");
+  const label = (dt.getMonth()+1)+"/"+dt.getDate()+"("+"日月火水木金土"[dt.getDay()]+")";
+  return `<article class="prog" data-talent="${p._tid}" data-pi="${p._pi}">
+    <div class="t">${label} ${p.start}${p.medium==="radio"?" / ラジオ":""} / ${p.channel}${p.genre?`<span class="badge cat">${p.genre}</span>`:''}<span class="badge talent">${talentName}</span></div>
+    <div class="ttl">${p.title}</div>
+  </article>`;
+}
+function bindTalentCards(items){
+  document.querySelectorAll("#list .prog").forEach(el=>el.onclick=()=>{
+    const p = items[+el.dataset.pi];
+    openDetail({
+      title: p.title,
+      start: p.date+"T"+p.start+":00+09:00",
+      stop: null,
+      desc: "",
+      channel: p.channel,
+      category: p.genre || "",
+      medium: p.medium,
+      _talent: p._talentName
+    });
+  });
+}
+async function renderTalent(){
+  const idx = await loadTalentIndex();
+  const regs = talentRegs.map(talentEntry).filter(Boolean);
+  const q = talentQ.trim();
+  let html = `<input class="tsearch" id="t-search" type="search" placeholder="タレント名で絞り込む" value="${q.replace(/"/g,"&quot;")}">`;
+  if (regs.length){
+    html += `<div>${regs.map(t=>`<span class="tchip">${t.name}<button data-unreg="${t.talent_id}">✕</button></span>`).join("")}</div>`;
+    html += `<div class="seg"><button data-tv="list" class="${talentView==="list"?"on":""}">タレント一覧</button><button data-tv="mine" class="${talentView==="mine"?"on":""}">推しの番組</button></div>`;
+  }
+  if (talentView === "mine" && regs.length){
+    // 登録タレント全員の今後の番組を日時順にマージ（同一タレントの同一枠の重複は除去）
+    let items = [];
+    for (const t of regs){
+      const d = await loadTalentPrograms(t.talent_id);
+      (d.programs||[]).forEach(p=>{ if (talentIsFuture(p)) items.push({...p, _tid: t.talent_id, _talentName: t.name}); });
+    }
+    const seen = new Set();
+    items = items.filter(p=>{ const k = p._tid+"|"+p.date+"|"+p.start+"|"+p.title; if (seen.has(k)) return false; seen.add(k); return true; });
+    items.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+    items.forEach((p,i)=>p._pi=i);
+    html += items.length
+      ? `<p class="meta">推しの番組: ${items.length}件（${regs.map(t=>t.name).join("・")}）</p>` + items.map(p=>talentProgCard(p, p._talentName)).join("")
+      : '<p class="meta">登録したタレントの今後の番組はありません</p>';
+    $("#list").innerHTML = html;
+    bindTalentCards(items);
+  } else if (talentView !== "list" && talentView !== "mine"){
+    // タレント名タップ：その人だけの番組一覧
+    const t = talentEntry(talentView);
+    if (!t){ talentView = "list"; renderTalent(); return; }
+    const d = await loadTalentPrograms(t.talent_id);
+    let items = (d.programs||[]).filter(talentIsFuture).map(p=>({...p, _tid: t.talent_id, _talentName: t.name}));
+    items.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+    items.forEach((p,i)=>p._pi=i);
+    html += `<p class="meta"><b>${t.name}</b>${t.group?"（"+t.group+"）":""} の出演番組: ${items.length}件</p>` +
+      `<p><button class="tbtn" data-back="1">← タレント一覧に戻る</button></p>` +
+      (items.length ? items.map(p=>talentProgCard(p, t.name)).join("") : '<p class="meta">直近の出演予定なし</p>');
+    $("#list").innerHTML = html;
+    bindTalentCards(items);
+  } else {
+    const list = (idx.talents||[]).filter(t=>!q || (t.name+t.reading+(t.group||"")).includes(q));
+    html += `<p class="meta">収録タレント ${idx.talent_count||list.length}名（出演番組は bangumi.org タレントページ由来・1日1回更新）</p>` +
+      list.map(t=>{
+        const on = talentRegs.includes(String(t.talent_id));
+        const n = (t.program_count ?? (t.tv_count||0)+(t.radio_count||0));
+        return `<div class="trow" data-tid="${t.talent_id}">
+          <div><div class="nm">${t.name}</div><div class="sub">${t.group||""} ${n? "・番組"+n+"件" : "・直近の出演予定なし"}</div></div>
+          <button class="tbtn ${on?"on":""}" data-reg="${t.talent_id}">${on?"登録済み":"登録"}</button>
+        </div>`;
+      }).join("") || '<p class="meta">該当するタレントがありません</p>';
+    $("#list").innerHTML = html;
+  }
+  // イベント再バインド
+  const ts = $("#t-search");
+  if (ts) ts.oninput = ()=>{ talentQ = ts.value; const pos = ts.selectionStart; renderTalent().then(()=>{ const n2 = $("#t-search"); if (n2){ n2.focus(); n2.setSelectionRange(pos,pos); } }); };
+  document.querySelectorAll("#list [data-unreg]").forEach(b=>b.onclick=()=>{
+    talentRegs = talentRegs.filter(id=>id!==b.dataset.unreg);
+    localStorage.setItem("epg-talents", JSON.stringify(talentRegs));
+    if (!talentRegs.length) talentView = "list";
+    renderTalent();
+  });
+  document.querySelectorAll("#list [data-tv]").forEach(b=>b.onclick=()=>{ talentView = b.dataset.tv; renderTalent(); });
+  document.querySelectorAll("#list [data-back]").forEach(b=>b.onclick=()=>{ talentView = "list"; renderTalent(); });
+  document.querySelectorAll("#list [data-reg]").forEach(b=>b.onclick=e=>{
+    e.stopPropagation();
+    const id = b.dataset.reg;
+    talentRegs = talentRegs.includes(id) ? talentRegs.filter(x=>x!==id) : [...talentRegs, id];
+    localStorage.setItem("epg-talents", JSON.stringify(talentRegs));
+    renderTalent();
+  });
+  document.querySelectorAll("#list .trow").forEach(r=>r.onclick=()=>{ talentView = r.dataset.tid; renderTalent(); });
+}
+function render(){
+  if (curCat === "talent"){ renderTalent(); return; }
+  const q = $("#search").value.trim();
+  let items;
+  if (q){
+    items = dayPrograms.filter(p => (p.title+" "+(p.desc||"")).includes(q));
+    $("#list").innerHTML = `<p class="meta">「${q}」の検索結果: ${items.length}件（${curDate}）</p>` +
+      items.slice(0,300).map((p,i)=>{p._i=dayPrograms.indexOf(p); return progCard(p,true);}).join("");
+  } else {
+    items = dayPrograms.filter(p=>p.channel===curChannel);
+    $("#list").innerHTML = items.map(p=>{p._i=dayPrograms.indexOf(p); return progCard(p,false);}).join("") ||
+      '<p class="meta">このチャンネルの番組がありません</p>';
+    const nowEl = document.querySelector(".prog .badge.now");
+    if (nowEl) setTimeout(()=>nowEl.closest(".prog").scrollIntoView({block:"center"}), 60);
+  }
+  document.querySelectorAll(".prog").forEach(el=>el.onclick=()=>openDetail(dayPrograms[+el.dataset.i]));
+}
+function renderKw(){
+  const counts = {};
+  keywords.forEach(k=>counts[k]=dayPrograms.filter(p=>(p.title+" "+(p.desc||"")).includes(k)).length);
+  $("#kwbar").innerHTML =
+    keywords.map(k=>`<span class="kw">★${k} <b>${counts[k]}件</b><button data-kw="${k}">✕</button></span>`).join("") +
+    `<span class="kw"><input id="kw-in" placeholder="＋キーワード登録" style="border:none;background:none;color:inherit;font-size:13px;width:110px"></span>`;
+  document.querySelectorAll("#kwbar button").forEach(b=>b.onclick=()=>{
+    keywords = keywords.filter(k=>k!==b.dataset.kw);
+    localStorage.setItem("epg-keywords", JSON.stringify(keywords)); renderKw(); render();
+  });
+  const inp = $("#kw-in");
+  inp.onkeydown = e=>{ if(e.key==="Enter" && inp.value.trim()){
+    keywords.push(inp.value.trim()); localStorage.setItem("epg-keywords", JSON.stringify(keywords)); renderKw(); render(); }};
+}
+function mainTitle(t){
+  // REGZAのLINEボットは主タイトルのみで検索する。サブタイトル付き全文だと「見つかりません」になる（2026-11-28 実機検証）
+  let s = String(t||"").replace(/\[[^\]]*\]/g,"").replace(/【[^】]*】/g,"").trim();
+  const head = s.split(/[\s　▽▼◆●]/)[0];
+  return head && head.length>=2 ? head : s;
+}
+function reserveText(p){
+  const d = new Date(p.start.slice(0,10)+"T00:00:00+09:00");
+  return `${d.getMonth()+1}/${d.getDate()}の${mainTitle(p.title)}を予約`;
+}
+function openDetail(p){
+  if(!p) return;
+  const ch = chMap[p.channel];
+  const isRadio = p.medium === "radio" || !!(ch && ch.category === "radio"); // ラジオはREGZAのLINE録画予約の対象外
+  const chName = ch ? ch.name : (typeof p.channel === "string" ? p.channel : "");
+  $("#detail-body").innerHTML = `
+    <div class="meta">${chName} / ${p.start.slice(0,10)} ${fmtT(p.start)}${p.stop ? "–"+fmtT(p.stop) : ""}${p.category?" / "+p.category:""}${p._talent ? " / 出演: "+p._talent : ""}</div>
+    <h2 style="font-size:19px;margin:8px 0">${p.title}</h2>
+    <p style="font-size:14px;line-height:1.7">${p.desc||"（番組概要はありません）"}</p>
+    ${isRadio ? "" : `
+    <p class="meta">録画予約は REGZA「LINEから録画予約」へ渡します。送信後に候補から「録画予約する」をタップしてください（予約先は通常録画用USB HDD）。</p>
+    <p class="meta">送信文面：<b>${reserveText(p)}</b>（ボットは主タイトルのみで検索するため、サブタイトルは送りません）</p>`}`;
+  $("#line-btn").style.display = isRadio ? "none" : "";
+  $("#share-btn").style.display = isRadio ? "none" : "";
+  const text = reserveText(p);
+  $("#line-btn").href = "https://line.me/R/msg/text/?" + encodeURIComponent(text);
+  $("#share-btn").onclick = async ()=>{ if (navigator.share) { try{ await navigator.share({text}); }catch(e){} } else { location.href = $("#line-btn").href; } };
+  $("#detail").showModal();
+}
+$("#close-btn").onclick = ()=>$("#detail").close();
+$("#search").addEventListener("input", render);
+document.querySelectorAll("#tabs .tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll("#tabs .tab").forEach(x=>x.classList.remove("on"));
+  t.classList.add("on"); curCat=t.dataset.cat;
+  const talentMode = curCat === "talent";
+  document.querySelector(".toolbar").style.display = talentMode ? "none" : "";
+  $("#channels").style.display = talentMode ? "none" : "";
+  $("#kwbar").style.display = talentMode ? "none" : "";
+  $("#status").style.display = talentMode ? "none" : "";
+  if (talentMode){ talentView = "list"; render(); }
+  else { renderChannels(); render(); }
+});
+load().catch(e=>{ $("#status").textContent = "データ読み込みに失敗しました。ローカルサーバー経由で開いてください（README参照）。"+e; });
+</script>
+</body>
+</html>
