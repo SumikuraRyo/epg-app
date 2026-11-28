@@ -318,6 +318,10 @@ ID_OVERRIDES = {
     ("epgpw", "365997"): "TBS NEWS",      # 表示名「TBS」。番組が TBS NEWS と完全一致
     ("epgpw", "365933"): "BS10",          # 表示名「スターチャ」。番組が BS10 と一致
     ("epgpw", "369865"): "AXNミステリー",   # 表示名「ミステリ」。番組一致率32%（次点4%）
+    ("epgpw", "366008"): "ラジオNIKKEI第2",  # 表示名「ラジオNIKKE」。366007（第1）と
+                                             # 同名のためIDで振り分ける。番組が
+                                             # radiko RN2 と 54/54 完全一致で実証
+
 }
 
 # 並び順（地デジ=関東の標準順、BS=放送順の通例、
@@ -899,6 +903,22 @@ def main():
     radio_ids = {cid for cid, c in merged_channels.items() if c["category"] == "radio"}
     tv_records = [rec for rec in merged_programmes.values()
                   if rec["channel"] not in radio_ids]
+    # テレビフィード（epg.pw）にも一部のラジオ局の番組が含まれる。
+    # radiko は日本国外IPからは取得できない（GitHub Actions が該当）ため、
+    # フィード由来のラジオ番組も土台として保持し、radiko が取れた局は
+    # radiko 側（情報が詳しい）で上書きする。
+    feed_radio = {}
+    for rec in merged_programmes.values():
+        if rec["channel"] in radio_ids:
+            feed_radio[(rec["channel"], rec["start"])] = rec
+    for rec in feed_radio.values():
+        if rec.get("category"):
+            rec["genre"] = genre_bucket(rec["category"])
+            rec["genre_source"] = "feed"
+        else:
+            rec["genre"] = "その他"
+            rec["genre_source"] = ""
+        rec["cast"] = extract_cast(rec.get("desc"))
 
     # ジャンル（色分け用バケット）を付与する
     channel_name_by_id = {cid: c["name"] for cid, c in merged_channels.items()}
@@ -920,6 +940,7 @@ def main():
     # テレビ側の集計（programme_count 等）には含めない。
     radio_by_channel = Counter()
     radio_feed_stats = []
+    radio_final = dict(feed_radio)  # (channel, start) -> rec。radiko が上書きする
     for rid, cname in RADIKO_STATIONS:
         cid = register_channel(cname)
         path = os.path.join(CACHE, f"radiko_{rid}.xml")
@@ -962,10 +983,12 @@ def main():
             # ラジオは parse_radiko が desc 末尾に「出演：pfm」を付けており、
             # テレビと同じ抽出器で cast 化できる
             rec["cast"] = extract_cast(rec["desc"])
-            d = rec["start"][:10]
-            if d in by_date:
-                by_date[d].append(rec)
-                radio_by_channel[cname] += 1
+            radio_final[(cid, rec["start"])] = rec
+    for rec in radio_final.values():
+        d = rec["start"][:10]
+        if d in by_date:
+            by_date[d].append(rec)
+            radio_by_channel[channel_name_by_id[rec["channel"]]] += 1
     for d in dates:
         by_date[d].sort(key=lambda r: (r["start"], r["channel"]))
     radio_programme_count = sum(radio_by_channel.values())
