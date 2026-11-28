@@ -116,7 +116,7 @@ def parse_programs(programs_html):
         # 属性を個別に読む（ラジオは href が data-content の後ろに来る）
         for a in re.finditer(r"<a\b([^>]*)>(.*?)</a>", chunk, re.S):
             attrs, inner = a.groups()
-            hm = re.search(r'href="/(?:tv|radio)_events/[^"]+"', attrs)
+            hm = re.search(r'href="(/(?:tv|radio)_events/[^"]+)"', attrs)
             dm = re.search(r'data-content="([^"]*)"', attrs)
             if not hm or not dm:
                 continue  # 広告枠など番組でない li を除外
