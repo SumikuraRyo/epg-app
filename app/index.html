@@ -4,46 +4,61 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b5fa5">
-<title>マイ番組表（プロトタイプ）</title>
+<title>マイ番組表</title>
 <style>
-  :root{--accent:#0b5fa5;--now:#e53935;--hit:#fff3a6;--bg:#f6f7f9;--card:#fff;--text:#222;--muted:#777;--border:#dde1e6}
+  :root{--accent:#0b5fa5;--now:#e53935;--hit:#fff3a6;--bg:#f6f7f9;--card:#fff;--text:#222;--muted:#777;--border:#dde1e6;--axisw:40px}
   @media (prefers-color-scheme:dark){:root{--bg:#14171a;--card:#1e2226;--text:#eee;--muted:#9aa;--border:#333a40;--hit:#5a4d00}}
-  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text)}
-  header{position:sticky;top:0;z-index:20;background:var(--accent);color:#fff;padding:10px 12px}
-  header h1{font-size:17px;margin:0 0 8px}
-  .row{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+  header{background:var(--accent);color:#fff;padding:6px 10px 7px}
+  header h1{font-size:15px;margin:0 0 5px}
+  header h1 span{font-size:10px;opacity:.8}
+  .row{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none}
   .row::-webkit-scrollbar{display:none}
-  .pill{flex:0 0 auto;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+  .pill{flex:0 0 auto;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;border-radius:999px;padding:4px 10px;font-size:12px;cursor:pointer}
   .pill.on{background:#fff;color:var(--accent);font-weight:700}
-  nav.tabs{display:flex;gap:6px;padding:8px 12px 0}
-  .tab{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px 8px 0 0;padding:8px 0;font-size:14px;cursor:pointer}
+  nav.tabs{display:flex;gap:4px;padding:6px 8px 0}
+  .tab{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:7px 7px 0 0;padding:6px 0;font-size:13px;cursor:pointer}
   .tab.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
-  .toolbar{padding:8px 12px;display:flex;gap:6px}
-  .toolbar input{flex:1;padding:9px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--card);color:var(--text)}
-  #channels{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px;scrollbar-width:none}
+  .toolbar{padding:6px 8px 2px;display:flex;gap:5px}
+  .toolbar input{flex:1;padding:8px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:var(--card);color:var(--text);min-width:0}
+  .toolbar button{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:8px 12px;font-size:14px;cursor:pointer}
+  #kwbar{padding:2px 8px 0}
+  #kwbar .kw{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:3px 9px;font-size:12px;margin:0 4px 5px 0}
+  #kwbar .kw b{color:var(--now)}
+  #kwbar button{margin-left:5px;border:none;background:none;color:var(--muted);cursor:pointer}
+  .subbar{display:flex;gap:5px;align-items:center;padding:5px 8px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--card);overflow-x:auto;scrollbar-width:none}
+  .subbar::-webkit-scrollbar{display:none}
+  .subbar .seg{display:flex;gap:4px;flex:0 0 auto}
+  .subbar .seg button{border:1px solid var(--border);background:var(--bg);color:var(--text);border-radius:7px;padding:5px 9px;font-size:12px;cursor:pointer;white-space:nowrap}
+  .subbar .seg button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+  .subbar select{flex:0 0 auto;padding:5px;border:1px solid var(--border);border-radius:7px;font-size:12px;background:var(--bg);color:var(--text);max-width:38vw}
+  .subbar .nowbtn{flex:0 0 auto;border:1px solid var(--now);color:var(--now);background:var(--card);border-radius:7px;padding:5px 9px;font-size:12px;cursor:pointer;white-space:nowrap}
+  #legend{display:flex;gap:8px;overflow-x:auto;padding:4px 8px;font-size:10px;color:var(--muted);scrollbar-width:none;background:var(--card);border-bottom:1px solid var(--border)}
+  #legend::-webkit-scrollbar{display:none}
+  #legend .li{flex:0 0 auto;display:flex;align-items:center;gap:3px}
+  #legend .sw{width:10px;height:10px;border-radius:2px;border:1px solid rgba(0,0,0,.15)}
+  #status{padding:4px 10px;font-size:11px;color:var(--muted)}
+  #channels{display:flex;gap:5px;overflow-x:auto;padding:0 8px 6px;scrollbar-width:none}
   #channels::-webkit-scrollbar{display:none}
-  .chip{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .chip{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:5px 11px;font-size:12px;cursor:pointer;max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-  main{padding:0 12px 90px}
-  .prog{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer}
+  main{flex:1;overflow-y:auto;padding:2px 10px 70px;display:none}
+  .prog{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:9px 11px;margin:7px 0;cursor:pointer}
   .prog.hit{background:var(--hit)}
-  .prog .t{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-  .prog .ttl{font-size:15px;font-weight:600;margin:2px 0}
-  .prog .d{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .badge{display:inline-block;font-size:11px;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+  .prog .t{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .prog .ttl{font-size:14px;font-weight:600;margin:2px 0}
+  .prog .d{font-size:11px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .badge{display:inline-block;font-size:10px;border-radius:4px;padding:1px 5px;margin-left:5px;vertical-align:middle}
   .badge.now{background:var(--now);color:#fff}
   .badge.cat{background:var(--border);color:var(--text)}
   .badge.kw{background:#ff9800;color:#fff}
-  #kwbar{padding:0 12px}
-  #kwbar .kw{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:13px;margin:0 4px 6px 0}
-  #kwbar .kw b{color:var(--now)}
-  #kwbar button{margin-left:6px;border:none;background:none;color:var(--muted);cursor:pointer}
   dialog{border:none;border-radius:14px;max-width:min(92vw,560px);width:92vw;padding:20px;background:var(--card);color:var(--text)}
   dialog::backdrop{background:rgba(0,0,0,.5)}
   .line-btn{display:block;text-align:center;background:#06c755;color:#fff;font-weight:700;border-radius:10px;padding:13px;margin-top:14px;text-decoration:none;font-size:16px}
   .share-btn{display:block;width:100%;text-align:center;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:11px;margin-top:8px;font-size:14px;cursor:pointer}
   .meta{font-size:12px;color:var(--muted)}
-  #status{padding:6px 12px;font-size:12px;color:var(--muted)}
   .tsearch{width:100%;padding:9px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--card);color:var(--text);margin:8px 0}
   .tchip{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 10px;font-size:13px;margin:0 4px 6px 0}
   .tchip button{margin-left:6px;border:none;background:none;color:#fff;cursor:pointer}
@@ -53,31 +68,73 @@
   .trow .nm{font-size:15px;font-weight:600}
   .trow .sub{font-size:12px;color:var(--muted)}
   .badge.talent{background:var(--accent);color:#fff}
-  .seg{display:flex;gap:6px;margin:8px 0}
-  .seg button{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:8px 0;font-size:14px;cursor:pointer}
-  .seg button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+  .seg2{display:flex;gap:6px;margin:8px 0}
+  .seg2 button{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:8px 0;font-size:14px;cursor:pointer}
+  .seg2 button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+  /* --- ラテ欄グリッド --- */
+  #gridwrap{flex:1;overflow:auto;display:none;background:#fff;-webkit-overflow-scrolling:touch}
+  #gridInner{position:relative}
+  #gridHead{display:flex;position:sticky;top:0;z-index:9;background:var(--accent);color:#fff}
+  #gridHead .corner{flex:0 0 var(--axisw);position:sticky;left:0;z-index:10;background:var(--accent);font-size:9px;display:flex;align-items:center;justify-content:center}
+  #gridHead .hc{flex:0 0 auto;font-size:11px;font-weight:700;padding:5px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:1px solid rgba(255,255,255,.25)}
+  #gridBody{display:flex;align-items:flex-start}
+  #axis{flex:0 0 var(--axisw);position:sticky;left:0;z-index:6;background:#f0f2f5}
+  #axis .hl{position:absolute;right:3px;transform:translateY(-50%);font-size:10px;color:#666;font-variant-numeric:tabular-nums}
+  #axis .dl{position:absolute;left:0;right:0;text-align:center;font-size:9px;font-weight:700;color:var(--accent)}
+  #cols{position:relative;flex:0 0 auto;background:#fff}
+  #cols .hline{position:absolute;left:0;right:0;height:1px;background:#e3e7ec}
+  #cols .dline{position:absolute;left:0;right:0;height:2px;background:#b9c6d4}
+  #cols .nowline{position:absolute;left:0;right:0;height:2px;background:var(--now);z-index:4}
+  .gcol{position:absolute;top:0;border-left:1px solid #e3e7ec}
+  .gp{position:absolute;left:1px;right:1px;border-radius:3px;padding:2px 3px;font-size:10px;line-height:1.25;color:#222;overflow:hidden;cursor:pointer;border:1px solid rgba(0,0,0,.08);content-visibility:auto}
+  .gp .gt{font-weight:700;font-size:9px;color:#555;font-variant-numeric:tabular-nums}
+  .gp.kw{box-shadow:inset 0 0 0 2px #ff9800}
+  .gp.onair{box-shadow:inset 0 0 0 2px var(--now)}
+  body.wide .gp{font-size:12px}
+  body.wide .gp .gt{font-size:10px}
+  .spin{display:inline-block;animation:rot 1s linear infinite}
+  @keyframes rot{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
 <header>
-  <h1>マイ番組表 <span style="font-size:11px;opacity:.8">プロトタイプ / 広告なし</span></h1>
+  <h1>マイ番組表 <span>広告なし</span></h1>
   <div class="row" id="dates"></div>
 </header>
 <nav class="tabs" id="tabs">
-  <button class="tab on" data-cat="all">すべて</button>
-  <button class="tab" data-cat="terrestrial">地デジ</button>
+  <button class="tab" data-cat="all">すべて</button>
+  <button class="tab on" data-cat="terrestrial">地デジ</button>
   <button class="tab" data-cat="bs">BS</button>
   <button class="tab" data-cat="cs">CS</button>
   <button class="tab" data-cat="other">その他</button>
   <button class="tab" data-cat="radio">ラジオ</button>
   <button class="tab" data-cat="talent">タレント</button>
 </nav>
-<div class="toolbar">
-  <input id="search" type="search" placeholder="番組名・出演者・キーワードで検索（表示中の日）">
+<div class="toolbar" id="toolbar">
+  <input id="search" type="search" placeholder="番組名・出演者・キーワードで検索（今後1週間）">
+  <button id="search-btn">検索</button>
 </div>
 <div id="kwbar"></div>
-<div id="channels"></div>
+<div class="subbar" id="subbar">
+  <div class="seg" id="viewseg">
+    <button data-view="grid" class="on">番組表</button>
+    <button data-view="list">リスト</button>
+  </div>
+  <div class="seg" id="sizeseg">
+    <button data-size="std" class="on">標準</button>
+    <button data-size="wide">拡大</button>
+  </div>
+  <select id="chjump" title="チャンネルへ移動"></select>
+  <select id="hourjump" title="時刻へ移動"></select>
+  <button class="nowbtn" id="nowbtn">現在時刻</button>
+</div>
+<div id="legend"></div>
 <div id="status"></div>
+<div id="channels"></div>
+<div id="gridwrap"><div id="gridInner">
+  <div id="gridHead"></div>
+  <div id="gridBody"><div id="axis"></div><div id="cols"></div></div>
+</div></div>
 <main id="list"></main>
 
 <dialog id="detail">
@@ -90,8 +147,11 @@
 <script>
 let DATA = "./data"; // 公開サイトでは index.html と data/ が同階層。ローカル（/app/ 配下）では probeData() が ../data に切り替える
 let channels = [], chMap = {}, index = null;
-let curDate = null, curCat = "all", curChannel = null, dayPrograms = [];
+let curDate = null, curCat = "terrestrial", curChannel = null, dayPrograms = [], allPrograms = [], byChannel = {};
 let keywords = JSON.parse(localStorage.getItem("epg-keywords") || "[]");
+let viewMode = "grid"; // "grid" | "list"
+let sizeMode = "std";  // "std" | "wide"
+let searchResults = null; // null=通常表示 / 配列=検索結果表示中
 // タレント機能（bangumi.org タレントページ由来。data/talents/ はタレントタブを開いたときに遅延ロード）
 let talentIndex = null, talentCache = {};
 let talentRegs = JSON.parse(localStorage.getItem("epg-talents") || "[]");
@@ -101,14 +161,13 @@ let talentQ = "";
 const $ = s => document.querySelector(s);
 const fmtT = iso => iso ? iso.slice(11,16) : "";
 const nowJST = () => new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Tokyo"}));
-const isoOf = d => d.toISOString().slice(0,10);
 function todayStr(){ const n = nowJST(); return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0"); }
-function isNow(p){ const n = nowJST(); const cur = n.getHours()*60+n.getMinutes();
-  if (curDate !== todayStr()) return false;
-  const [sh,sm] = [ +p.start.slice(11,13), +p.start.slice(14,16) ];
-  const [eh,em] = p.stop ? [ +p.stop.slice(11,13), +p.stop.slice(14,16) ] : [sh, sm+30];
-  return cur >= sh*60+sm && cur < eh*60+em; }
-function hitKw(p){ return keywords.filter(k => (p.title+" "+(p.desc||"")).includes(k)); }
+function isNowP(p){
+  const n = nowJST();
+  const cur = n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0")+"T"+String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0");
+  return p.start <= cur && cur < (p.stop || p.start);
+}
+function hitKw(p){ return keywords.filter(k => (p.title+" "+(p.desc||"")+" "+(p.cast||"")).includes(k)); }
 
 async function probeData(){
   // data/index.json が実際に読める方を DATA とする（公開レイアウト優先）
@@ -123,17 +182,23 @@ async function load(){
   channels = await (await fetch(DATA+"/channels.json")).json();
   channels.forEach(c => chMap[c.id]=c);
   curDate = index.dates.includes(todayStr()) ? todayStr() : index.dates[index.dates.length-1];
-  renderDates(); renderChannels();
+  $("#status").textContent = "番組データを読み込み中…";
+  // 全日分を読み込む（ラテ欄は日を跨いでスクロールするため）
+  const per = await Promise.all(index.dates.map(async d => {
+    try { return await (await fetch(DATA+"/programs/"+d+".json")).json(); } catch(e) { return []; }
+  }));
+  allPrograms = per.flat();
+  allPrograms.forEach((p,i)=>p._i=i);
+  byChannel = {};
+  allPrograms.forEach(p=>{ (byChannel[p.channel] = byChannel[p.channel] || []).push(p); });
+  Object.values(byChannel).forEach(a=>a.sort((x,y)=>x.start.localeCompare(y.start)));
+  dayPrograms = allPrograms.filter(p=>p.start.slice(0,10)===curDate);
   const firstTerr = channels.find(c=>c.category==="terrestrial");
   curChannel = firstTerr ? firstTerr.id : (channels[0] && channels[0].id);
-  await loadDate(curDate);
-}
-async function loadDate(d){
-  curDate = d;
-  $("#status").textContent = "読み込み中…";
-  dayPrograms = await (await fetch(DATA+"/programs/"+d+".json")).json();
-  $("#status").textContent = d+" の番組 "+dayPrograms.length.toLocaleString()+"件 / 全"+channels.length+"ch";
-  renderDates(); renderKw(); render();
+  renderDates(); renderLegend(); renderChannels(); buildJumpMenus(); renderKw();
+  $("#status").textContent = "全"+channels.length+"ch / 番組 "+allPrograms.length.toLocaleString()+"件（"+index.dates[0]+" 〜 "+index.dates[index.dates.length-1]+"）";
+  render();
+  if (viewMode === "grid") setTimeout(scrollToNow, 350);
 }
 function renderDates(){
   $("#dates").innerHTML = index.dates.map(d=>{
@@ -141,7 +206,13 @@ function renderDates(){
     const label = (dt.getMonth()+1)+"/"+dt.getDate()+"("+"日月火水木金土"[dt.getDay()]+")";
     return `<button class="pill ${d===curDate?'on':''}" data-date="${d}">${d===todayStr()?'今日 ':''}${label}</button>`;
   }).join("");
-  document.querySelectorAll("#dates .pill").forEach(b=>b.onclick=()=>loadDate(b.dataset.date));
+  document.querySelectorAll("#dates .pill").forEach(b=>b.onclick=()=>{
+    curDate = b.dataset.date;
+    dayPrograms = allPrograms.filter(p=>p.start.slice(0,10)===curDate);
+    renderDates(); renderKw();
+    if (curCat === "talent") return;
+    if (viewMode === "grid") scrollToDate(curDate); else render();
+  });
 }
 function visibleChannels(){
   return curCat==="all" ? channels : channels.filter(c=>c.category===curCat);
@@ -150,206 +221,360 @@ function renderChannels(){
   const list = visibleChannels();
   if (curChannel && !list.some(c=>c.id===curChannel)) curChannel = list.length?list[0].id:null;
   $("#channels").innerHTML = list.map(c=>`<button class="chip ${c.id===curChannel?'on':''}" data-ch="${c.id}">${c.name}</button>`).join("");
-  document.querySelectorAll("#channels .chip").forEach(b=>b.onclick=()=>{curChannel=b.dataset.ch; $("#search").value=""; renderChannels(); render();});
+  document.querySelectorAll("#channels .chip").forEach(b=>b.onclick=()=>{curChannel=b.dataset.ch; renderChannels(); render();});
 }
+
+/* ---------- ジャンル色 ---------- */
+const GENRE_COLORS = {
+  "ニュース／報道":"#dbeafe","スポーツ":"#dcfce7","ドラマ":"#fce7f3","映画":"#ede9fe",
+  "アニメ／特撮":"#fef9c3","バラエティ":"#ffedd5","音楽":"#e0e7ff","ドキュメンタリー／教養":"#ccfbf1",
+  "情報／ワイドショー":"#ffe4e6","趣味／教育":"#ecfccb","劇場／公演":"#fae8ff","ショッピング":"#e5e7eb","その他":"#f3f4f6"
+};
+function genreBg(p){
+  const c = GENRE_COLORS[p.genre] || GENRE_COLORS["その他"];
+  // フィード由来（feed）は通常色、推定（title/channel/なし）は薄くする
+  return p.genre_source === "feed" ? c : c + "80";
+}
+function renderLegend(){
+  $("#legend").innerHTML = Object.entries(GENRE_COLORS).map(([g,c])=>`<span class="li"><span class="sw" style="background:${c}"></span>${g}</span>`).join("")
+    + `<span class="li">※薄い色は推定ジャンル</span>`;
+}
+
+/* ---------- ラテ欄グリッド ---------- */
+const DAY_START = 5; // 放送日は5時始まり
+function pxPerMin(){ return sizeMode === "wide" ? 2.4 : 1.5; }
+function colW(){ return sizeMode === "wide" ? 150 : 96; }
+function rangeStart(){
+  const d0 = index.dates[0];
+  return new Date(d0+"T00:00:00+09:00").getTime() + DAY_START*3600*1000;
+}
+function progTop(p){ return (new Date(p.start.replace(" ","T")+"+09:00").getTime() - rangeStart()) / 60000; }
+function progDur(p){
+  if (!p.stop) return 30;
+  return Math.max(5, (new Date(p.stop.replace(" ","T")+"+09:00").getTime() - new Date(p.start.replace(" ","T")+"+09:00").getTime()) / 60000);
+}
+function renderGrid(){
+  const list = visibleChannels();
+  const ppm = pxPerMin(), w = colW();
+  const totalMin = index.dates.length * 24 * 60;
+  const totalH = Math.round(totalMin * ppm);
+  const head = $("#gridHead");
+  head.innerHTML = `<div class="corner">時刻</div>` + list.map(c=>`<div class="hc" style="width:${w}px">${c.name}</div>`).join("");
+  // 時刻軸
+  let ax = "";
+  for (let d = 0; d < index.dates.length; d++){
+    const dt = new Date(index.dates[d]+"T00:00:00+09:00");
+    ax += `<div class="dl" style="top:${Math.round(d*1440*ppm)+2}px">${dt.getMonth()+1}/${dt.getDate()}</div>`;
+    for (let h = 0; h < 24; h++){
+      const hh = (DAY_START + h) % 24;
+      ax += `<div class="hl" style="top:${Math.round((d*1440 + h*60)*ppm)}px">${hh}</div>`;
+    }
+  }
+  const axis = $("#axis");
+  axis.style.height = totalH+"px";
+  axis.innerHTML = ax;
+  // 本体（横線＋局カラム＋番組）
+  let html = "";
+  for (let d = 0; d < index.dates.length; d++){
+    html += `<div class="dline" style="top:${Math.round(d*1440*ppm)}px"></div>`;
+    for (let h = 1; h < 24; h++) html += `<div class="hline" style="top:${Math.round((d*1440 + h*60)*ppm)}px"></div>`;
+  }
+  const n = nowJST();
+  const nowMin = (n.getTime() - rangeStart()) / 60000;
+  if (nowMin >= 0 && nowMin <= totalMin) html += `<div class="nowline" style="top:${Math.round(nowMin*ppm)}px"></div>`;
+  list.forEach((c, ci) => {
+    const progs = byChannel[c.id] || [];
+    let cells = "";
+    for (const p of progs){
+      const top = progTop(p);
+      if (top < 0 || top >= totalMin) continue;
+      const hgt = Math.max(14, Math.round(progDur(p)*ppm) - 2);
+      const kw = hitKw(p).length ? " kw" : "";
+      const on = isNowP(p) ? " onair" : "";
+      cells += `<div class="gp${kw}${on}" data-i="${p._i}" style="top:${Math.round(top*ppm)}px;height:${hgt}px;background:${genreBg(p)}"><span class="gt">${fmtT(p.start)}</span> ${p.title}</div>`;
+    }
+    html += `<div class="gcol" style="left:${ci*w}px;width:${w}px;height:${totalH}px">${cells}</div>`;
+  });
+  const cols = $("#cols");
+  cols.style.width = (list.length * w) + "px";
+  cols.style.height = totalH + "px";
+  cols.innerHTML = html;
+  cols.querySelectorAll(".gp").forEach(el=>el.onclick=()=>openDetail(allPrograms[+el.dataset.i]));
+}
+function scrollToDate(d){
+  const idx = index.dates.indexOf(d);
+  if (idx < 0) return;
+  $("#gridwrap").scrollTop = Math.round(idx * 1440 * pxPerMin()) - 4;
+}
+function scrollToNow(){
+  const n = nowJST();
+  const nowMin = (n.getTime() - rangeStart()) / 60000;
+  if (nowMin < 0) return;
+  $("#gridwrap").scrollTop = Math.max(0, Math.round(nowMin * pxPerMin()) - 240);
+}
+function buildJumpMenus(){
+  const list = visibleChannels();
+  $("#chjump").innerHTML = `<option value="">局ジャンプ</option>` + list.map((c,i)=>`<option value="${i}">${c.name}</option>`).join("");
+  $("#hourjump").innerHTML = `<option value="">時刻</option>` + Array.from({length:24},(_,h)=>`<option value="${h}">${(DAY_START+h)%24}時</option>`).join("");
+}
+
+/* ---------- リスト表示・検索 ---------- */
 function progCard(p, showCh){
   const hits = hitKw(p);
   return `<article class="prog ${hits.length?'hit':''}" data-i="${p._i}">
-    <div class="t">${fmtT(p.start)}–${fmtT(p.stop)}${showCh?" / "+(chMap[p.channel]?.name||""):""}${isNow(p)?'<span class="badge now">放送中</span>':''}${p.category?`<span class="badge cat">${p.category}</span>`:''}${hits.map(k=>`<span class="badge kw">${k}</span>`).join("")}</div>
+    <div class="t">${p.start.slice(5,10)} ${fmtT(p.start)}–${fmtT(p.stop)}${showCh?" / "+(chMap[p.channel]?.name||""):""}${isNowP(p)?'<span class="badge now">放送中</span>':''}${p.genre?`<span class="badge cat">${p.genre}</span>`:''}${hits.map(k=>`<span class="badge kw">${k}</span>`).join("")}</div>
     <div class="ttl">${p.title}</div>
     ${p.desc?`<div class="d">${p.desc}</div>`:""}
   </article>`;
 }
-async function loadTalentIndex(){
-  if (talentIndex) return talentIndex;
-  talentIndex = await (await fetch(DATA+"/talents/index.json")).json();
-  return talentIndex;
+function renderList(){
+  let items = dayPrograms.filter(p=>p.channel===curChannel);
+  $("#list").innerHTML = items.map(p=>progCard(p,false)).join("") || '<p class="meta">このチャンネルの番組がありません</p>';
+  document.querySelectorAll("#list .prog").forEach(el=>el.onclick=()=>openDetail(allPrograms[+el.dataset.i]));
+  const nowEl = document.querySelector("#list .prog .badge.now");
+  if (nowEl) setTimeout(()=>nowEl.closest(".prog").scrollIntoView({block:"center"}), 60);
 }
-async function loadTalentPrograms(tid){
-  if (talentCache[tid]) return talentCache[tid];
-  const d = await (await fetch(DATA+"/talents/"+tid+".json")).json();
-  talentCache[tid] = d;
-  return d;
+function renderSearch(){
+  const items = searchResults;
+  $("#list").innerHTML = `<p class="meta">検索結果: ${items.length}件（今後1週間・全チャンネル）</p>` +
+    items.slice(0,300).map(p=>progCard(p,true)).join("");
+  document.querySelectorAll("#list .prog").forEach(el=>el.onclick=()=>openDetail(allPrograms[+el.dataset.i]));
 }
-function talentEntry(tid){ return (talentIndex.talents||[]).find(t=>String(t.talent_id)===String(tid)); }
-function talentIsFuture(p){
-  // 今後の番組のみ（当日分は現在時刻以降の開始時刻）
-  const n = nowJST();
-  const today = todayStr();
-  if (p.date > today) return true;
-  if (p.date < today) return false;
-  const [h,m] = p.start.split(":").map(Number);
-  return h*60+m >= n.getHours()*60+n.getMinutes();
-}
-
-function talentProgCard(p, talentName){
-  const dt = new Date(p.date+"T00:00:00+09:00");
-  const label = (dt.getMonth()+1)+"/"+dt.getDate()+"("+"日月火水木金土"[dt.getDay()]+")";
-  return `<article class="prog" data-talent="${p._tid}" data-pi="${p._pi}">
-    <div class="t">${label} ${p.start}${p.medium==="radio"?" / ラジオ":""} / ${p.channel}${p.genre?`<span class="badge cat">${p.genre}</span>`:''}<span class="badge talent">${talentName}</span></div>
-    <div class="ttl">${p.title}</div>
-  </article>`;
-}
-function bindTalentCards(items){
-  document.querySelectorAll("#list .prog").forEach(el=>el.onclick=()=>{
-    const p = items[+el.dataset.pi];
-    openDetail({
-      title: p.title,
-      start: p.date+"T"+p.start+":00+09:00",
-      stop: null,
-      desc: "",
-      channel: p.channel,
-      category: p.genre || "",
-      medium: p.medium,
-      _talent: p._talentName
-    });
+async function doSearch(){
+  const q = $("#search").value.trim();
+  if (!q){ searchResults = null; render(); return; }
+  $("#status").innerHTML = `<span class="spin">𖦹</span> 検索中…`;
+  await new Promise(r=>setTimeout(r, 30)); // 検索中表示を描画してから実行
+  const t = todayStr();
+  const limit = new Date(new Date(t+"T00:00:00+09:00").getTime() + 7*24*3600*1000);
+  const limitStr = limit.getFullYear()+"-"+String(limit.getMonth()+1).padStart(2,"0")+"-"+String(limit.getDate()).padStart(2,"0");
+  searchResults = allPrograms.filter(p => {
+    const d = p.start.slice(0,10);
+    return d >= t && d <= limitStr && (p.title+" "+(p.desc||"")+" "+(p.cast||"")).includes(q);
   });
-}
-async function renderTalent(){
-  const idx = await loadTalentIndex();
-  const regs = talentRegs.map(talentEntry).filter(Boolean);
-  const q = talentQ.trim();
-  let html = `<input class="tsearch" id="t-search" type="search" placeholder="タレント名で絞り込む" value="${q.replace(/"/g,"&quot;")}">`;
-  if (regs.length){
-    html += `<div>${regs.map(t=>`<span class="tchip">${t.name}<button data-unreg="${t.talent_id}">✕</button></span>`).join("")}</div>`;
-    html += `<div class="seg"><button data-tv="list" class="${talentView==="list"?"on":""}">タレント一覧</button><button data-tv="mine" class="${talentView==="mine"?"on":""}">推しの番組</button></div>`;
-  }
-  if (talentView === "mine" && regs.length){
-    // 登録タレント全員の今後の番組を日時順にマージ（同一タレントの同一枠の重複は除去）
-    let items = [];
-    for (const t of regs){
-      const d = await loadTalentPrograms(t.talent_id);
-      (d.programs||[]).forEach(p=>{ if (talentIsFuture(p)) items.push({...p, _tid: t.talent_id, _talentName: t.name}); });
-    }
-    const seen = new Set();
-    items = items.filter(p=>{ const k = p._tid+"|"+p.date+"|"+p.start+"|"+p.title; if (seen.has(k)) return false; seen.add(k); return true; });
-    items.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
-    items.forEach((p,i)=>p._pi=i);
-    html += items.length
-      ? `<p class="meta">推しの番組: ${items.length}件（${regs.map(t=>t.name).join("・")}）</p>` + items.map(p=>talentProgCard(p, p._talentName)).join("")
-      : '<p class="meta">登録したタレントの今後の番組はありません</p>';
-    $("#list").innerHTML = html;
-    bindTalentCards(items);
-  } else if (talentView !== "list" && talentView !== "mine"){
-    // タレント名タップ：その人だけの番組一覧
-    const t = talentEntry(talentView);
-    if (!t){ talentView = "list"; renderTalent(); return; }
-    const d = await loadTalentPrograms(t.talent_id);
-    let items = (d.programs||[]).filter(talentIsFuture).map(p=>({...p, _tid: t.talent_id, _talentName: t.name}));
-    items.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
-    items.forEach((p,i)=>p._pi=i);
-    html += `<p class="meta"><b>${t.name}</b>${t.group?"（"+t.group+"）":""} の出演番組: ${items.length}件</p>` +
-      `<p><button class="tbtn" data-back="1">← タレント一覧に戻る</button></p>` +
-      (items.length ? items.map(p=>talentProgCard(p, t.name)).join("") : '<p class="meta">直近の出演予定なし</p>');
-    $("#list").innerHTML = html;
-    bindTalentCards(items);
-  } else {
-    const list = (idx.talents||[]).filter(t=>!q || (t.name+t.reading+(t.group||"")).includes(q));
-    html += `<p class="meta">収録タレント ${idx.talent_count||list.length}名（出演番組は bangumi.org タレントページ由来・1日1回更新）</p>` +
-      list.map(t=>{
-        const on = talentRegs.includes(String(t.talent_id));
-        const n = (t.program_count ?? (t.tv_count||0)+(t.radio_count||0));
-        return `<div class="trow" data-tid="${t.talent_id}">
-          <div><div class="nm">${t.name}</div><div class="sub">${t.group||""} ${n? "・番組"+n+"件" : "・直近の出演予定なし"}</div></div>
-          <button class="tbtn ${on?"on":""}" data-reg="${t.talent_id}">${on?"登録済み":"登録"}</button>
-        </div>`;
-      }).join("") || '<p class="meta">該当するタレントがありません</p>';
-    $("#list").innerHTML = html;
-  }
-  // イベント再バインド
-  const ts = $("#t-search");
-  if (ts) ts.oninput = ()=>{ talentQ = ts.value; const pos = ts.selectionStart; renderTalent().then(()=>{ const n2 = $("#t-search"); if (n2){ n2.focus(); n2.setSelectionRange(pos,pos); } }); };
-  document.querySelectorAll("#list [data-unreg]").forEach(b=>b.onclick=()=>{
-    talentRegs = talentRegs.filter(id=>id!==b.dataset.unreg);
-    localStorage.setItem("epg-talents", JSON.stringify(talentRegs));
-    if (!talentRegs.length) talentView = "list";
-    renderTalent();
-  });
-  document.querySelectorAll("#list [data-tv]").forEach(b=>b.onclick=()=>{ talentView = b.dataset.tv; renderTalent(); });
-  document.querySelectorAll("#list [data-back]").forEach(b=>b.onclick=()=>{ talentView = "list"; renderTalent(); });
-  document.querySelectorAll("#list [data-reg]").forEach(b=>b.onclick=e=>{
-    e.stopPropagation();
-    const id = b.dataset.reg;
-    talentRegs = talentRegs.includes(id) ? talentRegs.filter(x=>x!==id) : [...talentRegs, id];
-    localStorage.setItem("epg-talents", JSON.stringify(talentRegs));
-    renderTalent();
-  });
-  document.querySelectorAll("#list .trow").forEach(r=>r.onclick=()=>{ talentView = r.dataset.tid; renderTalent(); });
+  $("#status").textContent = "全"+channels.length+"ch / 番組 "+allPrograms.length.toLocaleString()+"件";
+  render();
 }
 function render(){
-  if (curCat === "talent"){ renderTalent(); return; }
-  const q = $("#search").value.trim();
-  let items;
-  if (q){
-    items = dayPrograms.filter(p => (p.title+" "+(p.desc||"")).includes(q));
-    $("#list").innerHTML = `<p class="meta">「${q}」の検索結果: ${items.length}件（${curDate}）</p>` +
-      items.slice(0,300).map((p,i)=>{p._i=dayPrograms.indexOf(p); return progCard(p,true);}).join("");
+  const talentMode = curCat === "talent";
+  $("#toolbar").style.display = talentMode ? "none" : "";
+  $("#subbar").style.display = talentMode ? "none" : "";
+  $("#legend").style.display = (!talentMode && viewMode === "grid" && !searchResults) ? "" : "none";
+  $("#channels").style.display = (!talentMode && viewMode === "list" && !searchResults) ? "" : "none";
+  $("#kwbar").style.display = talentMode ? "none" : "";
+  if (talentMode){ $("#gridwrap").style.display = "none"; $("#list").style.display = ""; renderTalent(); return; }
+  if (searchResults){ $("#gridwrap").style.display = "none"; $("#list").style.display = ""; renderSearch(); return; }
+  if (viewMode === "grid"){
+    $("#gridwrap").style.display = ""; $("#list").style.display = "none";
+    renderGrid();
   } else {
-    items = dayPrograms.filter(p=>p.channel===curChannel);
-    $("#list").innerHTML = items.map(p=>{p._i=dayPrograms.indexOf(p); return progCard(p,false);}).join("") ||
-      '<p class="meta">このチャンネルの番組がありません</p>';
-    const nowEl = document.querySelector(".prog .badge.now");
-    if (nowEl) setTimeout(()=>nowEl.closest(".prog").scrollIntoView({block:"center"}), 60);
+    $("#gridwrap").style.display = "none"; $("#list").style.display = "";
+    renderList();
   }
-  document.querySelectorAll(".prog").forEach(el=>el.onclick=()=>openDetail(dayPrograms[+el.dataset.i]));
 }
 function renderKw(){
   const counts = {};
-  keywords.forEach(k=>counts[k]=dayPrograms.filter(p=>(p.title+" "+(p.desc||"")).includes(k)).length);
+  keywords.forEach(k=>counts[k]=dayPrograms.filter(p=>(p.title+" "+(p.desc||"")+" "+(p.cast||"")).includes(k)).length);
   $("#kwbar").innerHTML =
     keywords.map(k=>`<span class="kw">★${k} <b>${counts[k]}件</b><button data-kw="${k}">✕</button></span>`).join("") +
-    `<span class="kw"><input id="kw-in" placeholder="＋キーワード登録" style="border:none;background:none;color:inherit;font-size:13px;width:110px"></span>`;
+    `<span class="kw"><input id="kw-in" placeholder="＋キーワード登録" style="border:none;background:none;color:inherit;font-size:12px;width:104px"></span>`;
   document.querySelectorAll("#kwbar button").forEach(b=>b.onclick=()=>{
     keywords = keywords.filter(k=>k!==b.dataset.kw);
     localStorage.setItem("epg-keywords", JSON.stringify(keywords)); renderKw(); render();
   });
   const inp = $("#kw-in");
-  inp.onkeydown = e=>{ if(e.key==="Enter" && inp.value.trim()){
+  if (inp) inp.onkeydown = e=>{ if(e.key==="Enter" && inp.value.trim()){
     keywords.push(inp.value.trim()); localStorage.setItem("epg-keywords", JSON.stringify(keywords)); renderKw(); render(); }};
 }
+
+/* ---------- タレント ---------- */
+async function loadTalentIndex(){
+if (talentIndex) return talentIndex;
+talentIndex = await (await fetch(DATA+"/talents/index.json")).json();
+return talentIndex;
+}
+async function loadTalentPrograms(tid){
+if (talentCache[tid]) return talentCache[tid];
+const d = await (await fetch(DATA+"/talents/"+tid+".json")).json();
+talentCache[tid] = d;
+return d;
+}
+function talentEntry(tid){ return (talentIndex.talents||[]).find(t=>String(t.talent_id)===String(tid));}
+function talentIsFuture(p){
+const n = nowJST();
+const today = todayStr();
+if (p.date > today) return true;
+if (p.date < today) return false;
+const [h,m] = p.start.split(":").map(Number);
+return h*60+m >= n.getHours()*60+n.getMinutes();
+}
+function talentProgCard(p, talentName){
+const dt = new Date(p.date+"T00:00:00+09:00");
+const label = (dt.getMonth()+1)+"/"+dt.getDate()+"("+"日月火水木金土"[dt.getDay()]+")";
+return `<article class="prog" data-talent="${p._tid}" data-pi="${p._pi}">
+<div class="t">${label} ${p.start}${p.medium==="radio"?" / ラジオ":""} / ${p.channel}${p.genre?`<span class="badge cat">${p.genre}</span>`:''}<span class="badge talent">${talentName}</span></div>
+<div class="ttl">${p.title}</div>
+</article>`;
+}
+function bindTalentCards(items){
+document.querySelectorAll("#list .prog").forEach(el=>el.onclick=()=>{
+const p = items[+el.dataset.pi];
+openDetail({
+title: p.title,
+start: p.date+"T"+p.start+":00+09:00",
+stop: null,
+desc: "",
+channel: p.channel,
+category: p.genre || "",
+genre: p.genre || "",
+medium: p.medium,
+_talent: p._talentName
+});
+});
+}
+async function renderTalent(){
+const idx = await loadTalentIndex();
+const regs = talentRegs.map(talentEntry).filter(Boolean);
+const q = talentQ.trim();
+let html = `<input class="tsearch" id="t-search" type="search" placeholder="タレント名で絞り込む" value="${q.replace(/"/g,"&quot;")}">`;
+if (regs.length){
+html += `<div>${regs.map(t=>`<span class="tchip">${t.name}<button data-unreg="${t.talent_id}">✕</button></span>`).join("")}</div>`;
+html += `<div class="seg2"><button data-tv="list" class="${talentView==="list"?"on":""}">タレント一覧</button><button data-tv="mine" class="${talentView==="mine"?"on":""}">推しの番組</button></div>`;
+}
+if (talentView === "mine" && regs.length){
+let items = [];
+for (const t of regs){
+const d = await loadTalentPrograms(t.talent_id);
+(d.programs||[]).forEach(p=>{ if (talentIsFuture(p)) items.push({...p, _tid: t.talent_id, _talentName: t.name});});
+}
+const seen = new Set();
+items = items.filter(p=>{ const k = p._tid+"|"+p.date+"|"+p.start+"|"+p.title; if (seen.has(k)) return false; seen.add(k); return true;});
+items.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+items.forEach((p,i)=>p._pi=i);
+html += items.length
+? `<p class="meta">推しの番組: ${items.length}件（${regs.map(t=>t.name).join("・")}）</p>` + items.map(p=>talentProgCard(p, p._talentName)).join("")
+: '<p class="meta">登録したタレントの今後の番組はありません</p>';
+$("#list").innerHTML = html;
+bindTalentCards(items);
+} else if (talentView!== "list" && talentView!== "mine"){
+const t = talentEntry(talentView);
+if (!t){ talentView = "list"; renderTalent(); return;}
+const d = await loadTalentPrograms(t.talent_id);
+let items = (d.programs||[]).filter(talentIsFuture).map(p=>({...p, _tid: t.talent_id, _talentName: t.name}));
+items.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+items.forEach((p,i)=>p._pi=i);
+html += `<p class="meta"><b>${t.name}</b>${t.group?"（"+t.group+"）":""} の出演番組: ${items.length}件</p>` +
+`<p><button class="tbtn" data-back="1">← タレント一覧に戻る</button></p>` +
+(items.length? items.map(p=>talentProgCard(p, t.name)).join(""): '<p class="meta">直近の出演予定なし</p>');
+$("#list").innerHTML = html;
+bindTalentCards(items);
+} else {
+const list = (idx.talents||[]).filter(t=>!q || (t.name+t.reading+(t.group||"")).includes(q));
+html += `<p class="meta">収録タレント ${idx.talent_count||list.length}名（出演番組は bangumi.org タレントページ由来・1日1回更新）</p>` +
+list.map(t=>{
+const on = talentRegs.includes(String(t.talent_id));
+const n = (t.program_count?? (t.tv_count||0)+(t.radio_count||0));
+return `<div class="trow" data-tid="${t.talent_id}">
+<div><div class="nm">${t.name}</div><div class="sub">${t.group||""} ${n? "・番組"+n+"件": "・直近の出演予定なし"}</div></div>
+<button class="tbtn ${on?"on":""}" data-reg="${t.talent_id}">${on?"登録済み":"登録"}</button>
+</div>`;
+}).join("") || '<p class="meta">該当するタレントがありません</p>';
+$("#list").innerHTML = html;
+}
+const ts = $("#t-search");
+if (ts) ts.oninput = ()=>{ talentQ = ts.value; const pos = ts.selectionStart; renderTalent().then(()=>{ const n2 = $("#t-search"); if (n2){ n2.focus(); n2.setSelectionRange(pos,pos);}});};
+document.querySelectorAll("#list [data-unreg]").forEach(b=>b.onclick=()=>{
+talentRegs = talentRegs.filter(id=>id!==b.dataset.unreg);
+localStorage.setItem("epg-talents", JSON.stringify(talentRegs));
+if (!talentRegs.length) talentView = "list";
+renderTalent();
+});
+document.querySelectorAll("#list [data-tv]").forEach(b=>b.onclick=()=>{ talentView = b.dataset.tv; renderTalent();});
+document.querySelectorAll("#list [data-back]").forEach(b=>b.onclick=()=>{ talentView = "list"; renderTalent();});
+document.querySelectorAll("#list [data-reg]").forEach(b=>b.onclick=e=>{
+e.stopPropagation();
+const id = b.dataset.reg;
+talentRegs = talentRegs.includes(id)? talentRegs.filter(x=>x!==id): [...talentRegs, id];
+localStorage.setItem("epg-talents", JSON.stringify(talentRegs));
+renderTalent();
+});
+document.querySelectorAll("#list .trow").forEach(r=>r.onclick=()=>{ talentView = r.dataset.tid; renderTalent();});
+}
+
+/* ---------- 番組詳細・LINE予約 ---------- */
 function mainTitle(t){
-  // REGZAのLINEボットは主タイトルのみで検索する。サブタイトル付き全文だと「見つかりません」になる（2026-11-28 実機検証）
-  let s = String(t||"").replace(/\[[^\]]*\]/g,"").replace(/【[^】]*】/g,"").trim();
-  const head = s.split(/[\s　▽▼◆●]/)[0];
-  return head && head.length>=2 ? head : s;
+// REGZAのLINEボットは主タイトルのみで検索する。サブタイトル付き全文だと「見つかりません」になる（2026-11-28 実機検証）
+let s = String(t||"").replace(/\[[^\]]*\]/g,"").replace(/\u3010[^\u3011]*\u3011/g,"").trim();
+const head = s.split(/[\s　▽▼◆●]/)[0];
+return head && head.length>=2? head: s;
 }
 function reserveText(p){
-  const d = new Date(p.start.slice(0,10)+"T00:00:00+09:00");
-  return `${d.getMonth()+1}/${d.getDate()}の${mainTitle(p.title)}を予約`;
+const d = new Date(p.start.slice(0,10)+"T00:00:00+09:00");
+return `${d.getMonth()+1}/${d.getDate()}の${mainTitle(p.title)}を予約`;
 }
 function openDetail(p){
-  if(!p) return;
-  const ch = chMap[p.channel];
-  const isRadio = p.medium === "radio" || !!(ch && ch.category === "radio"); // ラジオはREGZAのLINE録画予約の対象外
-  const chName = ch ? ch.name : (typeof p.channel === "string" ? p.channel : "");
-  $("#detail-body").innerHTML = `
-    <div class="meta">${chName} / ${p.start.slice(0,10)} ${fmtT(p.start)}${p.stop ? "–"+fmtT(p.stop) : ""}${p.category?" / "+p.category:""}${p._talent ? " / 出演: "+p._talent : ""}</div>
-    <h2 style="font-size:19px;margin:8px 0">${p.title}</h2>
-    <p style="font-size:14px;line-height:1.7">${p.desc||"（番組概要はありません）"}</p>
-    ${isRadio ? "" : `
-    <p class="meta">録画予約は REGZA「LINEから録画予約」へ渡します。送信後に候補から「録画予約する」をタップしてください（予約先は通常録画用USB HDD）。</p>
-    <p class="meta">送信文面：<b>${reserveText(p)}</b>（ボットは主タイトルのみで検索するため、サブタイトルは送りません）</p>`}`;
-  $("#line-btn").style.display = isRadio ? "none" : "";
-  $("#share-btn").style.display = isRadio ? "none" : "";
-  const text = reserveText(p);
-  $("#line-btn").href = "https://line.me/R/oaMessage/%40852wazzz/?" + encodeURIComponent(text);
-  $("#share-btn").onclick = async ()=>{ if (navigator.share) { try{ await navigator.share({text}); }catch(e){} } else { location.href = $("#line-btn").href; } };
-  $("#detail").showModal();
+if(!p) return;
+const ch = chMap[p.channel];
+const isRadio = p.medium === "radio" ||!!(ch && ch.category === "radio"); // ラジオはREGZAのLINE録画予約の対象外
+const chName = ch? ch.name: (typeof p.channel === "string"? p.channel: "");
+const castHtml = p.cast? `<p class="meta">出演: ${p.cast}</p>`: "";
+$("#detail-body").innerHTML = `
+<div class="meta">${chName} / ${p.start.slice(0,10)} ${fmtT(p.start)}${p.stop? "–"+fmtT(p.stop): ""}${p.genre?" / "+p.genre:""}${p._talent? " / 出演: "+p._talent: ""}</div>
+<h2 style="font-size:19px;margin:8px 0">${p.title}</h2>
+${castHtml}
+<p style="font-size:14px;line-height:1.7">${p.desc||"（番組概要はありません）"}</p>
+${isRadio? "": `
+<p class="meta">録画予約は REGZA「LINEから録画予約」へ渡します。送信後に候補から「録画予約する」をタップしてください（予約先は通常録画用USB HDD）。</p>
+<p class="meta">送信文面：<b>${reserveText(p)}</b>（ボットは主タイトルのみで検索するため、サブタイトルは送りません）</p>`}`;
+$("#line-btn").style.display = isRadio? "none": "";
+$("#share-btn").style.display = isRadio? "none": "";
+const text = reserveText(p);
+$("#line-btn").href = "https://line.me/R/oaMessage/%40852wazzz/?" + encodeURIComponent(text);
+$("#share-btn").onclick = async ()=>{ if (navigator.share) { try{ await navigator.share({text});}catch(e){}} else { location.href = $("#line-btn").href;}};
+$("#detail").showModal();
 }
 $("#close-btn").onclick = ()=>$("#detail").close();
-$("#search").addEventListener("input", render);
+
+/* ---------- 操作系 ---------- */
 document.querySelectorAll("#tabs .tab").forEach(t=>t.onclick=()=>{
-  document.querySelectorAll("#tabs .tab").forEach(x=>x.classList.remove("on"));
-  t.classList.add("on"); curCat=t.dataset.cat;
-  const talentMode = curCat === "talent";
-  document.querySelector(".toolbar").style.display = talentMode ? "none" : "";
-  $("#channels").style.display = talentMode ? "none" : "";
-  $("#kwbar").style.display = talentMode ? "none" : "";
-  $("#status").style.display = talentMode ? "none" : "";
-  if (talentMode){ talentView = "list"; render(); }
-  else { renderChannels(); render(); }
+document.querySelectorAll("#tabs .tab").forEach(x=>x.classList.remove("on"));
+t.classList.add("on"); curCat=t.dataset.cat;
+searchResults = null; $("#search").value = "";
+if (curCat === "talent"){ talentView = "list"; render();}
+else { renderChannels(); buildJumpMenus(); render(); if (viewMode==="grid") setTimeout(scrollToDate.bind(null, curDate), 60);}
 });
-load().catch(e=>{ $("#status").textContent = "データ読み込みに失敗しました。ローカルサーバー経由で開いてください（README参照）。"+e; });
+document.querySelectorAll("#viewseg button").forEach(b=>b.onclick=()=>{
+document.querySelectorAll("#viewseg button").forEach(x=>x.classList.remove("on"));
+b.classList.add("on"); viewMode = b.dataset.view; searchResults = null;
+render();
+if (viewMode === "grid") setTimeout(()=>scrollToDate(curDate), 60);
+});
+document.querySelectorAll("#sizeseg button").forEach(b=>b.onclick=()=>{
+document.querySelectorAll("#sizeseg button").forEach(x=>x.classList.remove("on"));
+b.classList.add("on"); sizeMode = b.dataset.size;
+document.body.classList.toggle("wide", sizeMode === "wide");
+if (viewMode === "grid" && curCat!== "talent" &&!searchResults) renderGrid();
+});
+$("#chjump").onchange = e=>{
+const i = +e.target.value;
+if (isNaN(i)) return;
+$("#gridwrap").scrollLeft = i * colW() - 20;
+e.target.value = "";
+};
+$("#hourjump").onchange = e=>{
+const h = +e.target.value;
+if (isNaN(h)) return;
+const dayIdx = Math.max(0, index.dates.indexOf(curDate));
+$("#gridwrap").scrollTop = Math.round((dayIdx*1440 + h*60) * pxPerMin()) - 4;
+e.target.value = "";
+};
+$("#nowbtn").onclick = ()=>{ curDate = todayStr(); renderDates(); scrollToNow();};
+$("#search-btn").onclick = doSearch;
+$("#search").addEventListener("keydown", e=>{ if (e.key === "Enter") doSearch();});
+$("#search").addEventListener("input", ()=>{ if (!$("#search").value.trim() && searchResults){ searchResults = null; render();}});
+
+renderKw();
+load().catch(e=>{ $("#status").textContent = "データ読み込みに失敗しました。"+e;});
 </script>
 </body>
 </html>
