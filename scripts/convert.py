@@ -934,7 +934,13 @@ def main():
         if not os.path.exists(path):
             print(f"[warn] radiko {rid} のキャッシュなし、スキップ", file=sys.stderr)
             continue
-        raws = parse_radiko(path)
+        try:
+            raws = parse_radiko(path)
+        except Exception as e:
+            # radiko が時々XMLでない応答（エラーページ等）を返すことがある。
+            # 1局のパース失敗で全体を落とさず、その局だけスキップして続行する
+            print(f"[warn] radiko {rid} のパース失敗、スキップ: {e}", file=sys.stderr)
+            continue
         radio_feed_stats.append({"feed": f"radiko:{rid}", "channel": cname,
                                  "programmes": len(raws)})
         print(f"[parse] radiko {rid} ({cname}): {len(raws)} programmes")
