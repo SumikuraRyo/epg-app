@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-11-28T11:44:14+09:00",
+ "source": "bangumi.org タレントページ（/talents/<ID>/programs）",
+ "talent_count": 2,
+ "total_tv_count": 0,
+ "total_radio_count": 0,
+ "total_program_count": 0,
+ "talents": [
+  {
+   "talent_id": "343406",
+   "name": "賀喜遥香",
+   "bangumi_name": "賀喜 遥香",
+   "reading": "カキ ハルカ",
+   "group": "乃木坂46",
+   "tv_count": 0,
+   "radio_count": 0,
+   "program_count": 0,
+   "fetched_at": "2026-11-28T11:44:02+09:00",
+   "source_url": "https://bangumi.org/talents/343406",
+   "file": "343406.json",
+   "note": "talents.txt から自動登録（名称完全一致）。"
+  },
+  {
+   "talent_id": "342557",
+   "name": "遠藤さくら",
+   "bangumi_name": "遠藤 さくら",
+   "reading": "エンドウ サクラ",
+   "group": "乃木坂46",
+   "tv_count": 0,
+   "radio_count": 0,
+   "program_count": 0,
+   "fetched_at": "2026-11-28T11:44:14+09:00",
+   "source_url": "https://bangumi.org/talents/342557",
+   "file": "342557.json",
+   "note": "talents.txt から自動登録（ID固定指定）。"
+  }
+ ]
+}
