@@ -362,13 +362,13 @@ function render(){
   $("#legend").style.display = (!talentMode && viewMode === "grid" && !searchResults) ? "" : "none";
   $("#channels").style.display = (!talentMode && viewMode === "list" && !searchResults) ? "" : "none";
   $("#kwbar").style.display = talentMode ? "none" : "";
-  if (talentMode){ $("#gridwrap").style.display = "none"; $("#list").style.display = ""; renderTalent(); return; }
-  if (searchResults){ $("#gridwrap").style.display = "none"; $("#list").style.display = ""; renderSearch(); return; }
+  if (talentMode){ $("#gridwrap").style.display = "none"; $("#list").style.display = "block"; renderTalent(); return; }
+  if (searchResults){ $("#gridwrap").style.display = "none"; $("#list").style.display = "block"; renderSearch(); return; }
   if (viewMode === "grid"){
-    $("#gridwrap").style.display = ""; $("#list").style.display = "none";
+    $("#gridwrap").style.display = "block"; $("#list").style.display = "none";
     renderGrid();
   } else {
-    $("#gridwrap").style.display = "none"; $("#list").style.display = "";
+    $("#gridwrap").style.display = "none"; $("#list").style.display = "block";
     renderList();
   }
 }
