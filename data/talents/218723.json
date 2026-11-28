@@ -4,60 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-11-28T11:57:08+09:00",
- "tv_count": 26,
+ "fetched_at": "2026-11-28T22:26:44+09:00",
+ "tv_count": 22,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "ビルボードジャパンカウントダウン▼原因は自分にある。、EBiDAN 他",
-   "date": "2026-11-28",
-   "start": "17:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQFCwvAAI",
-   "program_id": -1
-  },
-  {
-   "title": "乃木坂お試し中 #69",
-   "date": "2026-11-28",
-   "start": "23:00",
-   "channel": "TBSチャンネル1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQEoQfQAI",
-   "program_id": -1
-  },
-  {
-   "title": "Spicy Sessions -THE LIVE- 2026 with 松崎しげる・真山りか&安本彩花",
-   "date": "2026-11-28",
-   "start": "23:30",
-   "channel": "TBSチャンネル1",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQEoSAwAI",
-   "program_id": -1
-  },
-  {
-   "title": "Spicy Sessions 黒沢 薫&中西アルノSP 2026",
-   "date": "2026-11-29",
-   "start": "01:00",
-   "channel": "TBSチャンネル1",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgEoQcAAI",
-   "program_id": -1
-  },
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season２ #5",
-   "date": "2026-11-29",
-   "start": "05:30",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgEtji8AI",
-   "program_id": -1
-  },
   {
    "title": "Aランクパーティを離脱した俺は、元… #01-#09・特別編 🈑",
    "date": "2026-11-29",
@@ -269,6 +219,16 @@
    "program_id": 282
   },
   {
+   "title": "☆乃木坂46 スペシャル",
+   "date": "2026-12-06",
+   "start": "00:00",
+   "channel": "MusicJapan",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQFB3zQAI",
+   "program_id": -1
+  },
+  {
    "title": "乃木坂46の「の」",
    "date": "2026-11-22",
    "start": "18:00",
@@ -439,16 +399,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14257871",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-03",
    "start": "01:00",
@@ -456,6 +406,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14214405",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-03",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14257871",
    "program_id": null
   },
   {

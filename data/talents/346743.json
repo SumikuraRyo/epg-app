@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-11-28T11:56:59+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-11-28T22:26:36+09:00",
+ "tv_count": 4,
  "radio_count": 2,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmYQEzDL0AI",
    "program_id": -1
+  },
+  {
+   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈑🈓",
+   "date": "2026-12-06",
+   "start": "18:30",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQwIg8AM",
+   "program_id": 937052
   },
   {
    "title": "ラランド・ツキの兎",

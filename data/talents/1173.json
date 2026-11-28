@@ -4,40 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-11-28T11:57:23+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-11-28T22:26:59+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑おぎやはぎの愛車遍歴▽富士モータースポーツミュージアムに潜入！",
-   "date": "2026-11-28",
-   "start": "21:00",
-   "channel": "BS日テレ",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQCNRHIAE",
-   "program_id": 24402
-  },
-  {
-   "title": "🈑おぎやはぎの愛車遍歴▽富士モータースポーツミュージアムに潜入！",
-   "date": "2026-11-28",
-   "start": "21:00",
-   "channel": "ＢＳ日テレ ４Ｋ",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQCNRHIBQ",
-   "program_id": -1
-  },
-  {
-   "title": "ゴッドタン【ここまだ褒めてないサミット】",
-   "date": "2026-11-29",
-   "start": "02:10",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQwGt8AM",
-   "program_id": 2720
-  },
   {
    "title": "家、ついて行ってイイですか？予習復習スペシャル🈑",
    "date": "2026-11-29",
@@ -137,6 +107,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZACNRwcAE",
    "program_id": 24402
+  },
+  {
+   "title": "ゴッドタン【ネタギリッシュNIGHT】",
+   "date": "2026-12-06",
+   "start": "02:10",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQwHJwAM",
+   "program_id": 2720
+  },
+  {
+   "title": "家、ついて行ってイイですか？予習復習スペシャル🈑",
+   "date": "2026-12-06",
+   "start": "12:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQwIngAM",
+   "program_id": 381105
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

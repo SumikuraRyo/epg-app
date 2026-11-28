@@ -4,32 +4,22 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-11-28T11:57:15+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-11-28T22:26:52+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
   {
-   "title": "Ｇｏｉｎｇ！🈑MLB岡本和真直撃！1年目の真実▼井桁取材ホークス近藤＆正木の1番",
-   "date": "2026-11-28",
-   "start": "23:55",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQQQLJAAM",
-   "program_id": 554
-  },
-  {
-   "title": "上田ちゃんネル　ドンココバチェラー！先輩芸人が後輩芸人を奪い合う",
+   "title": "サンデー・ジャポン 革ジャンCEO復帰の裏でトランプ氏介入？▽巨人ドラ1織田と初面談",
    "date": "2026-11-29",
-   "start": "02:30",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
+   "start": "09:54",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQoPCIAM",
-   "program_id": 887667
+   "event_url": "https://bangumi.org/tv_events/AmXgQYx0QAM",
+   "program_id": 688
   },
   {
-   "title": "上田晋也のサンデーＱ🈑",
+   "title": "上田晋也のサンデーＱ🈑今知るべき最新AI事情！人類への影響は▼奨学金利率上限3％に",
    "date": "2026-11-29",
    "start": "11:35",
    "channel": "TBS1",
@@ -107,6 +97,56 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZAQoBRAAM",
    "program_id": 1018338
+  },
+  {
+   "title": "Ｇｏｉｎｇ！🈑高橋由伸ヘッド期待の新人王！巨人・竹丸和幸に密着▼阿部詩の最新大会",
+   "date": "2026-12-06",
+   "start": "00:10",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQQLWIAM",
+   "program_id": 554
+  },
+  {
+   "title": "上田ちゃんネル",
+   "date": "2026-12-06",
+   "start": "02:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQoBSIAM",
+   "program_id": 887667
+  },
+  {
+   "title": "くりぃむクイズ　ミラクル９　傑作選🈑",
+   "date": "2026-12-06",
+   "start": "10:06",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQoBgkAM",
+   "program_id": -1
+  },
+  {
+   "title": "上田晋也のサンデーＱ🈑",
+   "date": "2026-12-06",
+   "start": "11:35",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQYyDsAM",
+   "program_id": 984560
+  },
+  {
+   "title": "Ｇｏｉｎｇ！🈑生出演レスリング須﨑優衣＆陸上・中島ひとみ▼阿部一二三の最新大会",
+   "date": "2026-12-06",
+   "start": "23:55",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQQLYYAM",
+   "program_id": 554
   }
  ]
 }

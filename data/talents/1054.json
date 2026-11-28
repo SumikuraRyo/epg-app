@@ -4,50 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-11-28T11:58:07+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-11-28T22:27:39+09:00",
+ "tv_count": 9,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ジョブチューン★ガスト×バーミヤン×夢庵！和洋中の人気ファミレス一斉ジャッジ🈑🈓",
-   "date": "2026-11-28",
-   "start": "18:51",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQQYxy4AM",
-   "program_id": 18153
-  },
-  {
-   "title": "🈡流星の絆 #10🈑",
-   "date": "2026-11-28",
-   "start": "20:45",
-   "channel": "TBSチャンネル2",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQEpR1AAI",
-   "program_id": -1
-  },
-  {
-   "title": "サクサクヒムヒム★【生田斗真と大人の嗜みそば】通が教える名店&絶品アレンジ！🈑",
-   "date": "2026-11-28",
-   "start": "23:30",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQQQLI8AM",
-   "program_id": 882860
-  },
-  {
-   "title": "バナナマンの早起きせっかくグルメ★早朝から常連さんが足繁く通うお店の極上朝ご飯🈑",
-   "date": "2026-11-29",
-   "start": "06:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQYxz4AM",
-   "program_id": 648254
-  },
   {
    "title": "乃木坂工事中【奮闘！無限ループヒット祈願　心を一つに奇跡を狙う】🈑",
    "date": "2026-11-30",
@@ -117,6 +77,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZAQQLWEAM",
    "program_id": 882860
+  },
+  {
+   "title": "バナナマンの早起きせっかくグルメ★笑って腹ペコ！最高の朝ごはんを応援します！🈑",
+   "date": "2026-12-06",
+   "start": "06:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQYyDQAM",
+   "program_id": 648254
+  },
+  {
+   "title": "バナナマンのせっかくグルメ★VIVANT堺雅人が岡山倉敷へ！冬の観光地SP🈑",
+   "date": "2026-12-06",
+   "start": "19:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQYyEsAM",
+   "program_id": 183116
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

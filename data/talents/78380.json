@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-11-28T11:57:59+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-11-28T22:27:32+09:00",
+ "tv_count": 13,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "病院ラジオ　鳥取大学医学部附属病院編▼サンドウィッチマン🈑",
-   "date": "2026-11-28",
-   "start": "22:00",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQQAU_MAM",
-   "program_id": 463184
-  },
   {
    "title": "かのサンド◆熱海の商店街で絶品グルメ＆パワースポットで運試し露天風呂も満喫ＳＰ🈑",
    "date": "2026-11-29",
@@ -129,14 +119,24 @@
    "program_id": 547812
   },
   {
-   "title": "サンドウィッチマン ザ・ラジオショー サタデー",
-   "date": "2026-11-21",
-   "start": "13:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14201158",
-   "program_id": null
+   "title": "[無料]🈑世界が注目　ニッポンの凄腕漁師2015夏",
+   "date": "2026-12-06",
+   "start": "08:25",
+   "channel": "映画・chNECO",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQDfhRIAI",
+   "program_id": -1
+  },
+  {
+   "title": "かのサンド🈑",
+   "date": "2026-12-06",
+   "start": "10:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQgXdMAM",
+   "program_id": 924003
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",
@@ -146,6 +146,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14235320",
+   "program_id": null
+  },
+  {
+   "title": "サンドウィッチマン ザ・ラジオショー サタデー",
+   "date": "2026-12-05",
+   "start": "13:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14268482",
    "program_id": null
   }
  ]

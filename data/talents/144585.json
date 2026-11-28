@@ -4,8 +4,8 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-11-28T11:58:22+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-11-28T22:27:53+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
   {
@@ -67,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZAEoTesAI",
    "program_id": -1
+  },
+  {
+   "title": "週刊さんまとマツコ🈖🈑",
+   "date": "2026-12-06",
+   "start": "13:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQYyD4AM",
+   "program_id": 650776
   }
  ]
 }

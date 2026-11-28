@@ -4,30 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-11-28T11:58:29+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-11-28T22:28:00+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "所さんの世田谷ベース　第305回「クレーム時代」🈑",
-   "date": "2026-11-28",
-   "start": "22:00",
-   "channel": "BSフジ・181",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQC1M0oAE",
-   "program_id": 15894
-  },
-  {
-   "title": "所さんの世田谷ベース　第305回「クレーム時代」🈑",
-   "date": "2026-11-28",
-   "start": "22:00",
-   "channel": "ＢＳフジ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXQC1M0oBQ",
-   "program_id": 484815
-  },
   {
    "title": "所さんの目がテン！🈑所ジョージ×奥田民生×トータス松本・かがくの里秋の収穫祭",
    "date": "2026-11-29",
@@ -112,6 +92,16 @@
    "title": "所さんの世田谷ベース　第475回「やっぱムード歌謡だろ。」🈑",
    "date": "2026-12-05",
    "start": "22:00",
+   "channel": "BSフジ・181",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAC1NmYAE",
+   "program_id": 15894
+  },
+  {
+   "title": "所さんの世田谷ベース　第475回「やっぱムード歌謡だろ。」🈑",
+   "date": "2026-12-05",
+   "start": "22:00",
    "channel": "ＢＳフジ４Ｋ",
    "genre": "バラエティ",
    "medium": "tv",
@@ -119,14 +109,44 @@
    "program_id": 484815
   },
   {
-   "title": "所さんの世田谷ベース　第475回「やっぱムード歌謡だろ。」🈑",
-   "date": "2026-12-05",
-   "start": "22:00",
-   "channel": "BSフジ・181",
+   "title": "所さんの目がテン！🈑かがくの里収穫祭！所＆民生＆トータスで秋の味覚をその場で食す",
+   "date": "2026-12-06",
+   "start": "07:00",
+   "channel": "日テレ1",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQQLXAAM",
+   "program_id": 865
+  },
+  {
+   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「毎日外食の家」",
+   "date": "2026-12-06",
+   "start": "16:00",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQCXLhsBQ",
+   "program_id": 486101
+  },
+  {
+   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「毎日外食の家」",
+   "date": "2026-12-06",
+   "start": "16:00",
+   "channel": "BS朝日1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQCXLhsAE",
+   "program_id": 22288
+  },
+  {
+   "title": "ポツンと一軒家🈑",
+   "date": "2026-12-06",
+   "start": "19:54",
+   "channel": "テレビ朝日",
    "genre": "バラエティ",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAC1NmYAE",
-   "program_id": 15894
+   "event_url": "https://bangumi.org/tv_events/AmZQQoBhoAM",
+   "program_id": 473063
   }
  ]
 }

@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-11-28T11:57:47+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-11-28T22:27:20+09:00",
+ "tv_count": 20,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "すっかり　にちようチャップリン★真空ジェシカ襲来！内村も千鳥も…大混乱な夜🈑",
-   "date": "2026-11-29",
-   "start": "00:25",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQwGt0AM",
-   "program_id": 921796
-  },
   {
    "title": "いろはに千鳥🈑🅂🈞",
    "date": "2026-11-29",
@@ -177,6 +167,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmYwEJnkAAE",
    "program_id": 712901
+  },
+  {
+   "title": "すっかり　にちようチャップリン★ウエストランド井口が公開説教！漫才工房ＳＰ🈑",
+   "date": "2026-12-06",
+   "start": "00:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQwHJgAM",
+   "program_id": 921796
+  },
+  {
+   "title": "いろはに千鳥🈑🅂🈞",
+   "date": "2026-12-06",
+   "start": "13:00",
+   "channel": "テレ玉1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZXQ4HTIAM",
+   "program_id": 223511
+  },
+  {
+   "title": "ＴＨＥ　ＭＡＮＺＡＩ　２０２６　マスターズ▽年に一度！漫才師最高峰の祭典が開幕🈑",
+   "date": "2026-12-06",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQgfVoAM",
+   "program_id": -1
+  },
+  {
+   "title": "テレビ千鳥　ＤＡＩＧＯＳ´キッチン　クリスマスＳＰ🈑",
+   "date": "2026-12-06",
+   "start": "22:15",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQoBi8AM",
+   "program_id": 452956
   }
  ]
 }
