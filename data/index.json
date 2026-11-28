@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T09:40:15+09:00",
+ "generated_at": "2026-11-28T09:45:50+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
  "channel_count": 173,
  "channel_by_category": {
@@ -35,12 +35,10 @@
  ],
  "radio": {
   "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
-  "programme_count": 3040,
+  "programme_count": 2484,
   "by_channel": {
-   "TBSラジオ": 212,
    "文化放送": 299,
    "ニッポン放送": 223,
-   "ラジオ日本": 344,
    "ラジオNIKKEI": 220,
    "ラジオNIKKEI第2": 74,
    "interfm": 339,
@@ -53,11 +51,6 @@
   },
   "feeds": [
    {
-    "feed": "radiko:TBS",
-    "channel": "TBSラジオ",
-    "programmes": 371
-   },
-   {
     "feed": "radiko:QRR",
     "channel": "文化放送",
     "programmes": 510
@@ -66,11 +59,6 @@
     "feed": "radiko:LFR",
     "channel": "ニッポン放送",
     "programmes": 388
-   },
-   {
-    "feed": "radiko:JORF",
-    "channel": "ラジオ日本",
-    "programmes": 587
    },
    {
     "feed": "radiko:RN1",
@@ -170,9 +158,9 @@
   }
  },
  "cast": {
-  "total": 31370,
-  "with_cast": 3697,
-  "cast_rate": 11.8,
+  "total": 30814,
+  "with_cast": 3310,
+  "cast_rate": 10.7,
   "tv": {
    "total": 28330,
    "with_cast": 1365,
@@ -196,9 +184,9 @@
    }
   },
   "radio": {
-   "total": 3040,
-   "with_cast": 2332,
-   "cast_rate": 76.7
+   "total": 2484,
+   "with_cast": 1945,
+   "cast_rate": 78.3
   }
  }
 }
