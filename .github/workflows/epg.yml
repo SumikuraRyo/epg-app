@@ -23,17 +23,13 @@ jobs:
       - name: Convert XMLTV feeds to JSON
         run: python3 scripts/convert.py
 
-      # タレント番組データは1日1回だけ更新する（01:07 JSTの実行時 = UTC 16時台）。
-      # bangumi.org への負荷を抑えるため、他の2回の実行ではスキップする。
+      # タレント番組データは毎回取得する。公開は毎回まっさらな状態から
+      # 組み立てるため、スキップすると data/talents が公開物から消えて
+      # タレントタブが空になる（2026-11-28 に実際に発生した不具合）。
       # 対象タレントはリポジトリ直下の talents.txt（1行1名）が正。
       # 名前→ID解決も含め fetch_all_talents.py が自動で行う。
-      - name: Refresh talent programs (once a day)
-        run: |
-          if [ "$(date -u +%H)" = "16" ]; then
-            python3 scripts/fetch_all_talents.py
-          else
-            echo "skip talent refresh (not the 01:07 JST run)"
-          fi
+      - name: Refresh talent programs
+        run: python3 scripts/fetch_all_talents.py
 
       - name: Assemble public site (app + data)
         run: |
