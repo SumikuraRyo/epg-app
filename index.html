@@ -88,7 +88,7 @@
 </dialog>
 
 <script>
-const DATA = "../data";
+let DATA = "./data"; // 公開サイトでは index.html と data/ が同階層。ローカル（/app/ 配下）では probeData() が ../data に切り替える
 let channels = [], chMap = {}, index = null;
 let curDate = null, curCat = "all", curChannel = null, dayPrograms = [];
 let keywords = JSON.parse(localStorage.getItem("epg-keywords") || "[]");
@@ -110,8 +110,16 @@ function isNow(p){ const n = nowJST(); const cur = n.getHours()*60+n.getMinutes(
   return cur >= sh*60+sm && cur < eh*60+em; }
 function hitKw(p){ return keywords.filter(k => (p.title+" "+(p.desc||"")).includes(k)); }
 
+async function probeData(){
+  // data/index.json が実際に読める方を DATA とする（公開レイアウト優先）
+  try { const r = await fetch("./data/index.json"); if (r.ok) { DATA = "./data"; return await r.json(); } } catch(e) {}
+  const r = await fetch("../data/index.json");
+  if (!r.ok) throw new Error("data/index.json が見つかりません");
+  DATA = "../data";
+  return await r.json();
+}
 async function load(){
-  index = await (await fetch(DATA+"/index.json")).json();
+  index = await probeData();
   channels = await (await fetch(DATA+"/channels.json")).json();
   channels.forEach(c => chMap[c.id]=c);
   curDate = index.dates.includes(todayStr()) ? todayStr() : index.dates[index.dates.length-1];

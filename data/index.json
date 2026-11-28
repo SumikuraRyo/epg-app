@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T09:19:33+09:00",
+ "generated_at": "2026-11-28T09:25:27+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
  "channel_count": 173,
  "channel_by_category": {
@@ -35,7 +35,7 @@
  ],
  "radio": {
   "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
-  "programme_count": 2888,
+  "programme_count": 3040,
   "by_channel": {
    "TBSラジオ": 212,
    "文化放送": 299,
@@ -45,6 +45,7 @@
    "ラジオNIKKEI第2": 74,
    "interfm": 339,
    "TOKYO FM": 323,
+   "J-WAVE": 152,
    "FMヨコハマ": 200,
    "bayfm": 253,
    "NACK5": 207,
@@ -90,6 +91,11 @@
     "feed": "radiko:FMT",
     "channel": "TOKYO FM",
     "programmes": 547
+   },
+   {
+    "feed": "radiko:FMJ",
+    "channel": "J-WAVE",
+    "programmes": 252
    },
    {
     "feed": "radiko:YFM",
@@ -164,9 +170,9 @@
   }
  },
  "cast": {
-  "total": 31218,
-  "with_cast": 3562,
-  "cast_rate": 11.4,
+  "total": 31370,
+  "with_cast": 3697,
+  "cast_rate": 11.8,
   "tv": {
    "total": 28330,
    "with_cast": 1365,
@@ -190,9 +196,9 @@
    }
   },
   "radio": {
-   "total": 2888,
-   "with_cast": 2197,
-   "cast_rate": 76.1
+   "total": 3040,
+   "with_cast": 2332,
+   "cast_rate": 76.7
   }
  }
 }
