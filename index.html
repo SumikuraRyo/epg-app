@@ -82,8 +82,7 @@
   #axis .hl{position:absolute;right:3px;transform:translateY(-50%);font-size:10px;color:#666;font-variant-numeric:tabular-nums}
   #axis .dl{position:absolute;left:0;right:0;text-align:center;font-size:9px;font-weight:700;color:var(--accent)}
   #cols{position:relative;flex:0 0 auto;background:#fff}
-  #cols .hline{position:absolute;left:0;right:0;height:1px;background:#e3e7ec}
-  #cols .dline{position:absolute;left:0;right:0;height:2px;background:#b9c6d4}
+    #cols .dline{position:absolute;left:0;right:0;height:2px;background:#b9c6d4}
   #cols .nowline{position:absolute;left:0;right:0;height:2px;background:var(--now);z-index:4}
   .gcol{position:absolute;top:0;border-left:1px solid #e3e7ec}
   .gp{position:absolute;left:1px;right:1px;border-radius:3px;padding:2px 3px;font-size:10px;line-height:1.25;color:#222;overflow:hidden;cursor:pointer;border:1px solid rgba(0,0,0,.08);content-visibility:auto}
@@ -277,8 +276,7 @@ function renderGrid(){
   let html = "";
   for (let d = 0; d < index.dates.length; d++){
     html += `<div class="dline" style="top:${Math.round(d*1440*ppm)}px"></div>`;
-    for (let h = 1; h < 24; h++) html += `<div class="hline" style="top:${Math.round((d*1440 + h*60)*ppm)}px"></div>`;
-  }
+      }
   const n = nowJST();
   const nowMin = (n.getTime() - rangeStart()) / 60000;
   if (nowMin >= 0 && nowMin <= totalMin) html += `<div class="nowline" style="top:${Math.round(nowMin*ppm)}px"></div>`;

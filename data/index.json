@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T09:45:50+09:00",
+ "generated_at": "2026-11-28T09:55:20+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
  "channel_count": 173,
  "channel_by_category": {
@@ -35,77 +35,9 @@
  ],
  "radio": {
   "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
-  "programme_count": 2484,
-  "by_channel": {
-   "文化放送": 299,
-   "ニッポン放送": 223,
-   "ラジオNIKKEI": 220,
-   "ラジオNIKKEI第2": 74,
-   "interfm": 339,
-   "TOKYO FM": 323,
-   "J-WAVE": 152,
-   "FMヨコハマ": 200,
-   "bayfm": 253,
-   "NACK5": 207,
-   "IBS茨城放送": 194
-  },
-  "feeds": [
-   {
-    "feed": "radiko:QRR",
-    "channel": "文化放送",
-    "programmes": 510
-   },
-   {
-    "feed": "radiko:LFR",
-    "channel": "ニッポン放送",
-    "programmes": 388
-   },
-   {
-    "feed": "radiko:RN1",
-    "channel": "ラジオNIKKEI",
-    "programmes": 381
-   },
-   {
-    "feed": "radiko:RN2",
-    "channel": "ラジオNIKKEI第2",
-    "programmes": 125
-   },
-   {
-    "feed": "radiko:INT",
-    "channel": "interfm",
-    "programmes": 592
-   },
-   {
-    "feed": "radiko:FMT",
-    "channel": "TOKYO FM",
-    "programmes": 547
-   },
-   {
-    "feed": "radiko:FMJ",
-    "channel": "J-WAVE",
-    "programmes": 252
-   },
-   {
-    "feed": "radiko:YFM",
-    "channel": "FMヨコハマ",
-    "programmes": 340
-   },
-   {
-    "feed": "radiko:BAYFM78",
-    "channel": "bayfm",
-    "programmes": 428
-   },
-   {
-    "feed": "radiko:NACK5",
-    "channel": "NACK5",
-    "programmes": 364
-   },
-   {
-    "feed": "radiko:IBS",
-    "channel": "IBS茨城放送",
-    "programmes": 338
-   }
-  ]
+  "programme_count": 0,
+  "by_channel": {},
+  "feeds": []
  },
  "genre": {
   "total": 28330,
@@ -158,9 +90,9 @@
   }
  },
  "cast": {
-  "total": 30814,
-  "with_cast": 3310,
-  "cast_rate": 10.7,
+  "total": 28330,
+  "with_cast": 1365,
+  "cast_rate": 4.8,
   "tv": {
    "total": 28330,
    "with_cast": 1365,
@@ -184,9 +116,9 @@
    }
   },
   "radio": {
-   "total": 2484,
-   "with_cast": 1945,
-   "cast_rate": 78.3
+   "total": 0,
+   "with_cast": 0,
+   "cast_rate": 0.0
   }
  }
 }
