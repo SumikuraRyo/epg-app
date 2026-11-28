@@ -1,0 +1,42 @@
+{
+ "talent_id": "138397",
+ "name": "タモリ",
+ "reading": "タモリ",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/138397",
+ "fetched_at": "2026-11-28T11:58:37+09:00",
+ "tv_count": 3,
+ "radio_count": 0,
+ "programs": [
+  {
+   "title": "下落合焼とりムービー",
+   "date": "2026-11-30",
+   "start": "13:30",
+   "channel": "東映チャンネル",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXwDa4IUAI",
+   "program_id": -1
+  },
+  {
+   "title": "ミュージックステーション　鈴木雅之＆AI名曲２連発・Ayumu Imazu「結び」🈑",
+   "date": "2026-12-04",
+   "start": "21:00",
+   "channel": "テレビ朝日",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwQoBBIAM",
+   "program_id": 38
+  },
+  {
+   "title": "タモリステーション　激甚災害時代をどう乗り切る⁉　豪雨がもたらした被災地の真実🈑",
+   "date": "2026-12-05",
+   "start": "20:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQoBS4AM",
+   "program_id": 703276
+  }
+ ]
+}

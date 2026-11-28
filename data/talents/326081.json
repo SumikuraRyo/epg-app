@@ -1,0 +1,32 @@
+{
+ "talent_id": "326081",
+ "name": "久保 史緒里",
+ "reading": "クボ シオリ",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/326081",
+ "fetched_at": "2026-11-28T11:59:31+09:00",
+ "tv_count": 2,
+ "radio_count": 0,
+ "programs": [
+  {
+   "title": "南田南弁護士は天才肌　＃０６🈞",
+   "date": "2026-11-29",
+   "start": "02:35",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQgW9sAM",
+   "program_id": 1012743
+  },
+  {
+   "title": "南田南弁護士は天才肌　ずっと会ってみたいと思っていました　＃０７🈑🈓",
+   "date": "2026-11-30",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXwQgXF0AM",
+   "program_id": 1011469
+  }
+ ]
+}

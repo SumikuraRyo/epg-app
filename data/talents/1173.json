@@ -1,0 +1,162 @@
+{
+ "talent_id": "1173",
+ "name": "おぎやはぎ",
+ "reading": "オギヤハギ",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/1173",
+ "fetched_at": "2026-11-28T11:57:23+09:00",
+ "tv_count": 13,
+ "radio_count": 2,
+ "programs": [
+  {
+   "title": "🈑おぎやはぎの愛車遍歴▽富士モータースポーツミュージアムに潜入！",
+   "date": "2026-11-28",
+   "start": "21:00",
+   "channel": "BS日テレ",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQCNRHIAE",
+   "program_id": 24402
+  },
+  {
+   "title": "🈑おぎやはぎの愛車遍歴▽富士モータースポーツミュージアムに潜入！",
+   "date": "2026-11-28",
+   "start": "21:00",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQCNRHIBQ",
+   "program_id": -1
+  },
+  {
+   "title": "ゴッドタン【ここまだ褒めてないサミット】",
+   "date": "2026-11-29",
+   "start": "02:10",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQwGt8AM",
+   "program_id": 2720
+  },
+  {
+   "title": "家、ついて行ってイイですか？予習復習スペシャル🈑",
+   "date": "2026-11-29",
+   "start": "12:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQwIKAAM",
+   "program_id": 381105
+  },
+  {
+   "title": "おぎやはぎのハピキャン　〜新シーズン開幕！夏の福島で絆を深める〜🈑",
+   "date": "2026-12-01",
+   "start": "20:00",
+   "channel": "tvk1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYGA4CTcAM",
+   "program_id": 507856
+  },
+  {
+   "title": "オフ・ザ・ピッチ🈑",
+   "date": "2026-12-01",
+   "start": "22:54",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYAQQLOIAM",
+   "program_id": 885378
+  },
+  {
+   "title": "キキとカンリ「家の中のキケン」🈖🈑",
+   "date": "2026-12-02",
+   "start": "09:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYQQIXVAAM",
+   "program_id": 765201
+  },
+  {
+   "title": "アメトーーク！　車大好き芸人　〜１台じゃ足りない〜🈑",
+   "date": "2026-12-03",
+   "start": "23:15",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYgQoAxMAM",
+   "program_id": 419
+  },
+  {
+   "title": "ＤａｙＤａｙ．【MCは武田真一と山里亮太！情報＆エンタメ＆おしゃべり】🈑",
+   "date": "2026-12-04",
+   "start": "09:00",
+   "channel": "日テレ1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwQQLS8AM",
+   "program_id": 786693
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#349「糀谷」",
+   "date": "2026-12-05",
+   "start": "10:45",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAEzD0UAI",
+   "program_id": -1
+  },
+  {
+   "title": "天才！！カンパニー🈑年末年始の風物詩！サトウの鏡餅がさらに進化した！",
+   "date": "2026-12-05",
+   "start": "11:25",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQQLU0AM",
+   "program_id": 4368
+  },
+  {
+   "title": "🈑おぎやはぎの愛車遍歴▽富士スピードウェイ６０周年‼舞台裏に番組初潜入",
+   "date": "2026-12-05",
+   "start": "21:30",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwCNRwcBQ",
+   "program_id": -1
+  },
+  {
+   "title": "🈑おぎやはぎの愛車遍歴▽富士スピードウェイ６０周年‼舞台裏に番組初潜入",
+   "date": "2026-12-05",
+   "start": "21:30",
+   "channel": "BS日テレ",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZACNRwcAE",
+   "program_id": 24402
+  },
+  {
+   "title": "JUNK おぎやはぎのメガネびいき",
+   "date": "2026-11-27",
+   "start": "01:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14243376",
+   "program_id": null
+  },
+  {
+   "title": "JUNK おぎやはぎのメガネびいき",
+   "date": "2026-12-04",
+   "start": "01:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14275996",
+   "program_id": null
+  }
+ ]
+}

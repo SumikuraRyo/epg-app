@@ -1,0 +1,62 @@
+{
+ "talent_id": "1057",
+ "name": "明石家 さんま",
+ "reading": "アカシヤ サンマ",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/1057",
+ "fetched_at": "2026-11-28T11:58:45+09:00",
+ "tv_count": 5,
+ "radio_count": 0,
+ "programs": [
+  {
+   "title": "さんまのお笑い向上委員会▼コント王者の不人気商法！？ダウに潜む激ヤバ実態とは🈑",
+   "date": "2026-11-28",
+   "start": "23:30",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQQgW9UAM",
+   "program_id": 236868
+  },
+  {
+   "title": "週刊さんまとマツコ🈖🈑 ぽっちゃり界の新星！びっくえんじぇるが大躍進＆大増量",
+   "date": "2026-11-29",
+   "start": "13:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQYx0gAM",
+   "program_id": 650776
+  },
+  {
+   "title": "さんま御殿🈑田舎育ちvs都会育ち！生まれも育ちも表参道アナ⁉銀座中学校の驚き実態",
+   "date": "2026-12-01",
+   "start": "20:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYAQQLOAAM",
+   "program_id": 150
+  },
+  {
+   "title": "ずっとあなたが好きだった #5",
+   "date": "2026-12-01",
+   "start": "21:20",
+   "channel": "TBSチャンネル2",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYAEpS9IAI",
+   "program_id": -1
+  },
+  {
+   "title": "さんまのお笑い向上委員会🈑",
+   "date": "2026-12-05",
+   "start": "23:10",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQgXaEAM",
+   "program_id": 236868
+  }
+ ]
+}

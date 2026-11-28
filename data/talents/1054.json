@@ -1,0 +1,142 @@
+{
+ "talent_id": "1054",
+ "name": "バナナマン",
+ "reading": "バナナマン",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/1054",
+ "fetched_at": "2026-11-28T11:58:07+09:00",
+ "tv_count": 11,
+ "radio_count": 2,
+ "programs": [
+  {
+   "title": "ジョブチューン★ガスト×バーミヤン×夢庵！和洋中の人気ファミレス一斉ジャッジ🈑🈓",
+   "date": "2026-11-28",
+   "start": "18:51",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQQYxy4AM",
+   "program_id": 18153
+  },
+  {
+   "title": "🈡流星の絆 #10🈑",
+   "date": "2026-11-28",
+   "start": "20:45",
+   "channel": "TBSチャンネル2",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQEpR1AAI",
+   "program_id": -1
+  },
+  {
+   "title": "サクサクヒムヒム★【生田斗真と大人の嗜みそば】通が教える名店&絶品アレンジ！🈑",
+   "date": "2026-11-28",
+   "start": "23:30",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQQQLI8AM",
+   "program_id": 882860
+  },
+  {
+   "title": "バナナマンの早起きせっかくグルメ★早朝から常連さんが足繁く通うお店の極上朝ご飯🈑",
+   "date": "2026-11-29",
+   "start": "06:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQYxz4AM",
+   "program_id": 648254
+  },
+  {
+   "title": "乃木坂工事中【奮闘！無限ループヒット祈願　心を一つに奇跡を狙う】🈑",
+   "date": "2026-11-30",
+   "start": "00:20",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXwQwGwUAM",
+   "program_id": 241078
+  },
+  {
+   "title": "バナナサンド☆人気ガールズグループME:Iのメインボーカルがハモリ我慢SP🈖🈑🈓",
+   "date": "2026-12-01",
+   "start": "20:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYAQYx50AM",
+   "program_id": 566326
+  },
+  {
+   "title": "🈑ウォーキングのひむ太郎　「いと次郎が歩く！代官山〜恵比寿編」",
+   "date": "2026-12-01",
+   "start": "22:00",
+   "channel": "BS朝日1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYACXLNAAE",
+   "program_id": 680714
+  },
+  {
+   "title": "🈑ウォーキングのひむ太郎　「いと次郎が歩く！代官山～恵比寿編」",
+   "date": "2026-12-01",
+   "start": "22:00",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYACXLNABQ",
+   "program_id": 720262
+  },
+  {
+   "title": "プレバト！！【俳句に手越祐也が初参戦★消しゴムはんこ芸術自慢の猛者たちが激突】🈑",
+   "date": "2026-12-03",
+   "start": "19:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYgQYx94AM",
+   "program_id": 40063
+  },
+  {
+   "title": "名曲考察教室　プリプリ「Ｄｉａｍｏｎｄｓ」倉沢杏菜＆チャンカワイが考察🈑",
+   "date": "2026-12-03",
+   "start": "20:15",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYgQAbvgAM",
+   "program_id": 907263
+  },
+  {
+   "title": "サクサクヒムヒム　☆推しの降る夜☆SnowMan佐久間×バナナマン日村のWMC🈑",
+   "date": "2026-12-05",
+   "start": "23:45",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQQLWEAM",
+   "program_id": 882860
+  },
+  {
+   "title": "JUNK バナナマンのバナナムーンGOLD",
+   "date": "2026-11-28",
+   "start": "01:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14247128",
+   "program_id": null
+  },
+  {
+   "title": "JUNK バナナマンのバナナムーンGOLD",
+   "date": "2026-12-05",
+   "start": "01:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280056",
+   "program_id": null
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "talent_id": "144585",
+ "name": "マツコ・デラックス",
+ "reading": "マツコ デラックス",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/144585",
+ "fetched_at": "2026-11-28T11:58:22+09:00",
+ "tv_count": 6,
+ "radio_count": 0,
+ "programs": [
+  {
+   "title": "週刊さんまとマツコ🈖🈑 ぽっちゃり界の新星！びっくえんじぇるが大躍進＆大増量",
+   "date": "2026-11-29",
+   "start": "13:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQYx0gAM",
+   "program_id": 650776
+  },
+  {
+   "title": "🈢５時に夢中！　★マツコ＆若林▼ＡＤが訪れた観光地を旅の写真から見破れ！🈓",
+   "date": "2026-11-30",
+   "start": "17:00",
+   "channel": "TOKYO MX1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmX1w4rQQAM",
+   "program_id": 185644
+  },
+  {
+   "title": "月曜から夜ふかし【芸術の秋！夜ふかし的絵画コンクール】🈑",
+   "date": "2026-11-30",
+   "start": "22:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXwQQLMcAM",
+   "program_id": 34573
+  },
+  {
+   "title": "マツコの知らない世界　冬に沁みる！立ち食いカレーそば＆謎だらけ！日本の住所・地名",
+   "date": "2026-12-01",
+   "start": "20:55",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYAQYx58AM",
+   "program_id": 24863
+  },
+  {
+   "title": "マツコ＆有吉　かりそめ天国🈑",
+   "date": "2026-12-04",
+   "start": "20:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwQoBBAAM",
+   "program_id": 372790
+  },
+  {
+   "title": "鶴瓶の「スジナシ」 ゲスト:マツコデラックス",
+   "date": "2026-12-05",
+   "start": "11:00",
+   "channel": "TBSチャンネル1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAEoTesAI",
+   "program_id": -1
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "talent_id": "1002",
+ "name": "オードリー",
+ "reading": "オードリー",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/1002",
+ "fetched_at": "2026-11-28T11:59:00+09:00",
+ "tv_count": 19,
+ "radio_count": 4,
+ "programs": [
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろ【横浜・京急鶴見駅】激安串と朝挽きもつ🈑",
+   "date": "2026-11-28",
+   "start": "22:00",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQCrIcQAE",
+   "program_id": 898418
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろ【横浜・京急鶴見駅】激安串と朝挽きもつ🈑",
+   "date": "2026-11-28",
+   "start": "22:00",
+   "channel": "ＢＳテレ東４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXQCrIcQBQ",
+   "program_id": 898412
+  },
+  {
+   "title": "スクール革命！冬太り解消！野田クリ先生と美ボディ目指すビューティーマッスルSP🈑",
+   "date": "2026-11-29",
+   "start": "11:45",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQQLKIAM",
+   "program_id": 2060
+  },
+  {
+   "title": "スイッチインタビュー「若林正恭×長久允」ＥＰ１🈑🈞",
+   "date": "2026-11-29",
+   "start": "14:30",
+   "channel": "NHKEテレ１東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQIV_8AM",
+   "program_id": 756297
+  },
+  {
+   "title": "スイッチインタビュー「若林正恭×長久允」ＥＰ２🈑🈞",
+   "date": "2026-11-29",
+   "start": "15:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQIWAIAM",
+   "program_id": 756297
+  },
+  {
+   "title": "ベスコングルメ★秋の京都嵐山SP！渡月橋近くの旅館が誇る京野菜和牛味噌鍋へ🈑🈖",
+   "date": "2026-11-29",
+   "start": "18:30",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQYx1IAM",
+   "program_id": 750197
+  },
+  {
+   "title": "あちこちオードリー🈑",
+   "date": "2026-12-02",
+   "start": "00:40",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYQQwG4QAM",
+   "program_id": 534918
+  },
+  {
+   "title": "アンパラレルド〜ニッポン発、世界へ〜🈑",
+   "date": "2026-12-02",
+   "start": "23:06",
+   "channel": "テレ東",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYQQwG6UAM",
+   "program_id": 985211
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#332「両国」",
+   "date": "2026-12-03",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYgEzDPMAI",
+   "program_id": -1
+  },
+  {
+   "title": "[初]オードリーのNFL倶楽部 12",
+   "date": "2026-12-03",
+   "start": "22:30",
+   "channel": "日テレジータス",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYgEB4sAAI",
+   "program_id": -1
+  },
+  {
+   "title": "オドぜひ🈑薩摩琵琶を広めたい／すぐ店員さんを好きになる、その後",
+   "date": "2026-12-04",
+   "start": "01:35",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwQQLSUAM",
+   "program_id": 519849
+  },
+  {
+   "title": "オードリーのＮＦＬ倶楽部",
+   "date": "2026-12-04",
+   "start": "02:35",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwQQLScAM",
+   "program_id": 22975
+  },
+  {
+   "title": "オードリーのNFL倶楽部 12[再]",
+   "date": "2026-12-04",
+   "start": "09:30",
+   "channel": "日テレジータス",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwEB4sgAI",
+   "program_id": -1
+  },
+  {
+   "title": "🅊🈑おんな風来マジシャン マリコの殺人事件簿　出演：若村麻由美",
+   "date": "2026-12-05",
+   "start": "06:00",
+   "channel": "ファミリー劇場",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAEl0_YAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#348「新春SP」",
+   "date": "2026-12-05",
+   "start": "09:55",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAEzD0QAI",
+   "program_id": -1
+  },
+  {
+   "title": "アンタッチャブルの早速行ってみた　#3",
+   "date": "2026-12-05",
+   "start": "12:45",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAEzDTQAI",
+   "program_id": -1
+  },
+  {
+   "title": "いくらかわかる金？ドケチ春日デカ盛りグルメ！3COINSでカゴいっぱい買ったら？🈑🈓",
+   "date": "2026-12-05",
+   "start": "20:54",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQYyCUAM",
+   "program_id": 832042
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろ【東急東横線・祐天寺駅】大物芸人乱入！🈑",
+   "date": "2026-12-05",
+   "start": "22:00",
+   "channel": "ＢＳテレ東４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYwCrIwYBQ",
+   "program_id": 898412
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろ【東急東横線・祐天寺駅】大物芸人乱入！🈑",
+   "date": "2026-12-05",
+   "start": "22:00",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZACrIwYAE",
+   "program_id": 898418
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-11-22",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14148968",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-11-22",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14201174",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-11-29",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14214299",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-11-29",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14235336",
+   "program_id": null
+  }
+ ]
+}

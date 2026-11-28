@@ -1,0 +1,132 @@
+{
+ "talent_id": "79072",
+ "name": "ダイアン",
+ "reading": "ダイアン",
+ "group": "",
+ "source_url": "https://bangumi.org/talents/79072",
+ "fetched_at": "2026-11-28T11:59:08+09:00",
+ "tv_count": 10,
+ "radio_count": 2,
+ "programs": [
+  {
+   "title": "上田晋也のサンデーＱ🈑",
+   "date": "2026-11-29",
+   "start": "11:35",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQYx0UAM",
+   "program_id": 984560
+  },
+  {
+   "title": "千鳥の鬼レンチャン◆タッグＳＰ第２夜…レジェンドも新世代歌姫も伊達じゃない！🈑",
+   "date": "2026-11-29",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmXgQgXBQAM",
+   "program_id": 613111
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす▽コーヒーの概念が変わります！",
+   "date": "2026-11-30",
+   "start": "23:30",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmX2w4RVoAM",
+   "program_id": 717027
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす　★私たちのサッカーチームをアピールしたい！",
+   "date": "2026-12-01",
+   "start": "03:35",
+   "channel": "TOKYO MX1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYFw4rTQAM",
+   "program_id": 717027
+  },
+  {
+   "title": "深夜のダイアン　うろ覚え歌謡祭‼津田＆ニューヨーク＆高野が大熱唱！",
+   "date": "2026-12-02",
+   "start": "01:55",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYQQoARgAM",
+   "program_id": 950087
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす",
+   "date": "2026-12-03",
+   "start": "00:00",
+   "channel": "tvk1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYmA4CXkAM",
+   "program_id": 717027
+  },
+  {
+   "title": "🈑ダイアンのガチで！ごめんやす #238",
+   "date": "2026-12-03",
+   "start": "20:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYgEJnhgAE",
+   "program_id": 718746
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす🅂",
+   "date": "2026-12-03",
+   "start": "23:00",
+   "channel": "テレ玉1",
+   "genre": "",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYnQ4HJQAM",
+   "program_id": 717027
+  },
+  {
+   "title": "🈑ダイアンのガチで！ごめんやす #238",
+   "date": "2026-12-05",
+   "start": "09:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAEJnvQAE",
+   "program_id": 718746
+  },
+  {
+   "title": "どえらい大学。福井県立大学編　恐竜と海洋資源を地域の力に！🈑",
+   "date": "2026-12-05",
+   "start": "20:30",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQIY8kAM",
+   "program_id": 961174
+  },
+  {
+   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
+   "date": "2026-11-23",
+   "start": "23:30",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14218863",
+   "program_id": null
+  },
+  {
+   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
+   "date": "2026-11-30",
+   "start": "23:30",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14261834",
+   "program_id": null
+  }
+ ]
+}
