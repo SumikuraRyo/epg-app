@@ -1,0 +1,51 @@
+name: EPG update
+
+# 1日3回（JST 09:07 / 17:07 / 翌01:07）フィードを取得してJSON化し、
+# アプリ一式を gh-pages ブランチへ公開する。
+on:
+  schedule:
+    - cron: "7 0,8,16 * * *"   # UTC表記。JST = UTC+9
+  workflow_dispatch:            # 手動実行ボタンも使えるようにする
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Convert XMLTV feeds to JSON
+        run: python3 scripts/convert.py
+
+      # タレント番組データは1日1回だけ更新する（01:07 JSTの実行時 = UTC 16時台）。
+      # bangumi.org への負荷を抑えるため、他の2回の実行ではスキップする。
+      # 対象タレントはリポジトリ直下の talents.txt（1行1名）が正。
+      # 名前→ID解決も含め fetch_all_talents.py が自動で行う。
+      - name: Refresh talent programs (once a day)
+        run: |
+          if [ "$(date -u +%H)" = "16" ]; then
+            python3 scripts/fetch_all_talents.py
+          else
+            echo "skip talent refresh (not the 01:07 JST run)"
+          fi
+
+      - name: Assemble public site (app + data)
+        run: |
+          mkdir -p public
+          cp -r app/. public/
+          cp -r data public/data
+          # ルートに置くことで GitHub Pages のトップがそのままアプリになる
+          ls -R public | head -50
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
