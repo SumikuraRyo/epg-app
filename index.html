@@ -332,7 +332,7 @@ function openDetail(p){
   $("#line-btn").style.display = isRadio ? "none" : "";
   $("#share-btn").style.display = isRadio ? "none" : "";
   const text = reserveText(p);
-  $("#line-btn").href = "https://line.me/R/msg/text/?" + encodeURIComponent(text);
+  $("#line-btn").href = "https://line.me/R/oaMessage/%40852wazzz/?" + encodeURIComponent(text);
   $("#share-btn").onclick = async ()=>{ if (navigator.share) { try{ await navigator.share({text}); }catch(e){} } else { location.href = $("#line-btn").href; } };
   $("#detail").showModal();
 }
