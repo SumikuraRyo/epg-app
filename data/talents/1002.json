@@ -4,40 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-11-28T22:28:31+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-11-29T06:53:05+09:00",
+ "tv_count": 16,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "スクール革命！冬太り解消！野田クリ先生と美ボディ目指すビューティーマッスルSP🈑",
-   "date": "2026-11-29",
-   "start": "11:45",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQQLKIAM",
-   "program_id": 2060
-  },
-  {
-   "title": "スイッチインタビュー「若林正恭×長久允」ＥＰ１🈑🈞",
-   "date": "2026-11-29",
-   "start": "14:30",
-   "channel": "NHKEテレ１東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQIV_8AM",
-   "program_id": 756297
-  },
-  {
-   "title": "スイッチインタビュー「若林正恭×長久允」ＥＰ２🈑🈞",
-   "date": "2026-11-29",
-   "start": "15:00",
-   "channel": "NHKEテレ１東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQIWAIAM",
-   "program_id": 756297
-  },
   {
    "title": "ベスコングルメ★秋の京都嵐山SP！渡月橋近くの旅館が誇る京野菜和牛味噌鍋へ🈑🈖",
    "date": "2026-11-29",

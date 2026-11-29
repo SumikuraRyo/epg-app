@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-11-28T22:27:20+09:00",
- "tv_count": 20,
+ "fetched_at": "2026-11-29T06:51:51+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "いろはに千鳥🈑🅂🈞",
-   "date": "2026-11-29",
-   "start": "13:00",
-   "channel": "テレ玉1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXnQ4G2kAM",
-   "program_id": 223511
-  },
   {
    "title": "千鳥の鬼レンチャン◆タッグＳＰ第２夜…レジェンドも新世代歌姫も伊達じゃない！🈑",
    "date": "2026-11-29",
@@ -196,7 +186,7 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQgfVoAM",
-   "program_id": -1
+   "program_id": 692312
   },
   {
    "title": "テレビ千鳥　ＤＡＩＧＯＳ´キッチン　クリスマスＳＰ🈑",

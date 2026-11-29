@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-11-28T22:27:24+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-11-29T06:51:56+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "一茂×かまいたちゲンバ▼一茂が惚れた静岡わさび農家＆富士山の恵！うなぎ二段重🈑",
-   "date": "2026-11-29",
-   "start": "10:25",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQQLJ8AM",
-   "program_id": 897923
-  },
   {
    "title": "千鳥の鬼レンチャン◆タッグＳＰ第２夜…レジェンドも新世代歌姫も伊達じゃない！🈑",
    "date": "2026-11-29",
@@ -159,7 +149,7 @@
    "program_id": -1
   },
   {
-   "title": "一茂×かまいたちゲンバ🈑",
+   "title": "一茂×かまいたちゲンバ▼常識を超えてる⁉絶品たこ焼き&麻婆豆腐！進化のゲンバ🈑",
    "date": "2026-12-06",
    "start": "10:25",
    "channel": "日テレ1",
@@ -176,7 +166,7 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQgfVoAM",
-   "program_id": -1
+   "program_id": 692312
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

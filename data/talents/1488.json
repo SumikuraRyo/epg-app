@@ -4,30 +4,10 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-11-28T22:26:52+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-11-29T06:51:20+09:00",
+ "tv_count": 12,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "サンデー・ジャポン 革ジャンCEO復帰の裏でトランプ氏介入？▽巨人ドラ1織田と初面談",
-   "date": "2026-11-29",
-   "start": "09:54",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQYx0QAM",
-   "program_id": 688
-  },
-  {
-   "title": "上田晋也のサンデーＱ🈑今知るべき最新AI事情！人類への影響は▼奨学金利率上限3％に",
-   "date": "2026-11-29",
-   "start": "11:35",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQYx0UAM",
-   "program_id": 984560
-  },
   {
    "title": "Ｇｏｉｎｇ！🈑超速報！バスケ日本代表W杯出場権獲得へ大一番▼八村塁×上田晋也",
    "date": "2026-11-29",
@@ -69,7 +49,7 @@
    "program_id": 265621
   },
   {
-   "title": "ナゾトレＭＡＸＸＸ★日本中が熱狂した平成の瞬間★渋谷８百ｍ＆１０９に１万人行列🈑",
+   "title": "ナゾトレＭＡＸＸＸ★日本中が熱狂した瞬間１０連発★渋谷１㎞＆１０９に１万人行列🈑",
    "date": "2026-12-03",
    "start": "21:00",
    "channel": "フジテレビ",
@@ -126,7 +106,7 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQoBgkAM",
-   "program_id": -1
+   "program_id": 30116
   },
   {
    "title": "上田晋也のサンデーＱ🈑",

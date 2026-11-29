@@ -4,20 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-11-28T22:26:44+09:00",
- "tv_count": 22,
+ "fetched_at": "2026-11-29T06:51:13+09:00",
+ "tv_count": 21,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "Aランクパーティを離脱した俺は、元… #01-#09・特別編 🈑",
-   "date": "2026-11-29",
-   "start": "09:00",
-   "channel": "AT－X",
-   "genre": "アニメ／特撮",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgFN4qsAI",
-   "program_id": -1
-  },
   {
    "title": "Aランクパーティを離脱した俺は、元… #10-#24 🈑",
    "date": "2026-11-29",
@@ -259,16 +249,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-11-24",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14223587",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-11-24",
    "start": "00:00",
@@ -276,6 +256,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14149029",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-11-24",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14223587",
    "program_id": null
   },
   {
@@ -299,16 +289,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-11-26",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14224387",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-11-26",
    "start": "01:00",
@@ -316,6 +296,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14149083",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-11-26",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14224387",
    "program_id": null
   },
   {
