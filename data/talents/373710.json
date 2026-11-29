@@ -4,19 +4,8 @@
  "reading": "コタケセイギカン",
  "group": "",
  "source_url": "https://bangumi.org/talents/373710",
- "fetched_at": "2026-11-29T06:50:56+09:00",
- "tv_count": 1,
+ "fetched_at": "2026-11-29T16:52:01+09:00",
+ "tv_count": 0,
  "radio_count": 0,
- "programs": [
-  {
-   "title": "ＴＲＡＤＥ　ＲＯＯＭ　＃８🈑🈞",
-   "date": "2026-11-30",
-   "start": "00:10",
-   "channel": "テレビ朝日",
-   "genre": "福祉",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwQoPR8AM",
-   "program_id": 1009594
-  }
- ]
+ "programs": []
 }

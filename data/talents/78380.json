@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-11-29T06:52:04+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-11-29T16:53:05+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
@@ -117,6 +117,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQgXdMAM",
    "program_id": 924003
+  },
+  {
+   "title": "帰れマンデー見っけ隊！！🈑",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQoBx8AM",
+   "program_id": 438256
+  },
+  {
+   "title": "サンド＆キスマイの気になるマン🈑",
+   "date": "2026-12-07",
+   "start": "20:40",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQoByIAM",
+   "program_id": -1
+  },
+  {
+   "title": "Ｅテレ２３５５　月曜日🈑",
+   "date": "2026-12-07",
+   "start": "23:55",
+   "channel": "NHKEテレ１東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQIaf8AM",
+   "program_id": 4592
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

@@ -4,8 +4,8 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-11-29T06:52:27+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-11-29T16:53:28+09:00",
+ "tv_count": 8,
  "radio_count": 0,
  "programs": [
   {
@@ -67,6 +67,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQYyD4AM",
    "program_id": 650776
+  },
+  {
+   "title": "🈢５時に夢中！🈓",
+   "date": "2026-12-07",
+   "start": "17:00",
+   "channel": "TOKYO MX1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZlw4sYYAM",
+   "program_id": 185644
+  },
+  {
+   "title": "月曜から夜ふかし🈑",
+   "date": "2026-12-07",
+   "start": "22:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQQLaAAM",
+   "program_id": 34573
   }
  ]
 }

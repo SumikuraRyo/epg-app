@@ -4,50 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-11-29T06:51:13+09:00",
- "tv_count": 21,
+ "fetched_at": "2026-11-29T16:52:16+09:00",
+ "tv_count": 18,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "Aランクパーティを離脱した俺は、元… #10-#24 🈑",
-   "date": "2026-11-29",
-   "start": "13:30",
-   "channel": "AT－X",
-   "genre": "アニメ／特撮",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgFN4qwAI",
-   "program_id": -1
-  },
-  {
-   "title": "全日本フィギュア特別編ミライ、覚醒－Ｂｅｙｏｎｄ　ｔｈｅ　Ｃｈａｌｌｅｎｇｅ－🈑",
-   "date": "2026-11-29",
-   "start": "16:00",
-   "channel": "フジテレビ",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQgfN4AM",
-   "program_id": 1017480
-  },
-  {
-   "title": "有吉ぃぃeeeee!【新スイカゲーム＆ロックマン】奇跡のスイカ連発でノリノリ絶好調〜🈑",
-   "date": "2026-11-29",
-   "start": "22:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQwGwAAM",
-   "program_id": 477624
-  },
-  {
-   "title": "乃木坂工事中【奮闘！無限ループヒット祈願　心を一つに奇跡を狙う】🈑",
-   "date": "2026-11-30",
-   "start": "00:20",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwQwGwUAM",
-   "program_id": 241078
-  },
   {
    "title": "ウィークリーランキング on YouTube▼M!LK、XG 他",
    "date": "2026-12-01",
@@ -219,14 +179,14 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂46の「の」",
-   "date": "2026-11-22",
-   "start": "18:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14206883",
-   "program_id": null
+   "title": "乃木坂工事中🈑",
+   "date": "2026-12-07",
+   "start": "00:20",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQwHMYAM",
+   "program_id": 241078
   },
   {
    "title": "レコメン！ 22時～23時",
@@ -289,16 +249,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-11-26",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14149083",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-11-26",
    "start": "01:00",
@@ -306,6 +256,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14224387",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-11-26",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14149083",
    "program_id": null
   },
   {
@@ -389,16 +349,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14214405",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-03",
    "start": "01:00",
@@ -409,6 +359,16 @@
    "program_id": null
   },
   {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-03",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14214405",
+   "program_id": null
+  },
+  {
    "title": "ベルク presents 乃木坂46の乃木坂に相談だ！",
    "date": "2026-12-04",
    "start": "20:30",
@@ -416,6 +376,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14263133",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46の「の」",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14272351",
    "program_id": null
   }
  ]

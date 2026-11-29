@@ -4,8 +4,8 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-11-29T06:53:20+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-11-29T16:54:21+09:00",
+ "tv_count": 9,
  "radio_count": 4,
  "programs": [
   {
@@ -87,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQQLYUAM",
    "program_id": 415
+  },
+  {
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-07",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQYyGEAM",
+   "program_id": 646577
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",

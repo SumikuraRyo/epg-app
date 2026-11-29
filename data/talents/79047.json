@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-11-29T06:51:51+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-11-29T16:52:53+09:00",
+ "tv_count": 20,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥の鬼レンチャン◆タッグＳＰ第２夜…レジェンドも新世代歌姫も伊達じゃない！🈑",
-   "date": "2026-11-29",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQgXBQAM",
-   "program_id": 613111
-  },
   {
    "title": "千鳥の相席食堂 #289",
    "date": "2026-11-30",
@@ -197,6 +187,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQoBi8AM",
    "program_id": 452956
+  },
+  {
+   "title": "[無料]千鳥の相席食堂 #291",
+   "date": "2026-12-07",
+   "start": "01:00",
+   "channel": "スカイA",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgD6dewAI",
+   "program_id": -1
+  },
+  {
+   "title": "[無料]千鳥の相席食堂 #351",
+   "date": "2026-12-07",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgD6de0AI",
+   "program_id": -1
   }
  ]
 }

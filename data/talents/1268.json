@@ -4,40 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-11-29T06:52:35+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-11-29T16:53:35+09:00",
+ "tv_count": 10,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「やかましい家」",
-   "date": "2026-11-29",
-   "start": "16:00",
-   "channel": "ＢＳ朝日 ４Ｋ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgCXLIIBQ",
-   "program_id": 486101
-  },
-  {
-   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「やかましい家」",
-   "date": "2026-11-29",
-   "start": "16:00",
-   "channel": "BS朝日1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgCXLIIAE",
-   "program_id": 22288
-  },
-  {
-   "title": "ポツンと一軒家　火事を乗り越え…親から継ぐ山を美しい庭園に！花々と蝶が彩る絶景🈑",
-   "date": "2026-11-29",
-   "start": "19:54",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXgQoPRoAM",
-   "program_id": 473063
-  },
   {
    "title": "下落合焼とりムービー",
    "date": "2026-11-30",
@@ -82,21 +52,21 @@
    "title": "所さんの世田谷ベース　第475回「やっぱムード歌謡だろ。」🈑",
    "date": "2026-12-05",
    "start": "22:00",
-   "channel": "BSフジ・181",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAC1NmYAE",
-   "program_id": 15894
-  },
-  {
-   "title": "所さんの世田谷ベース　第475回「やっぱムード歌謡だろ。」🈑",
-   "date": "2026-12-05",
-   "start": "22:00",
    "channel": "ＢＳフジ４Ｋ",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZAC1NmYBQ",
    "program_id": 484815
+  },
+  {
+   "title": "所さんの世田谷ベース　第475回「やっぱムード歌謡だろ。」🈑",
+   "date": "2026-12-05",
+   "start": "22:00",
+   "channel": "BSフジ・181",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAC1NmYAE",
+   "program_id": 15894
   },
   {
    "title": "所さんの目がテン！🈑かがくの里収穫祭！所＆民生＆トータスで秋の味覚をその場で食す",
