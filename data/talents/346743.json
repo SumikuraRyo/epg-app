@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-11-30T07:35:42+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-11-30T21:04:40+09:00",
+ "tv_count": 2,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "太田上田〜ニシダが大人の階段上る回〜",
-   "date": "2026-12-01",
-   "start": "22:30",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYGw4RawAM",
-   "program_id": 265621
-  },
   {
    "title": "競馬魂　#58「今年の小籔は一味違う！大万馬券の連続炸裂なるか!?」",
    "date": "2026-12-02",

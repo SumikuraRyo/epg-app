@@ -4,30 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-11-30T07:35:51+09:00",
- "tv_count": 18,
+ "fetched_at": "2026-11-30T21:04:49+09:00",
+ "tv_count": 19,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "ウィークリーランキング on YouTube▼M!LK、XG 他",
-   "date": "2026-12-01",
-   "start": "01:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYAFCwwcAI",
-   "program_id": -1
-  },
-  {
-   "title": "乃木坂スター誕生！SIX　＃72　スタ誕LIVE名場面プレイバック＆徹底解剖SP",
-   "date": "2026-12-01",
-   "start": "01:29",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYAQQLMwAM",
-   "program_id": 925690
-  },
   {
    "title": "ビルボードジャパンカウントダウン50▼原因は自分にある。、EBiDAN 他",
    "date": "2026-12-01",
@@ -37,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmYAFCwwwAI",
    "program_id": -1
+  },
+  {
+   "title": "めざましテレビ【１２月に東京２０℃超か／独占ミセス着物姿に】🈓",
+   "date": "2026-12-01",
+   "start": "05:25",
+   "channel": "フジテレビ",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmYAQgXIwAM",
+   "program_id": 42
   },
   {
    "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
@@ -189,44 +179,24 @@
    "program_id": 241078
   },
   {
-   "title": "レコメン！ 22時～23時",
-   "date": "2026-11-23",
-   "start": "22:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14223585",
-   "program_id": null
+   "title": "乃木坂スター誕生！ＳＩＸ",
+   "date": "2026-12-08",
+   "start": "01:35",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwQQLaYAM",
+   "program_id": 925690
   },
   {
-   "title": "レコメン！ 23時～24時",
-   "date": "2026-11-23",
-   "start": "23:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14223586",
-   "program_id": null
-  },
-  {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-11-24",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14223587",
-   "program_id": null
-  },
-  {
-   "title": "レコメン！",
-   "date": "2026-11-24",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14149029",
-   "program_id": null
+   "title": "乃木坂46 スペシャル",
+   "date": "2026-12-08",
+   "start": "20:00",
+   "channel": "MusicJapan",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwFB33oAI",
+   "program_id": -1
   },
   {
    "title": "乃木坂46 柴田柚菜のDreaming time",
@@ -249,16 +219,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-11-26",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14224387",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-11-26",
    "start": "01:00",
@@ -266,6 +226,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14149083",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-11-26",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14224387",
    "program_id": null
   },
   {
@@ -309,16 +279,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！",
-   "date": "2026-12-01",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14214360",
-   "program_id": null
-  },
-  {
    "title": "レコメン！ 24時～25時",
    "date": "2026-12-01",
    "start": "00:00",
@@ -326,6 +286,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14256769",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2026-12-01",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14214360",
    "program_id": null
   },
   {
@@ -349,16 +319,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14257871",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-03",
    "start": "01:00",
@@ -366,6 +326,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14214405",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-03",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14257871",
    "program_id": null
   },
   {
@@ -386,6 +356,46 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14272351",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 22時～23時",
+   "date": "2026-12-07",
+   "start": "22:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14289896",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 23時～24時",
+   "date": "2026-12-07",
+   "start": "23:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14289897",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2026-12-08",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14243239",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-08",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14289898",
    "program_id": null
   }
  ]

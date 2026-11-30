@@ -4,30 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-11-30T07:36:43+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-11-30T21:05:41+09:00",
+ "tv_count": 13,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "帰れマンデー見っけ隊！！　３時間ＳＰ🈑",
-   "date": "2026-11-30",
-   "start": "19:00",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwQoPh8AM",
-   "program_id": 438256
-  },
-  {
-   "title": "Ｅテレ２３５５　月曜日🈑",
-   "date": "2026-11-30",
-   "start": "23:55",
-   "channel": "NHKEテレ１東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwQIWo0AM",
-   "program_id": 4592
-  },
   {
    "title": "バナナサンド☆人気ガールズグループME:Iのメインボーカルがハモリ我慢SP🈖🈑🈓",
    "date": "2026-12-01",
@@ -147,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZgQIaf8AM",
    "program_id": 4592
+  },
+  {
+   "title": "バナナサンド🈖🈑🈓",
+   "date": "2026-12-08",
+   "start": "20:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwQYyIsAM",
+   "program_id": 566326
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

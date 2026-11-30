@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-11-30T07:36:30+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-11-30T21:05:28+09:00",
+ "tv_count": 21,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ノブゴルフクラシック　#34「歴史に残るデッドヒート!?」",
-   "date": "2026-11-30",
-   "start": "22:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwEzDJYAI",
-   "program_id": -1
-  },
-  {
-   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃８🈑",
-   "date": "2026-11-30",
-   "start": "23:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwQQLMkAM",
-   "program_id": 1010681
-  },
   {
    "title": "華大さんと千鳥くん　料理対決企画「リストランテ華丸」に生田絵梨花が来店🈑🈓",
    "date": "2026-12-01",
@@ -197,6 +177,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZgQQLaIAM",
    "program_id": 1010681
+  },
+  {
+   "title": "千鳥のクセがスゴいネタGP　#13　　人気芸人たちが“クセがスゴいネタ”を披露！",
+   "date": "2026-12-08",
+   "start": "00:30",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwEzD7wAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥の相席食堂 #352",
+   "date": "2026-12-08",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwD6dg4AI",
+   "program_id": -1
+  },
+  {
+   "title": "華大さんと千鳥くん🈑🈓",
+   "date": "2026-12-08",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwQgXmgAM",
+   "program_id": 648585
+  },
+  {
+   "title": "テレビ千鳥🈑",
+   "date": "2026-12-08",
+   "start": "23:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwQoCBIAM",
+   "program_id": 452956
   }
  ]
 }

@@ -4,30 +4,10 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-11-30T07:37:06+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-11-30T21:06:05+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈢５時に夢中！　★マツコ＆若林▼ＡＤが訪れた観光地を旅の写真から見破れ！🈓",
-   "date": "2026-11-30",
-   "start": "17:00",
-   "channel": "TOKYO MX1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmX1w4rQQAM",
-   "program_id": 185644
-  },
-  {
-   "title": "月曜から夜ふかし【芸術の秋！夜ふかし的絵画コンクール】🈑",
-   "date": "2026-11-30",
-   "start": "22:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwQQLMcAM",
-   "program_id": 34573
-  },
   {
    "title": "マツコの知らない世界　冬に沁みる！立ち食いカレーそば＆謎だらけ！日本の住所・地名",
    "date": "2026-12-01",
@@ -59,7 +39,7 @@
    "program_id": -1
   },
   {
-   "title": "週刊さんまとマツコ🈖🈑",
+   "title": "週刊さんまとマツコ🈖🈑 大食いぽっちゃりアイドルの超高カロリー食生活に完全密着",
    "date": "2026-12-06",
    "start": "13:00",
    "channel": "TBS1",
@@ -87,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZgQQLaAAM",
    "program_id": 34573
+  },
+  {
+   "title": "マツコの知らない世界🈖🈑【毎週火曜よる８時５５分！マツコ仰天！驚きの世界】",
+   "date": "2026-12-08",
+   "start": "20:55",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwQYyI0AM",
+   "program_id": 24863
   }
  ]
 }
