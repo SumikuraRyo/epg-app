@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-11-29T16:53:13+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-11-30T07:36:51+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZgQwHMYAM",
    "program_id": 241078
+  },
+  {
+   "title": "ＹＯＵは何しに日本へ？★福岡から北海道まで全国屋台ツアー＆穴場カレー店の隠し味🈑",
+   "date": "2026-12-07",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQwHQoAM",
+   "program_id": 36963
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

@@ -4,7 +4,7 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-11-29T16:54:06+09:00",
+ "fetched_at": "2026-11-30T07:37:44+09:00",
  "tv_count": 15,
  "radio_count": 4,
  "programs": [
@@ -159,16 +159,6 @@
    "program_id": 750197
   },
   {
-   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-11-29",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14214299",
-   "program_id": null
-  },
-  {
    "title": "オードリーのオールナイトニッポン",
    "date": "2026-11-29",
    "start": "01:00",
@@ -176,6 +166,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14235336",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-11-29",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14214299",
    "program_id": null
   },
   {

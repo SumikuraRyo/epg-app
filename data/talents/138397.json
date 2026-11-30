@@ -4,20 +4,10 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-11-29T16:53:43+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-11-30T07:37:21+09:00",
+ "tv_count": 2,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "下落合焼とりムービー",
-   "date": "2026-11-30",
-   "start": "13:30",
-   "channel": "東映チャンネル",
-   "genre": "映画",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwDa4IUAI",
-   "program_id": -1
-  },
   {
    "title": "ミュージックステーション　鈴木雅之＆AI名曲２連発・Ayumu Imazu「結び」🈑",
    "date": "2026-12-04",

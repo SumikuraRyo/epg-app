@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-11-29T16:52:53+09:00",
- "tv_count": 20,
+ "fetched_at": "2026-11-30T07:36:30+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥の相席食堂 #289",
-   "date": "2026-11-30",
-   "start": "01:00",
-   "channel": "スカイA",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwD6_cIAI",
-   "program_id": -1
-  },
-  {
-   "title": "千鳥の相席食堂 #291",
-   "date": "2026-11-30",
-   "start": "02:00",
-   "channel": "スカイA",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmXwD6_cMAI",
-   "program_id": -1
-  },
   {
    "title": "ノブゴルフクラシック　#34「歴史に残るデッドヒート!?」",
    "date": "2026-11-30",
@@ -179,7 +159,7 @@
    "program_id": 692312
   },
   {
-   "title": "テレビ千鳥　ＤＡＩＧＯＳ´キッチン　クリスマスＳＰ🈑",
+   "title": "テレビ千鳥　ＤＡＩＧＯ´Ｓキッチン　クリスマスＳＰ🈑",
    "date": "2026-12-06",
    "start": "22:15",
    "channel": "テレビ朝日",
@@ -207,6 +187,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZgD6de0AI",
    "program_id": -1
+  },
+  {
+   "title": "プラチナイト「大悟の芸人領収書」＆「ドラマＤＥＥＰ　十六夜膳房」🈑",
+   "date": "2026-12-07",
+   "start": "23:59",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQQLaIAM",
+   "program_id": 1010681
   }
  ]
 }
