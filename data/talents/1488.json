@@ -4,20 +4,10 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-11-30T21:04:56+09:00",
+ "fetched_at": "2026-12-01T15:29:31+09:00",
  "tv_count": 13,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "太田上田　〜ニシダが大人の階段上る回〜",
-   "date": "2026-12-01",
-   "start": "22:30",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYGw4RawAM",
-   "program_id": 265621
-  },
   {
    "title": "ナゾトレＭＡＸＸＸ★日本中が熱狂した瞬間１０連発★渋谷１㎞＆１０９に１万人行列🈑",
    "date": "2026-12-03",
@@ -109,7 +99,7 @@
    "program_id": 151
   },
   {
-   "title": "くりぃむナンタラ　クロちゃんのギャグで笑うのか検証‼「ノンストップクロちゃん」🈑",
+   "title": "くりぃむナンタラ　衝撃15分…クロちゃん自作動画で笑えるか実験‼上田屈辱の爆笑⁉🈑",
    "date": "2026-12-07",
    "start": "23:45",
    "channel": "テレビ朝日",
@@ -129,7 +119,7 @@
    "program_id": 265621
   },
   {
-   "title": "「上田と女がＤＥＥＰに吠える夜」＆「夜の音」🈑",
+   "title": "「上田と女がDEEPに吠える夜」＆「夜の音」🈑",
    "date": "2026-12-08",
    "start": "23:59",
    "channel": "日テレ1",
@@ -137,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZwQQLbsAM",
    "program_id": 984966
+  },
+  {
+   "title": "くりぃむクイズ　ミラクル９　２時間ＳＰ🈑",
+   "date": "2026-12-09",
+   "start": "19:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQoCSUAM",
+   "program_id": 25994
   }
  ]
 }

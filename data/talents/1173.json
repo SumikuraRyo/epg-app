@@ -4,30 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-11-30T21:05:04+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-01T15:29:38+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "おぎやはぎのハピキャン　〜新シーズン開幕！夏の福島で絆を深める〜🈑",
-   "date": "2026-12-01",
-   "start": "20:00",
-   "channel": "tvk1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYGA4CTcAM",
-   "program_id": 507856
-  },
-  {
-   "title": "オフ・ザ・ピッチ🈑",
-   "date": "2026-12-01",
-   "start": "22:54",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYAQQLOIAM",
-   "program_id": 885378
-  },
   {
    "title": "キキとカンリ「家の中のキケン」🈖🈑",
    "date": "2026-12-02",
@@ -127,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZ2A4CsYAM",
    "program_id": 507856
+  },
+  {
+   "title": "キキとカンリ　地しんのときの行動🈖🈑",
+   "date": "2026-12-09",
+   "start": "09:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQIbKEAM",
+   "program_id": 765201
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

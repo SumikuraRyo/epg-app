@@ -4,30 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-11-30T21:05:19+09:00",
- "tv_count": 22,
+ "fetched_at": "2026-12-01T15:29:54+09:00",
+ "tv_count": 21,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#225　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-01",
-   "start": "17:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYAEzDpkAI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ　#226　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-01",
-   "start": "17:35",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYAEzDpoAI",
-   "program_id": -1
-  },
   {
    "title": "全力！脱力タイムズ　#182　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-03",
@@ -189,7 +169,7 @@
    "program_id": 151
   },
   {
-   "title": "くりぃむナンタラ　クロちゃんのギャグで笑うのか検証‼「ノンストップクロちゃん」🈑",
+   "title": "くりぃむナンタラ　衝撃15分…クロちゃん自作動画で笑えるか実験‼上田屈辱の爆笑⁉🈑",
    "date": "2026-12-07",
    "start": "23:45",
    "channel": "テレビ朝日",
@@ -227,6 +207,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZwEzD84AI",
    "program_id": -1
+  },
+  {
+   "title": "くりぃむクイズ　ミラクル９　２時間ＳＰ🈑",
+   "date": "2026-12-09",
+   "start": "19:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQoCSUAM",
+   "program_id": 25994
   }
  ]
 }

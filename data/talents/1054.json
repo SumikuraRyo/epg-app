@@ -4,40 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-11-30T21:05:49+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-01T15:30:24+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "バナナサンド☆人気ガールズグループME:Iのメインボーカルがハモリ我慢SP🈖🈑🈓",
-   "date": "2026-12-01",
-   "start": "20:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYAQYx50AM",
-   "program_id": 566326
-  },
-  {
-   "title": "🈑ウォーキングのひむ太郎　「いと次郎が歩く！代官山〜恵比寿編」",
-   "date": "2026-12-01",
-   "start": "22:00",
-   "channel": "BS朝日1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYACXLNAAE",
-   "program_id": 680714
-  },
-  {
-   "title": "🈑ウォーキングのひむ太郎　「いと次郎が歩く！代官山～恵比寿編」",
-   "date": "2026-12-01",
-   "start": "22:00",
-   "channel": "ＢＳ朝日 ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYACXLNABQ",
-   "program_id": 720262
-  },
   {
    "title": "プレバト！！【俳句に手越祐也が初参戦★消しゴムはんこ芸術自慢の猛者たちが激突】🈑",
    "date": "2026-12-03",
@@ -127,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZwQYyIsAM",
    "program_id": 566326
+  },
+  {
+   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！千葉・幕張編」",
+   "date": "2026-12-08",
+   "start": "22:00",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwCXLmsBQ",
+   "program_id": 680685
+  },
+  {
+   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！千葉・幕張編」",
+   "date": "2026-12-08",
+   "start": "22:00",
+   "channel": "BS朝日1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwCXLmsAE",
+   "program_id": 680714
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

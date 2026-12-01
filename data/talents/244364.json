@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-11-30T21:06:35+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-01T15:31:09+09:00",
+ "tv_count": 9,
  "radio_count": 4,
  "programs": [
   {
@@ -67,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZFw4sIMAM",
    "program_id": 984975
+  },
+  {
+   "title": "有吉クイズ　傑作選　【Ｕ字工事・益子クッキングＱで新展開⁉】🈑",
+   "date": "2026-12-06",
+   "start": "00:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZQQoBS8AM",
+   "program_id": 688231
   },
   {
    "title": "ミラモンＧＯＬＤ🈑",
