@@ -4,20 +4,10 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-01T15:31:33+09:00",
+ "fetched_at": "2026-12-02T13:46:51+09:00",
  "tv_count": 9,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "ラヴィット！カンガルー赤ちゃん奇跡の瞬間をアンタ柴田が中継★アルピー酒井美肌計画",
-   "date": "2026-12-02",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQYx7MAM",
-   "program_id": 646577
-  },
   {
    "title": "見取り図の間取り図ミステリー！大家族＆謎空間スペシャル🈑",
    "date": "2026-12-03",
@@ -96,6 +86,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZwQYyH8AM",
+   "program_id": 646577
+  },
+  {
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-09",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQYyKAAM",
    "program_id": 646577
   },
   {

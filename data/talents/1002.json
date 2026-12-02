@@ -4,24 +4,14 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-01T15:31:17+09:00",
+ "fetched_at": "2026-12-02T13:46:34+09:00",
  "tv_count": 16,
  "radio_count": 4,
  "programs": [
   {
-   "title": "あちこちオードリー【ウエンツ＆丸山桂里奈＆ぱーてぃーちゃん】🈑",
-   "date": "2026-12-02",
-   "start": "00:40",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQwG4QAM",
-   "program_id": 534918
-  },
-  {
    "title": "アンパラレルド〜ニッポン発、世界へ〜🈑",
    "date": "2026-12-02",
-   "start": "23:06",
+   "start": "23:16",
    "channel": "テレ東",
    "genre": "ニュース／報道",
    "medium": "tv",
@@ -167,6 +157,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQwHVAAM",
    "program_id": 534918
+  },
+  {
+   "title": "アンパラレルド〜ニッポン発、世界へ〜🈑",
+   "date": "2026-12-09",
+   "start": "23:06",
+   "channel": "テレ東",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQwHXYAM",
+   "program_id": 985211
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",

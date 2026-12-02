@@ -4,50 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-01T15:29:23+09:00",
- "tv_count": 23,
+ "fetched_at": "2026-12-02T13:44:42+09:00",
+ "tv_count": 22,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "小峠英二のなんて美だ！",
-   "date": "2026-12-02",
-   "start": "00:00",
-   "channel": "TOKYO MX1",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYVw4rd0AM",
-   "program_id": 682228
-  },
-  {
-   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
-   "date": "2026-12-02",
-   "start": "04:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQFCwxgAI",
-   "program_id": -1
-  },
-  {
-   "title": "ノンストップ！▽ドンキ新業態東京進出食品特化型店の狙い▽乃木坂４６設楽ロス？🈑",
-   "date": "2026-12-02",
-   "start": "09:00",
-   "channel": "フジテレビ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQgXM8AM",
-   "program_id": 33932
-  },
-  {
-   "title": "ヒルナンデス！紅白出場EBiDAN参戦！1万円台日帰りバスツアー栃木！梨狩りも🈓",
-   "date": "2026-12-02",
-   "start": "11:55",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQQLPgAM",
-   "program_id": 12068
-  },
   {
    "title": "２０２６ＦＮＳ歌謡祭第１夜▼ＭＣ相葉雅紀フジテレビが贈る一夜限りの音楽の祭典🈑🈓",
    "date": "2026-12-02",
@@ -149,6 +109,16 @@
    "program_id": 921592
   },
   {
+   "title": "夜バゲット",
+   "date": "2026-12-05",
+   "start": "02:14",
+   "channel": "日テレ1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQQLUEAM",
+   "program_id": 582367
+  },
+  {
    "title": "乃木坂お試し中 #69",
    "date": "2026-12-05",
    "start": "10:30",
@@ -219,6 +189,26 @@
    "program_id": -1
   },
   {
+   "title": "小峠英二のなんて美だ！",
+   "date": "2026-12-09",
+   "start": "00:00",
+   "channel": "TOKYO MX1",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaFw4slwAM",
+   "program_id": 682228
+  },
+  {
+   "title": "漫画クリスタル【若手芸人のリアルを描いた話題作】『ニラメッコ』久世岳先生が登場",
+   "date": "2026-12-09",
+   "start": "03:35",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQwHVkAM",
+   "program_id": 1010879
+  },
+  {
    "title": "最新最強! 歌えるヒッツ【歌詞入り】▼乃木坂46 他",
    "date": "2026-12-09",
    "start": "05:00",
@@ -229,7 +219,7 @@
    "program_id": -1
   },
   {
-   "title": "波うららかに、めおと日和　みどころ🈑",
+   "title": "波うららかに、めおと日和　みどころ＜第９話のみどころを一足早くお届け！＞🈑",
    "date": "2026-12-09",
    "start": "22:54",
    "channel": "フジテレビ",
@@ -249,16 +239,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-11-26",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14224387",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-11-26",
    "start": "01:00",
@@ -266,6 +246,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14149083",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-11-26",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14224387",
    "program_id": null
   },
   {
@@ -309,16 +299,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-01",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14256769",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-12-01",
    "start": "00:00",
@@ -326,6 +306,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14214360",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-01",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14256769",
    "program_id": null
   },
   {

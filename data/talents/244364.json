@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-01T15:31:09+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-02T13:46:26+09:00",
+ "tv_count": 10,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "あのちゃんの電電電波♪",
-   "date": "2026-12-02",
-   "start": "02:10",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQwG4cAM",
-   "program_id": 790461
-  },
   {
    "title": "吉田と粗品と▽京都人の言い回し＆推しが売れるのがイヤ…ファン失格！？",
    "date": "2026-12-03",
@@ -99,6 +89,26 @@
    "program_id": 937052
   },
   {
+   "title": "令和に足りないテレビ　",
+   "date": "2026-12-09",
+   "start": "00:24",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQYyJMAM",
+   "program_id": 971041
+  },
+  {
+   "title": "あのちゃんの電電電波♪",
+   "date": "2026-12-09",
+   "start": "02:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQwHVMAM",
+   "program_id": 790461
+  },
+  {
    "title": "オールナイトニッポン",
    "date": "2026-11-28",
    "start": "01:00",
@@ -119,16 +129,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-05",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14243158",
-   "program_id": null
-  },
-  {
    "title": "霜降り明星のオールナイトニッポン",
    "date": "2026-12-05",
    "start": "01:00",
@@ -136,6 +136,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14263388",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-05",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14243158",
    "program_id": null
   }
  ]

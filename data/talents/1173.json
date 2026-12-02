@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-01T15:29:38+09:00",
+ "fetched_at": "2026-12-02T13:44:57+09:00",
  "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "キキとカンリ「家の中のキケン」🈖🈑",
-   "date": "2026-12-02",
-   "start": "09:00",
-   "channel": "NHKEテレ１東京",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQIXVAAM",
-   "program_id": 765201
-  },
   {
    "title": "アメトーーク！　車大好き芸人　〜１台じゃ足りない〜🈑",
    "date": "2026-12-03",
@@ -57,6 +47,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZAQQLU0AM",
    "program_id": 4368
+  },
+  {
+   "title": "ぶらサタ・有吉くんの正直さんぽ▼名店と貴重な体験がいっぱいの阿佐ヶ谷＆清澄白河🈑",
+   "date": "2026-12-05",
+   "start": "12:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZAQgXZYAM",
+   "program_id": 37137
   },
   {
    "title": "🈑おぎやはぎの愛車遍歴▽富士スピードウェイ６０周年‼舞台裏に番組初潜入",

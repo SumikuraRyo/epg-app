@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-01T15:30:07+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-02T13:45:25+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑OmOセレクション Y-tube大賞 Tuesday #25",
-   "date": "2026-12-02",
-   "start": "01:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQEJnWoAE",
-   "program_id": 1009698
-  },
-  {
-   "title": "🈑かまいたちの掟 #239",
-   "date": "2026-12-02",
-   "start": "17:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQEJnfEAE",
-   "program_id": 712591
-  },
   {
    "title": "かまいガチ　家庭科の道具箱…もう見ない自販機…「一番エモいの出そうぜ」第３弾🈑",
    "date": "2026-12-02",
@@ -157,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZwQgXmgAM",
    "program_id": 648585
+  },
+  {
+   "title": "🈑かまいたちの掟 #240",
+   "date": "2026-12-09",
+   "start": "17:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAEJoOkAE",
+   "program_id": 712591
   },
   {
    "title": "かまいガチ🈑",

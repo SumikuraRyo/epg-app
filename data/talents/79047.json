@@ -4,7 +4,7 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-01T15:30:02+09:00",
+ "fetched_at": "2026-12-02T13:45:20+09:00",
  "tv_count": 22,
  "radio_count": 0,
  "programs": [
@@ -219,14 +219,14 @@
    "program_id": 452956
   },
   {
-   "title": "華◆FILTER　私と彼の複雑な事情＃２［字］",
+   "title": "🈑特攻フルスインガー #3",
    "date": "2026-12-09",
-   "start": "05:00",
-   "channel": "LaLaTV",
-   "genre": "ドラマ",
+   "start": "07:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAE6_a0AI",
-   "program_id": -1
+   "event_url": "https://bangumi.org/tv_events/AmaAEJoNsAE",
+   "program_id": 849851
   }
  ]
 }
