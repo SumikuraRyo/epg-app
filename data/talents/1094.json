@@ -4,30 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-02T13:45:48+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-03T18:00:42+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#332「両国」",
-   "date": "2026-12-03",
-   "start": "10:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgEzDPMAI",
-   "program_id": -1
-  },
-  {
-   "title": "櫻井・有吉ＴＨＥ夜会🈑VIVANT×夜会差し入れバトル第二弾！",
-   "date": "2026-12-03",
-   "start": "21:50",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQYx-AAM",
-   "program_id": 310990
-  },
   {
    "title": "有吉くんの正直さんぽ　#333「後楽園」",
    "date": "2026-12-04",
@@ -157,6 +137,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZwCXLmwBQ",
    "program_id": 888415
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#334「池上」",
+   "date": "2026-12-10",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQEzDdwAI",
+   "program_id": -1
+  },
+  {
+   "title": "櫻井・有吉ＴＨＥ夜会🈑櫻井翔・有吉弘行がお届けする大人のバラエティ",
+   "date": "2026-12-10",
+   "start": "22:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQQYyM4AM",
+   "program_id": 310990
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#335「大井町」",
+   "date": "2026-12-11",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEzDfoAI",
+   "program_id": -1
   }
  ]
 }

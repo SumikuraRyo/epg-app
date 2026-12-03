@@ -4,30 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-02T13:46:26+09:00",
+ "fetched_at": "2026-12-03T18:01:19+09:00",
  "tv_count": 10,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "吉田と粗品と▽京都人の言い回し＆推しが売れるのがイヤ…ファン失格！？",
-   "date": "2026-12-03",
-   "start": "01:35",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQQLQQAM",
-   "program_id": 950276
-  },
-  {
-   "title": "ぐるナイ残り３戦！話題の俳優・高橋光臣と冬の私服ゴチ‼佐野が迷走で初自腹か⁉🈑🈓",
-   "date": "2026-12-03",
-   "start": "19:54",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQQLRsAM",
-   "program_id": 142
-  },
   {
    "title": "🈑霜降り明星のあてみなげ #74",
    "date": "2026-12-04",
@@ -79,7 +59,7 @@
    "program_id": 921819
   },
   {
-   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈑🈓",
+   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈓",
    "date": "2026-12-06",
    "start": "18:30",
    "channel": "テレ東",
@@ -89,7 +69,7 @@
    "program_id": 937052
   },
   {
-   "title": "令和に足りないテレビ　",
+   "title": "令和に足りないテレビ第７話　令和のテレビにはかつての自由さが足りない　MCせいや",
    "date": "2026-12-09",
    "start": "00:24",
    "channel": "TBS1",
@@ -107,6 +87,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQwHVMAM",
    "program_id": 790461
+  },
+  {
+   "title": "吉田と粗品と▽港区出身女性「もう一度港区に住みたい」",
+   "date": "2026-12-10",
+   "start": "00:59",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQQQLdkAM",
+   "program_id": 950276
+  },
+  {
+   "title": "ぐるナイ永作博美が初参戦！残り２戦忘年会ゴチ！佐野リンボー&倉科くまモン応援🈑🈓",
+   "date": "2026-12-10",
+   "start": "19:54",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQQQLfIAM",
+   "program_id": 142
   },
   {
    "title": "オールナイトニッポン",
@@ -129,16 +129,6 @@
    "program_id": null
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-05",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14263388",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-05",
    "start": "01:00",
@@ -146,6 +136,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14243158",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-05",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14263388",
    "program_id": null
   }
  ]

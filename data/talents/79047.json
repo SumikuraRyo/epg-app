@@ -4,60 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-02T13:45:20+09:00",
- "tv_count": 22,
+ "fetched_at": "2026-12-03T18:00:15+09:00",
+ "tv_count": 26,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ノブゴルフクラシック　#32「時松源藏プロと名門平川カントリーでガチ勝負！」",
-   "date": "2026-12-03",
-   "start": "00:30",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgEzDMkAI",
-   "program_id": -1
-  },
-  {
-   "title": "[初]千鳥の相席食堂 #351",
-   "date": "2026-12-03",
-   "start": "02:00",
-   "channel": "スカイA",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgD6dXEAI",
-   "program_id": -1
-  },
-  {
-   "title": "千鳥のクセスゴ！　#90　2時間SP",
-   "date": "2026-12-03",
-   "start": "03:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgEzDNAAI",
-   "program_id": -1
-  },
-  {
-   "title": "いろはに千鳥🈑▽武将様劇場　第二弾",
-   "date": "2026-12-03",
-   "start": "22:00",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYmw4RqgAM",
-   "program_id": 161597
-  },
-  {
-   "title": "[初]千鳥の相席食堂 #352",
-   "date": "2026-12-04",
-   "start": "02:00",
-   "channel": "スカイA",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwD6dYoAI",
-   "program_id": -1
-  },
   {
    "title": "千鳥のクセスゴ！　#98　　勢い十分の芸人たちがこん身のネタを披露！",
    "date": "2026-12-04",
@@ -189,7 +139,7 @@
    "program_id": 849851
   },
   {
-   "title": "華大さんと千鳥くん🈑🈓",
+   "title": "華大さんと千鳥くん　お尻頂上決戦「ケツ－１グランプリ」開幕🈑🈓",
    "date": "2026-12-08",
    "start": "22:00",
    "channel": "フジテレビ",
@@ -227,6 +177,96 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAEJoNsAE",
    "program_id": 849851
+  },
+  {
+   "title": "ノブゴルフクラシック　#33「相棒不在でノブピンチ!?」",
+   "date": "2026-12-10",
+   "start": "00:30",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQEzDbIAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥の相席食堂 #335",
+   "date": "2026-12-10",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQD6dkEAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥のクセスゴ！　#91　爆笑ネタ41連発SP",
+   "date": "2026-12-10",
+   "start": "03:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQEzDbkAI",
+   "program_id": -1
+  },
+  {
+   "title": "🈑特攻フルスインガー #4",
+   "date": "2026-12-10",
+   "start": "07:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQEJoP8AE",
+   "program_id": 849851
+  },
+  {
+   "title": "🈑特攻フルスインガー #5",
+   "date": "2026-12-10",
+   "start": "08:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQEJoQAAE",
+   "program_id": 849851
+  },
+  {
+   "title": "いろはに千鳥🈑▽武将様劇場　完結編",
+   "date": "2026-12-10",
+   "start": "22:00",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaWw4TlQAM",
+   "program_id": 161597
+  },
+  {
+   "title": "千鳥の相席食堂 #336",
+   "date": "2026-12-11",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagD6dlwAI",
+   "program_id": -1
+  },
+  {
+   "title": "🈑特攻フルスインガー #6",
+   "date": "2026-12-11",
+   "start": "07:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEJoSIAE",
+   "program_id": 849851
+  },
+  {
+   "title": "千鳥のクセスゴ！　#99　3時間SP",
+   "date": "2026-12-11",
+   "start": "18:50",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEzDgUAI",
+   "program_id": -1
   }
  ]
 }

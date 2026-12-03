@@ -4,19 +4,19 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-02T13:45:33+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-03T18:00:28+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
-   "title": "突破ファイル🈑万引きＧメン！全品レジ通過⁉高額商品消すトリック女▼草薙バイト",
-   "date": "2026-12-03",
-   "start": "19:00",
+   "title": "ＺＩＰ！遺体遺棄か行方不明女性の夫逮捕／阿部亮平と静電気発生率が高い県",
+   "date": "2026-12-04",
+   "start": "05:50",
    "channel": "日テレ1",
-   "genre": "バラエティ",
+   "genre": "情報／ワイドショー",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQQLRoAM",
-   "program_id": 457374
+   "event_url": "https://bangumi.org/tv_events/AmYwQQLS4AM",
+   "program_id": 12329
   },
   {
    "title": "ウワサのお客さま▼コストコＸｍａｓパーティー▼ＫＦＣに通う芸能人は？初公開裏側🈑",
@@ -49,7 +49,7 @@
    "program_id": 714636
   },
   {
-   "title": "サンド＆芦田愛菜の博士ちゃん　傑作選🈑",
+   "title": "サンド＆芦田愛菜の博士ちゃん　傑作選　何を作ってる？昭和レトロ工場クイズ🈑",
    "date": "2026-12-05",
    "start": "11:01",
    "channel": "テレビ朝日",
@@ -59,7 +59,7 @@
    "program_id": 567824
   },
   {
-   "title": "サンド＆芦田愛菜の博士ちゃん　１．５時間ＳＰ🈑",
+   "title": "サンド＆芦田愛菜の博士ちゃん　１．５時間ＳＰ　世界遺産スイス・衝撃リアル連発旅🈑",
    "date": "2026-12-05",
    "start": "18:30",
    "channel": "テレビ朝日",
@@ -79,7 +79,7 @@
    "program_id": -1
   },
   {
-   "title": "かのサンド◆伊達復活！仲良しＵ字工事と海ほたる散歩！㊙海底トンネル＆千葉グルメ🈑",
+   "title": "かのサンド◆祝！伊達みきお復帰！仲良しＵ字工事と海ほたる＆㊙海底トンネル探検！🈑",
    "date": "2026-12-06",
    "start": "10:00",
    "channel": "フジテレビ",
@@ -137,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQIbJQAM",
    "program_id": 4583
+  },
+  {
+   "title": "突破ファイル🈑史上最強の密輸犯を撃退！まるっと１時間空港税関SP",
+   "date": "2026-12-10",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQQQLfEAM",
+   "program_id": 457374
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

@@ -4,40 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-02T13:45:25+09:00",
+ "fetched_at": "2026-12-03T18:00:20+09:00",
  "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かまいガチ　家庭科の道具箱…もう見ない自販機…「一番エモいの出そうぜ」第３弾🈑",
-   "date": "2026-12-02",
-   "start": "23:15",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQoAhMAM",
-   "program_id": 594970
-  },
-  {
-   "title": "かまいまち【大阪上陸！ＵＳＪ＆かまいたちがガチ行きつけＳＰ】🈑",
-   "date": "2026-12-03",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQgfUQAM",
-   "program_id": 685124
-  },
-  {
-   "title": "川島・山内のマンガ沼★マンガ家ガチアンケート前編",
-   "date": "2026-12-04",
-   "start": "02:05",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQQLSYAM",
-   "program_id": 630960
-  },
   {
    "title": "かまいたちの知らんけど「かまいたち、ケンドーコバヤシ ほか」#175",
    "date": "2026-12-04",
@@ -129,7 +99,7 @@
    "program_id": 712591
   },
   {
-   "title": "華大さんと千鳥くん🈑🈓",
+   "title": "華大さんと千鳥くん　お尻頂上決戦「ケツ－１グランプリ」開幕🈑🈓",
    "date": "2026-12-08",
    "start": "22:00",
    "channel": "フジテレビ",
@@ -149,7 +119,7 @@
    "program_id": 712591
   },
   {
-   "title": "かまいガチ🈑",
+   "title": "かまいガチ　ピックルボール部！なにわ藤原＆ACEes浮所＆エース！みなみかわの逆襲🈑",
    "date": "2026-12-09",
    "start": "23:15",
    "channel": "テレビ朝日",
@@ -157,6 +127,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQoCRMAM",
    "program_id": 594970
+  },
+  {
+   "title": "川島・山内のマンガ沼★マンガ家ガチアンケート後編",
+   "date": "2026-12-11",
+   "start": "02:05",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQQLf0AM",
+   "program_id": 630960
+  },
+  {
+   "title": "かまいたちの知らんけど「かまいたち、藤崎マーケット」#182",
+   "date": "2026-12-11",
+   "start": "09:00",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagD-dzYAI",
+   "program_id": -1
+  },
+  {
+   "title": "かまいたちの知らんけど「同世代芸人バスツアー」#183",
+   "date": "2026-12-11",
+   "start": "10:30",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagD-dzgAI",
+   "program_id": -1
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

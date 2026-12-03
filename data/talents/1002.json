@@ -4,50 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-02T13:46:34+09:00",
+ "fetched_at": "2026-12-03T18:01:27+09:00",
  "tv_count": 16,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "アンパラレルド〜ニッポン発、世界へ〜🈑",
-   "date": "2026-12-02",
-   "start": "23:16",
-   "channel": "テレ東",
-   "genre": "ニュース／報道",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQwG6UAM",
-   "program_id": 985211
-  },
-  {
-   "title": "有吉くんの正直さんぽ　#332「両国」",
-   "date": "2026-12-03",
-   "start": "10:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgEzDPMAI",
-   "program_id": -1
-  },
-  {
-   "title": "[初]オードリーのNFL倶楽部 12",
-   "date": "2026-12-03",
-   "start": "22:30",
-   "channel": "日テレジータス",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgEB4sAAI",
-   "program_id": -1
-  },
-  {
-   "title": "オドぜひ🈑薩摩琵琶を広めたい／すぐ店員さんを好きになる、その後",
-   "date": "2026-12-04",
-   "start": "01:35",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQQLSUAM",
-   "program_id": 519849
-  },
   {
    "title": "オードリーのＮＦＬ倶楽部",
    "date": "2026-12-04",
@@ -169,14 +129,44 @@
    "program_id": 985211
   },
   {
-   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-11-29",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14214299",
-   "program_id": null
+   "title": "[初]オードリーのNFL倶楽部 13",
+   "date": "2026-12-10",
+   "start": "22:30",
+   "channel": "日テレジータス",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQEB4z8AI",
+   "program_id": -1
+  },
+  {
+   "title": "オドぜひ🈑中二からずっと七三分け",
+   "date": "2026-12-11",
+   "start": "01:35",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQQLfwAM",
+   "program_id": 519849
+  },
+  {
+   "title": "オードリーのＮＦＬ倶楽部",
+   "date": "2026-12-11",
+   "start": "02:35",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQQLeIAM",
+   "program_id": -1
+  },
+  {
+   "title": "オードリーのNFL倶楽部 13[再]",
+   "date": "2026-12-11",
+   "start": "09:30",
+   "channel": "日テレジータス",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEB40YAI",
+   "program_id": -1
   },
   {
    "title": "オードリーのオールナイトニッポン",
@@ -186,6 +176,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14235336",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-11-29",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14214299",
    "program_id": null
   },
   {

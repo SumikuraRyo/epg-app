@@ -4,60 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-02T13:45:12+09:00",
+ "fetched_at": "2026-12-03T18:00:08+09:00",
  "tv_count": 21,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#182　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-03",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgEzDNMAI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ　#197　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-03",
-   "start": "12:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgEzDPgAI",
-   "program_id": -1
-  },
-  {
-   "title": "ボクの女に手を出すな",
-   "date": "2026-12-03",
-   "start": "20:00",
-   "channel": "東映チャンネル",
-   "genre": "映画",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgDa4MsAI",
-   "program_id": -1
-  },
-  {
-   "title": "ナゾトレＭＡＸＸＸ★日本中が熱狂した瞬間１０連発★渋谷１㎞＆１０９に１万人行列🈑",
-   "date": "2026-12-03",
-   "start": "21:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQgXR8AM",
-   "program_id": 983915
-  },
-  {
-   "title": "くりぃむトーク！超体験！？グランプリ★９９岡村隆史参戦！人気伝説＆出川哲朗秘話🈑",
-   "date": "2026-12-03",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQgXSMAM",
-   "program_id": 1010988
-  },
   {
    "title": "全力！脱力タイムズ　#183　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-04",
@@ -217,6 +167,56 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQoCSUAM",
    "program_id": 25994
+  },
+  {
+   "title": "全力！脱力タイムズ　#185　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-10",
+   "start": "05:28",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQEzDbwAI",
+   "program_id": -1
+  },
+  {
+   "title": "くりぃむトーク！超体験！？グランプリ🈑",
+   "date": "2026-12-10",
+   "start": "23:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQQgXu8AM",
+   "program_id": 1010988
+  },
+  {
+   "title": "全力！脱力タイムズ　#186　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-11",
+   "start": "05:28",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEzDfQAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#201　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-11",
+   "start": "17:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEzDgIAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#202　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-11",
+   "start": "17:35",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEzDgMAI",
+   "program_id": -1
   }
  ]
 }

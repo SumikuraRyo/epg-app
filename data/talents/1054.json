@@ -4,30 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-02T13:45:40+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-03T18:00:35+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "プレバト【初挑戦！手越祐也ｖｓラスボス小林幸子！消しゴムはんこ★俳句は問題作】🈑",
-   "date": "2026-12-03",
-   "start": "19:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQYx94AM",
-   "program_id": 40063
-  },
-  {
-   "title": "名曲考察教室　プリプリ「Ｄｉａｍｏｎｄｓ」倉沢杏菜＆チャンカワイが考察🈑",
-   "date": "2026-12-03",
-   "start": "20:15",
-   "channel": "NHK総合1・東京",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQAbvgAM",
-   "program_id": 907263
-  },
   {
    "title": "サクサクヒムヒム×アニメ「薬屋のひとりごと」コラボＳＰ🈑",
    "date": "2026-12-05",

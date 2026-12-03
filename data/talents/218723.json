@@ -4,80 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-02T13:44:42+09:00",
+ "fetched_at": "2026-12-03T17:59:39+09:00",
  "tv_count": 22,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "２０２６ＦＮＳ歌謡祭第１夜▼ＭＣ相葉雅紀フジテレビが贈る一夜限りの音楽の祭典🈑🈓",
-   "date": "2026-12-02",
-   "start": "18:30",
-   "channel": "フジテレビ",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQQgfT4AM",
-   "program_id": 691480
-  },
-  {
-   "title": "推しが見つかる! 注目のガールズグループ特集▼乃木坂46、HANA 他",
-   "date": "2026-12-02",
-   "start": "22:30",
-   "channel": "エムオン!",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYQFFl_IAI",
-   "program_id": -1
-  },
-  {
-   "title": "漫画クリスタル【若手芸人のリアルを描いた話題作】『ニラメッコ』久世岳先生が登場🈑",
-   "date": "2026-12-03",
-   "start": "00:30",
-   "channel": "ＢＳテレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgCrInwAE",
-   "program_id": 977372
-  },
-  {
-   "title": "漫画クリスタル【若手芸人のリアルを描いた話題作】『ニラメッコ』久世岳先生が登場🈑",
-   "date": "2026-12-03",
-   "start": "00:30",
-   "channel": "ＢＳテレ東４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgCrInwBQ",
-   "program_id": 977373
-  },
-  {
-   "title": "波うららかに、めおと日和　＃０７🈞🈑🈖",
-   "date": "2026-12-03",
-   "start": "02:15",
-   "channel": "フジテレビ",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQgXOYAM",
-   "program_id": 1013320
-  },
-  {
-   "title": "スミ☆オシ　〜Ｅｎｔｅｒｔａｉｎｍｅｎｔ　ＳＨＯＷ〜🈑",
-   "date": "2026-12-03",
-   "start": "11:20",
-   "channel": "日テレ1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgQQLRQAM",
-   "program_id": 983902
-  },
-  {
-   "title": "ビルボードジャパンカウントダウン50▼原因は自分にある。、EBiDAN 他",
-   "date": "2026-12-03",
-   "start": "12:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgFCwysAI",
-   "program_id": -1
-  },
   {
    "title": "ビルボードジャパンカウントダウン50▼原因は自分にある。、EBiDAN 他",
    "date": "2026-12-04",
@@ -169,6 +99,16 @@
    "program_id": 241078
   },
   {
+   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
+   "date": "2026-12-08",
+   "start": "01:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwFCw1sAI",
+   "program_id": -1
+  },
+  {
    "title": "乃木坂スター誕生！ＳＩＸ",
    "date": "2026-12-08",
    "start": "01:35",
@@ -229,34 +169,64 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂46 小川彩のbaby baby maybe",
-   "date": "2026-11-26",
-   "start": "00:00",
-   "channel": "BAYFM78",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14221542",
-   "program_id": null
+   "title": "漫画クリスタル【ブラクロの作者来ちゃった】田畠裕基先生が出演！読者必見の超裏話🈑",
+   "date": "2026-12-10",
+   "start": "00:30",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQCrJCcAE",
+   "program_id": 977372
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-11-26",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14149083",
-   "program_id": null
+   "title": "漫画クリスタル【ブラクロの作者来ちゃった】田畠裕基先生が出演！読者必見の超裏話🈑",
+   "date": "2026-12-10",
+   "start": "00:30",
+   "channel": "ＢＳテレ東４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQCrJCcBQ",
+   "program_id": 977373
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-11-26",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14224387",
-   "program_id": null
+   "title": "いまアツいボーイズ＆ガールズグループ大集結！#4▼Stray Kids 他",
+   "date": "2026-12-10",
+   "start": "06:00",
+   "channel": "エムオン!",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQFFmGoAI",
+   "program_id": -1
+  },
+  {
+   "title": "乃木坂46 スペシャル",
+   "date": "2026-12-10",
+   "start": "14:00",
+   "channel": "MusicJapan",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQFB37YAI",
+   "program_id": -1
+  },
+  {
+   "title": "＜木曜劇場＞波うららかに、めおと日和　＃０９🈑🈖",
+   "date": "2026-12-10",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQQgXu0AM",
+   "program_id": 1010987
+  },
+  {
+   "title": "伊藤かりんのアナログゲーム同好会 #1",
+   "date": "2026-12-11",
+   "start": "16:00",
+   "channel": "メ〜テレNEXT",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEtj5sAI",
+   "program_id": -1
   },
   {
    "title": "ベルク presents 乃木坂46の乃木坂に相談だ！",
@@ -339,16 +309,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14214405",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-03",
    "start": "01:00",
@@ -356,6 +316,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14257871",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-03",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14214405",
    "program_id": null
   },
   {
@@ -426,6 +396,36 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14283887",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46 小川彩のbaby baby maybe",
+   "date": "2026-12-10",
+   "start": "00:00",
+   "channel": "BAYFM78",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14288019",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-10",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14291151",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-10",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14243284",
    "program_id": null
   }
  ]

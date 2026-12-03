@@ -4,20 +4,10 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-02T13:45:05+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-03T18:00:00+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト　（４６）🈑",
-   "date": "2026-12-03",
-   "start": "04:58",
-   "channel": "NHK BS",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYgBlaKoAE",
-   "program_id": 969193
-  },
   {
    "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト　（４６）🈑",
    "date": "2026-12-04",
@@ -116,6 +106,76 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQAgOAAM",
+   "program_id": 1002736
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-07",
+   "start": "23:47",
+   "channel": "NHK総合1・東京",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQAb-AAM",
+   "program_id": 969217
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-08",
+   "start": "00:45",
+   "channel": "NHK BS",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwBlfwIAE",
+   "program_id": 969193
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-08",
+   "start": "15:57",
+   "channel": "NHK BS",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwBlfwUAE",
+   "program_id": 969193
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-10",
+   "start": "04:58",
+   "channel": "NHK BS",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQBldycAE",
+   "program_id": 969193
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-10",
+   "start": "21:58",
+   "channel": "NHK BS",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQBlfwwAE",
+   "program_id": 969193
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-11",
+   "start": "15:57",
+   "channel": "NHK BS",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagBlfw4AE",
+   "program_id": -1
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-11",
+   "start": "23:43",
+   "channel": "NHK BS",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagBldy0AE",
    "program_id": -1
   }
  ]
