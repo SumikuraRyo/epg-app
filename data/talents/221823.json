@@ -4,20 +4,10 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-04T13:21:17+09:00",
+ "fetched_at": "2026-12-04T23:08:32+09:00",
  "tv_count": 9,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "夜明けのラヴィット！🈑",
-   "date": "2026-12-05",
-   "start": "05:45",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQYyBUAM",
-   "program_id": 789093
-  },
   {
    "title": "ダウンタウンのガキの使い！ジジ抜きに見取り図参戦で大波乱！罰ゲームは誰だ？🈑",
    "date": "2026-12-06",
@@ -97,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagQYyN8AM",
    "program_id": 646577
+  },
+  {
+   "title": "夜明けのラヴィット！🈑",
+   "date": "2026-12-12",
+   "start": "05:45",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQYyQAAM",
+   "program_id": 789093
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",

@@ -4,8 +4,8 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-04T13:19:24+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-04T23:06:32+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
@@ -117,6 +117,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagQQLgUAM",
    "program_id": 786693
+  },
+  {
+   "title": "天才！！カンパニー🈑",
+   "date": "2026-12-12",
+   "start": "11:25",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQQLiMAM",
+   "program_id": 4368
+  },
+  {
+   "title": "🈑おぎやはぎの愛車遍歴▽世界に数台⁉希少な旧車オーナーさん、いらっ車い！！",
+   "date": "2026-12-12",
+   "start": "21:00",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawCNSPMBQ",
+   "program_id": -1
+  },
+  {
+   "title": "🈑おぎやはぎの愛車遍歴▽世界に数台⁉希少な旧車オーナーさん、いらっ車い！！",
+   "date": "2026-12-12",
+   "start": "21:00",
+   "channel": "BS日テレ",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawCNSPMAE",
+   "program_id": 24402
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

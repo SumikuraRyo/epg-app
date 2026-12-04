@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-04T13:19:46+09:00",
- "tv_count": 26,
+ "fetched_at": "2026-12-04T23:06:57+09:00",
+ "tv_count": 27,
  "radio_count": 0,
  "programs": [
   {
@@ -267,6 +267,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagEJoTgAE",
    "program_id": 712901
+  },
+  {
+   "title": "千鳥の相席食堂 #337",
+   "date": "2026-12-12",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawD6dnQAI",
+   "program_id": -1
   }
  ]
 }

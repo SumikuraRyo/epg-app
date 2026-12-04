@@ -4,8 +4,8 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-04T13:19:17+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-04T23:06:24+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -147,6 +147,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaQQgXu8AM",
    "program_id": 1010988
+  },
+  {
+   "title": "土曜くりぃむ雑学🈑",
+   "date": "2026-12-12",
+   "start": "18:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQoDBoAM",
+   "program_id": 1011298
+  },
+  {
+   "title": "Ｇｏｉｎｇ！🈑生出演マーリンズ佐々木麟太郎▼フィギュアGPファイナル日本勢Vは？",
+   "date": "2026-12-12",
+   "start": "23:55",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQQLjYAM",
+   "program_id": 554
   }
  ]
 }

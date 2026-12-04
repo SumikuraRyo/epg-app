@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-04T13:20:16+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-04T23:07:28+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
   {
@@ -147,6 +147,56 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagEzDfoAI",
    "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#335「大井町」",
+   "date": "2026-12-12",
+   "start": "09:30",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawEzDhUAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉のお金発見　突撃！カネオくん　時代に合わせて進化！マネキンのヒミツ🈑🈞",
+   "date": "2026-12-12",
+   "start": "10:33",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQAciUAM",
+   "program_id": 513242
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#336「ナイトさんぽ」",
+   "date": "2026-12-12",
+   "start": "10:45",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawEzDhYAI",
+   "program_id": -1
+  },
+  {
+   "title": "ぶらサタ・タカトシ温水の路線バスで！　クリスマスこそ！サンリオピューロランド🈑",
+   "date": "2026-12-12",
+   "start": "12:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQgX2IAM",
+   "program_id": 313841
+  },
+  {
+   "title": "土曜プレミアム・有吉弘行のスキマ芸能ニュースアワード！【Ｍ！ＬＫ曽野㊙告白！】🈑",
+   "date": "2026-12-12",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQgX2wAM",
+   "program_id": 284
   }
  ]
 }

@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-04T13:19:52+09:00",
+ "fetched_at": "2026-12-04T23:07:03+09:00",
  "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑かまいたちの掟 #240",
-   "date": "2026-12-04",
-   "start": "22:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEJnkQAE",
-   "program_id": 712591
-  },
   {
    "title": "かまいたちの知らんけど「かまいたち、ブラックマヨネーズ小杉、銀シャリ」#200",
    "date": "2026-12-05",
@@ -147,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagEJoTwAE",
    "program_id": 712591
+  },
+  {
+   "title": "かまいたちの知らんけど「かまいたち、NON STYLE井上 ほか」#202",
+   "date": "2026-12-12",
+   "start": "12:00",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawD-d1AAI",
+   "program_id": -1
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

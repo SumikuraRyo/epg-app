@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-04T13:20:31+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-04T23:07:43+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
   {
@@ -117,6 +117,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagQwHcQAM",
    "program_id": 129
+  },
+  {
+   "title": "所さん！事件ですよ　伊能忠敬界わいがトレンド！？令和の「歩く」新常識🈑",
+   "date": "2026-12-12",
+   "start": "18:05",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQAckwAM",
+   "program_id": 191811
+  },
+  {
+   "title": "笑ってコラえて！▼大泉洋が沖縄県西表島で爆笑ダーツの旅！ハプニング続出🈑",
+   "date": "2026-12-12",
+   "start": "19:56",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQQLi4AM",
+   "program_id": 174
+  },
+  {
+   "title": "所さんの世田谷ベース第476回「所フェス2026やったよ！」🈑",
+   "date": "2026-12-12",
+   "start": "22:00",
+   "channel": "BSフジ・181",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawC1OPAAE",
+   "program_id": 15894
+  },
+  {
+   "title": "所さんの世田谷ベース第476回「所フェス2026やったよ！」🈑",
+   "date": "2026-12-12",
+   "start": "22:00",
+   "channel": "ＢＳフジ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawC1OPABQ",
+   "program_id": 484815
   }
  ]
 }

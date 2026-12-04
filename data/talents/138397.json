@@ -4,8 +4,8 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-04T13:20:39+09:00",
- "tv_count": 1,
+ "fetched_at": "2026-12-04T23:07:51+09:00",
+ "tv_count": 2,
  "radio_count": 0,
  "programs": [
   {
@@ -17,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZAQoBS4AM",
    "program_id": 703276
+  },
+  {
+   "title": "ブラタモリ　大阪ベイエリア▼大阪の賑わいの秘密はベイエリアにあり！？🈖🈑",
+   "date": "2026-12-12",
+   "start": "19:30",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQAcl4AM",
+   "program_id": 221177
   }
  ]
 }

@@ -4,30 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-04T13:20:00+09:00",
+ "fetched_at": "2026-12-04T23:07:11+09:00",
  "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑サンド伊達のコロッケあがってます▼なすなか興奮！冬の福井で絶品グルメ食べ尽くす",
-   "date": "2026-12-04",
-   "start": "22:00",
-   "channel": "ＢＳ-ＴＢＳ ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwChGkgBQ",
-   "program_id": 717096
-  },
-  {
-   "title": "🈑サンド伊達のコロッケあがってます▼なすなか興奮！冬の福井で絶品グルメ食べ尽くす",
-   "date": "2026-12-04",
-   "start": "22:00",
-   "channel": "BS-TBS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwChGhAAE",
-   "program_id": 714636
-  },
   {
    "title": "サンド＆芦田愛菜の博士ちゃん　傑作選　何を作ってる？昭和レトロ工場クイズ🈑",
    "date": "2026-12-05",
@@ -157,6 +137,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagChHGwAE",
    "program_id": 714636
+  },
+  {
+   "title": "帰れマンデー見っけ隊！！　傑作選🈑",
+   "date": "2026-12-12",
+   "start": "11:01",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQoDA4AM",
+   "program_id": -1
+  },
+  {
+   "title": "サンド＆芦田愛菜の博士ちゃん",
+   "date": "2026-12-12",
+   "start": "18:56",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQoDBsAM",
+   "program_id": 547812
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

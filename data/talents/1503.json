@@ -4,30 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-04T13:19:39+09:00",
+ "fetched_at": "2026-12-04T23:06:49+09:00",
  "tv_count": 19,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ【佐久間アナに楽曲制作のオファーが⁉活動への不安を告白】🈑🈖",
-   "date": "2026-12-04",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQgXWYAM",
-   "program_id": 239387
-  },
-  {
-   "title": "アリタチャンピオン2★くりぃむしちゅー有田×結成５年以下若手芸人",
-   "date": "2026-12-05",
-   "start": "00:48",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQYyAsAM",
-   "program_id": 1011240
-  },
   {
    "title": "土曜くりぃむ雑学　傑作選【思わず話したくなる雑学１８連発！】🈑",
    "date": "2026-12-05",
@@ -197,6 +177,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagQgXzIAM",
    "program_id": 239387
+  },
+  {
+   "title": "アリタチャンピオン2★くりぃむしちゅー有田が手掛ける新お笑い番組",
+   "date": "2026-12-12",
+   "start": "00:48",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQYyPYAM",
+   "program_id": 1011240
+  },
+  {
+   "title": "土曜くりぃむ雑学🈑",
+   "date": "2026-12-12",
+   "start": "18:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQoDBoAM",
+   "program_id": 1011298
   }
  ]
 }

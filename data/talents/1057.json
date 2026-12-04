@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-04T13:20:46+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-04T23:07:59+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
   {
@@ -37,6 +37,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQYyD4AM",
    "program_id": 650776
+  },
+  {
+   "title": "日テレ＋「明日は誰も知らない明石家さんま」🈑",
+   "date": "2026-12-12",
+   "start": "22:54",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQQLjMAM",
+   "program_id": 963468
+  },
+  {
+   "title": "さんまのお笑い向上委員会🈑",
+   "date": "2026-12-12",
+   "start": "23:10",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQgX20AM",
+   "program_id": 236868
   }
  ]
 }

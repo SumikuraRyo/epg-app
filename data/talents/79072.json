@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-04T13:21:09+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-04T23:08:25+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
@@ -127,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaXQ4HkIAM",
    "program_id": 717027
+  },
+  {
+   "title": "🈑ダイアンのガチで！ごめんやす #239",
+   "date": "2026-12-12",
+   "start": "09:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawEJoooAE",
+   "program_id": 718746
+  },
+  {
+   "title": "どえらい大学。挑戦も失敗も全力応援！？立命館大学🈑",
+   "date": "2026-12-12",
+   "start": "20:30",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQIctAAM",
+   "program_id": 961174
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
