@@ -4,20 +4,10 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-03T18:00:49+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-04T13:20:23+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "マツコ＆有吉　かりそめ天国　お酒に合う都内の絶品和菓子巡り🈑",
-   "date": "2026-12-04",
-   "start": "20:00",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQoBBAAM",
-   "program_id": 372790
-  },
   {
    "title": "鶴瓶の「スジナシ」 ゲスト:マツコデラックス",
    "date": "2026-12-05",
@@ -39,7 +29,7 @@
    "program_id": 650776
   },
   {
-   "title": "🈢５時に夢中！🈓",
+   "title": "🈢５時に夢中！　★若林カレンダーついに完成▼視聴者がマツコ＆若林に引越し相談🈓",
    "date": "2026-12-07",
    "start": "17:00",
    "channel": "TOKYO MX1",

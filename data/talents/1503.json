@@ -4,40 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-03T18:00:08+09:00",
- "tv_count": 21,
+ "fetched_at": "2026-12-04T13:19:39+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#183　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-04",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEzDQ4AI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ　#198　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-04",
-   "start": "17:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEzDR0AI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ　#199　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-04",
-   "start": "17:35",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEzDR4AI",
-   "program_id": -1
-  },
   {
    "title": "全力！脱力タイムズ【佐久間アナに楽曲制作のオファーが⁉活動への不安を告白】🈑🈖",
    "date": "2026-12-04",
@@ -49,7 +19,7 @@
    "program_id": 239387
   },
   {
-   "title": "アリタチャンピオン2★くりぃむしちゅー有田が手掛ける新お笑い番組",
+   "title": "アリタチャンピオン2★くりぃむしちゅー有田×結成５年以下若手芸人",
    "date": "2026-12-05",
    "start": "00:48",
    "channel": "TBS1",
@@ -179,7 +149,7 @@
    "program_id": -1
   },
   {
-   "title": "くりぃむトーク！超体験！？グランプリ🈑",
+   "title": "くりぃむトーク！超体験！？グランプリ★トラジャ中村血まみれ号泣＆良純天気で激怒🈑",
    "date": "2026-12-10",
    "start": "23:00",
    "channel": "フジテレビ",
@@ -217,6 +187,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagEzDgMAI",
    "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ【ディーン・フジオカ＆タイマ３号▼テレビを終わらせに⁉】🈑🈖",
+   "date": "2026-12-11",
+   "start": "23:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQgXzIAM",
+   "program_id": 239387
   }
  ]
 }

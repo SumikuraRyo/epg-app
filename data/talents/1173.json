@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-03T17:59:53+09:00",
+ "fetched_at": "2026-12-04T13:19:24+09:00",
  "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ＤａｙＤａｙ．【福士蒼汰＆志田彩良▽レインボー北海道道の駅▽週末天気】🈑",
-   "date": "2026-12-04",
-   "start": "09:00",
-   "channel": "日テレ1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQQLS8AM",
-   "program_id": 786693
-  },
   {
    "title": "有吉くんの正直さんぽ　#349「糀谷」",
    "date": "2026-12-05",
@@ -97,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZ2A4CsYAM",
    "program_id": 507856
+  },
+  {
+   "title": "オフ・ザ・ピッチ🈑",
+   "date": "2026-12-08",
+   "start": "22:54",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZwQQLbkAM",
+   "program_id": 885378
   },
   {
    "title": "キキとカンリ　地しんのときの行動🈖🈑",

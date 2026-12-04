@@ -4,30 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-03T17:59:39+09:00",
- "tv_count": 22,
- "radio_count": 20,
+ "fetched_at": "2026-12-04T13:19:09+09:00",
+ "tv_count": 20,
+ "radio_count": 21,
  "programs": [
-  {
-   "title": "ビルボードジャパンカウントダウン50▼原因は自分にある。、EBiDAN 他",
-   "date": "2026-12-04",
-   "start": "04:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwFCwzQAI",
-   "program_id": -1
-  },
-  {
-   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwFCwzwAI",
-   "program_id": -1
-  },
   {
    "title": "乃木坂46出演！東京パソコンクラブ",
    "date": "2026-12-05",
@@ -89,7 +69,7 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂工事中🈑",
+   "title": "乃木坂工事中【厳選！アクスタにしたい瞬間　貴重な名場面が続々！！】🈑",
    "date": "2026-12-07",
    "start": "00:20",
    "channel": "テレ東",
@@ -109,7 +89,7 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂スター誕生！ＳＩＸ",
+   "title": "乃木坂スター誕生！SIX　＃73　ヒグチアイとアニメ「進撃の巨人」EDテーマ熱唱",
    "date": "2026-12-08",
    "start": "01:35",
    "channel": "日テレ1",
@@ -209,7 +189,7 @@
    "program_id": -1
   },
   {
-   "title": "＜木曜劇場＞波うららかに、めおと日和　＃０９🈑🈖",
+   "title": "＜木曜劇場＞波うららかに、めおと日和　初めて語られる過去。胸に刻む今　＃０９🈑🈖",
    "date": "2026-12-10",
    "start": "22:00",
    "channel": "フジテレビ",
@@ -399,6 +379,16 @@
    "program_id": null
   },
   {
+   "title": "パンサー向井の#ふらっと",
+   "date": "2026-12-09",
+   "start": "08:30",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14305373",
+   "program_id": null
+  },
+  {
    "title": "乃木坂46 小川彩のbaby baby maybe",
    "date": "2026-12-10",
    "start": "00:00",
@@ -409,16 +399,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-10",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14291151",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-10",
    "start": "01:00",
@@ -426,6 +406,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14243284",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-10",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14291151",
    "program_id": null
   }
  ]

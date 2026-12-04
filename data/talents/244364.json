@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-03T18:01:19+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-04T13:20:54+09:00",
+ "tv_count": 12,
  "radio_count": 4,
  "programs": [
   {
@@ -29,7 +29,7 @@
    "program_id": 715796
   },
   {
-   "title": "霜降り明星せいやのスーパーキングTV",
+   "title": "霜降り明星せいやのスーパーキングTV　★MCせいやの秘密の夢！「御殿」風トーク番組",
    "date": "2026-12-05",
    "start": "08:00",
    "channel": "TOKYO MX1",
@@ -59,7 +59,7 @@
    "program_id": 921819
   },
   {
-   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈓",
+   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈑🈓",
    "date": "2026-12-06",
    "start": "18:30",
    "channel": "テレ東",
@@ -107,6 +107,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaQQQLfIAM",
    "program_id": 142
+  },
+  {
+   "title": "ＧＯＬＤＥＮ　ＭＩＣ〜伝説の幕開け〜",
+   "date": "2026-12-11",
+   "start": "00:59",
+   "channel": "日テレ1",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQQLfoAM",
+   "program_id": 1004242
+  },
+  {
+   "title": "🈑霜降り明星のあてみなげ #75",
+   "date": "2026-12-11",
+   "start": "22:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEJoTsAE",
+   "program_id": 935896
   },
   {
    "title": "オールナイトニッポン",

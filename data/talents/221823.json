@@ -4,20 +4,10 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-03T18:01:41+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-04T13:21:17+09:00",
+ "tv_count": 9,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "🈑OmOセレクション Y-tube大賞 Thursday #27",
-   "date": "2026-12-04",
-   "start": "03:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEJniMAE",
-   "program_id": 1009698
-  },
   {
    "title": "夜明けのラヴィット！🈑",
    "date": "2026-12-05",
@@ -37,16 +27,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQQLYUAM",
    "program_id": 415
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-07",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQYyGEAM",
-   "program_id": 646577
   },
   {
    "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
@@ -87,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaQQQLfUAM",
    "program_id": 679805
+  },
+  {
+   "title": "🈑Y-Tube大賞(12/10)",
+   "date": "2026-12-11",
+   "start": "00:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEJoRcAE",
+   "program_id": 751876
   },
   {
    "title": "見取り図じゃん🈑",

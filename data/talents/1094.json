@@ -4,30 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-03T18:00:42+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-04T13:20:16+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#333「後楽園」",
-   "date": "2026-12-04",
-   "start": "10:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEzDRQAI",
-   "program_id": -1
-  },
-  {
-   "title": "マツコ＆有吉　かりそめ天国　お酒に合う都内の絶品和菓子巡り🈑",
-   "date": "2026-12-04",
-   "start": "20:00",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQoBBAAM",
-   "program_id": 372790
-  },
   {
    "title": "有吉くんの正直さんぽ　#348「新春SP」",
    "date": "2026-12-05",
@@ -149,7 +129,7 @@
    "program_id": -1
   },
   {
-   "title": "櫻井・有吉ＴＨＥ夜会🈑櫻井翔・有吉弘行がお届けする大人のバラエティ",
+   "title": "櫻井・有吉ＴＨＥ夜会🈑テレビ世界初潜入！ディズニー・クルーズSP",
    "date": "2026-12-10",
    "start": "22:00",
    "channel": "TBS1",

@@ -4,40 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-03T18:00:20+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-04T13:19:52+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かまいたちの知らんけど「かまいたち、ケンドーコバヤシ ほか」#175",
-   "date": "2026-12-04",
-   "start": "09:00",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwD-dpkAI",
-   "program_id": -1
-  },
-  {
-   "title": "かまいたちの知らんけど「毒舌芸人バスツアー」#181",
-   "date": "2026-12-04",
-   "start": "10:30",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwD-dpsAI",
-   "program_id": -1
-  },
-  {
-   "title": "千鳥のクセスゴ！　#98　　勢い十分の芸人たちがこん身のネタを披露！",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEzDSEAI",
-   "program_id": -1
-  },
   {
    "title": "🈑かまいたちの掟 #240",
    "date": "2026-12-04",
@@ -69,7 +39,7 @@
    "program_id": -1
   },
   {
-   "title": "一茂×かまいたちゲンバ▼常識を超えてる⁉絶品たこ焼き&麻婆豆腐！進化のゲンバ🈑",
+   "title": "一茂×かまいたちゲンバ▼定番グルメが驚き進化！白子ソースたこ焼き&緑の麻婆豆腐🈑",
    "date": "2026-12-06",
    "start": "10:25",
    "channel": "日テレ1",
@@ -157,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagD-dzgAI",
    "program_id": -1
+  },
+  {
+   "title": "かまいたちの瞬間回答！〜６０秒でお悩み解決〜▼ビックカメラ＆ニトリ年末裏技ＳＰ🈑",
+   "date": "2026-12-11",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQgXy8AM",
+   "program_id": 985439
+  },
+  {
+   "title": "🈑かまいたちの掟 #241",
+   "date": "2026-12-11",
+   "start": "22:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEJoTwAE",
+   "program_id": 712591
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

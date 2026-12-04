@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-03T18:01:27+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-04T13:21:01+09:00",
+ "tv_count": 14,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "オードリーのＮＦＬ倶楽部",
-   "date": "2026-12-04",
-   "start": "02:35",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQQLScAM",
-   "program_id": 22975
-  },
-  {
-   "title": "オードリーのNFL倶楽部 12[再]",
-   "date": "2026-12-04",
-   "start": "09:30",
-   "channel": "日テレジータス",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEB4sgAI",
-   "program_id": -1
-  },
   {
    "title": "🅊🈑おんな風来マジシャン マリコの殺人事件簿　出演：若村麻由美",
    "date": "2026-12-05",
@@ -156,7 +136,7 @@
    "genre": "スポーツ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagQQLeIAM",
-   "program_id": -1
+   "program_id": 22975
   },
   {
    "title": "オードリーのNFL倶楽部 13[再]",

@@ -4,8 +4,19 @@
  "reading": "コタケセイギカン",
  "group": "",
  "source_url": "https://bangumi.org/talents/373710",
- "fetched_at": "2026-12-03T17:59:24+09:00",
- "tv_count": 0,
+ "fetched_at": "2026-12-04T13:18:53+09:00",
+ "tv_count": 1,
  "radio_count": 0,
- "programs": []
+ "programs": [
+  {
+   "title": "永野＆くるまのひっかかりニーチェ　ごめんね！こたけ正義感",
+   "date": "2026-12-09",
+   "start": "00:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQoCBQAM",
+   "program_id": 887427
+  }
+ ]
 }

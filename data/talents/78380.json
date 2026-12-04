@@ -4,30 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-03T18:00:28+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-04T13:20:00+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ＺＩＰ！遺体遺棄か行方不明女性の夫逮捕／阿部亮平と静電気発生率が高い県",
-   "date": "2026-12-04",
-   "start": "05:50",
-   "channel": "日テレ1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQQLS4AM",
-   "program_id": 12329
-  },
-  {
-   "title": "ウワサのお客さま▼コストコＸｍａｓパーティー▼ＫＦＣに通う芸能人は？初公開裏側🈑",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwQgfUoAM",
-   "program_id": 549331
-  },
   {
    "title": "🈑サンド伊達のコロッケあがってます▼なすなか興奮！冬の福井で絶品グルメ食べ尽くす",
    "date": "2026-12-04",
@@ -139,7 +119,7 @@
    "program_id": 4583
   },
   {
-   "title": "突破ファイル🈑史上最強の密輸犯を撃退！まるっと１時間空港税関SP",
+   "title": "突破ファイル🈑空港税関SP！娘思い父卑劣な悪徳密輸&国税ジャンボ×税関コラボ",
    "date": "2026-12-10",
    "start": "19:00",
    "channel": "日テレ1",
@@ -147,6 +127,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaQQQLfEAM",
    "program_id": 457374
+  },
+  {
+   "title": "坂上どうぶつ王国ＳＰ▼被災地・熊本で命を救え！猫と飼い主の絆が生んだ奇跡の物語🈑",
+   "date": "2026-12-11",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQgfU4AM",
+   "program_id": 474617
+  },
+  {
+   "title": "🈑サンド伊達のコロッケあがってます▼なすなか絶賛！冬の福井グルメ＆珍味贅沢ツアー",
+   "date": "2026-12-11",
+   "start": "22:00",
+   "channel": "ＢＳ-ＴＢＳ ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagChHKQBQ",
+   "program_id": 717096
+  },
+  {
+   "title": "🈑サンド伊達のコロッケあがってます▼なすなか絶賛！冬の福井グルメ＆珍味贅沢ツアー",
+   "date": "2026-12-11",
+   "start": "22:00",
+   "channel": "BS-TBS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagChHGwAE",
+   "program_id": 714636
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

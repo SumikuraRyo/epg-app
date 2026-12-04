@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-03T17:59:31+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-04T13:19:01+09:00",
+ "tv_count": 4,
  "radio_count": 2,
  "programs": [
   {
@@ -19,7 +19,7 @@
    "program_id": 712311
   },
   {
-   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈓",
+   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈑🈓",
    "date": "2026-12-06",
    "start": "18:30",
    "channel": "テレ東",
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZQQwIg8AM",
    "program_id": 937052
+  },
+  {
+   "title": "エンタメサーチバラエティ　プレミアの巣窟",
+   "date": "2026-12-07",
+   "start": "02:25",
+   "channel": "フジテレビ",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmZgQgXeoAM",
+   "program_id": 5250
   },
   {
    "title": "華大さんと千鳥くん　お尻頂上決戦「ケツ－１グランプリ」開幕🈑🈓",

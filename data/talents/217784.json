@@ -4,7 +4,7 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-03T18:00:00+09:00",
+ "fetched_at": "2026-12-04T13:19:31+09:00",
  "tv_count": 17,
  "radio_count": 0,
  "programs": [
@@ -166,7 +166,7 @@
    "genre": "ドラマ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagBlfw4AE",
-   "program_id": -1
+   "program_id": 969193
   },
   {
    "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
@@ -176,7 +176,7 @@
    "genre": "ドラマ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagBldy0AE",
-   "program_id": -1
+   "program_id": 969193
   }
  ]
 }

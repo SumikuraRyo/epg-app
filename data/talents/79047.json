@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-03T18:00:15+09:00",
+ "fetched_at": "2026-12-04T13:19:46+09:00",
  "tv_count": 26,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥のクセスゴ！　#98　　勢い十分の芸人たちがこん身のネタを披露！",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEzDSEAI",
-   "program_id": -1
-  },
-  {
-   "title": "🈑いろはに千鳥 #237 第1回明太子びしゃがけ選手権",
-   "date": "2026-12-04",
-   "start": "19:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwEJnkAAE",
-   "program_id": 712901
-  },
   {
    "title": "すっかり　にちようチャップリン★ウエストランド井口が公開説教！漫才工房ＳＰ🈑",
    "date": "2026-12-06",
@@ -259,6 +239,16 @@
    "program_id": 849851
   },
   {
+   "title": "🈑特攻フルスインガー #7",
+   "date": "2026-12-11",
+   "start": "08:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEJoSMAE",
+   "program_id": 849851
+  },
+  {
    "title": "千鳥のクセスゴ！　#99　3時間SP",
    "date": "2026-12-11",
    "start": "18:50",
@@ -267,6 +257,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagEzDgUAI",
    "program_id": -1
+  },
+  {
+   "title": "🈑いろはに千鳥 #238 ガチンコ卓球バラエティ",
+   "date": "2026-12-11",
+   "start": "19:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagEJoTgAE",
+   "program_id": 712901
   }
  ]
 }
