@@ -4,20 +4,10 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-05T07:08:36+09:00",
+ "fetched_at": "2026-12-05T16:59:23+09:00",
  "tv_count": 2,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "タモリステーション　激甚災害時代をどう乗り切る⁉　豪雨がもたらした被災地の真実🈑",
-   "date": "2026-12-05",
-   "start": "20:00",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQoBS4AM",
-   "program_id": 703276
-  },
   {
    "title": "ブラタモリ　大阪ベイエリア▼大阪の賑わいの秘密はベイエリアにあり！？🈖🈑",
    "date": "2026-12-12",
@@ -27,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawQAcl4AM",
    "program_id": 221177
+  },
+  {
+   "title": "知的探求フロンティア　タモリ・山中伸弥の！？　認知症　克服のカギ🈖🈑🈞",
+   "date": "2026-12-13",
+   "start": "16:40",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQAgp8AM",
+   "program_id": -1
   }
  ]
 }

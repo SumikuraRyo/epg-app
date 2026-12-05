@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-05T07:07:46+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-05T16:58:36+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
@@ -127,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawD-d1AAI",
    "program_id": -1
+  },
+  {
+   "title": "一茂×かまいたちゲンバ🈑",
+   "date": "2026-12-13",
+   "start": "10:25",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQQLkgAM",
+   "program_id": 897923
+  },
+  {
+   "title": "千鳥の鬼レンチャン🈑",
+   "date": "2026-12-13",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQgfVwAM",
+   "program_id": 613111
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

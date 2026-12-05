@@ -4,20 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-05T07:08:42+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-05T16:59:31+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "さんまのお笑い向上委員会▼繊細なカリスマビスブラ原田の共演ＮＧ芸人が一堂に集結🈑",
-   "date": "2026-12-05",
-   "start": "23:10",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQgXaEAM",
-   "program_id": 236868
-  },
   {
    "title": "古畑任三郎（第２シリーズ）＜デジタルリマスター版＞ #1-#5 ※#4は放送なし",
    "date": "2026-12-06",
@@ -57,6 +47,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawQgX20AM",
    "program_id": 236868
+  },
+  {
+   "title": "週刊さんまとマツコ🈖🈑",
+   "date": "2026-12-13",
+   "start": "13:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQYySsAM",
+   "program_id": 650776
+  },
+  {
+   "title": "誰も知らない明石家さんま🈑",
+   "date": "2026-12-13",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQQLlQAM",
+   "program_id": -1
   }
  ]
 }

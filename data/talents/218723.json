@@ -4,40 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-05T07:07:01+09:00",
+ "fetched_at": "2026-12-05T16:57:54+09:00",
  "tv_count": 26,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "ビルボードジャパンカウントダウン▼JO1、BUDDiiS 他",
-   "date": "2026-12-05",
-   "start": "17:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAFCw0IAI",
-   "program_id": -1
-  },
-  {
-   "title": "ＭＵＳＩＣ　ＦＡＩＲ【中島美嘉・ＴＡＫＡＨＩＲＯ・乃木坂４６・ＩＭＰ．】🈑🈖",
-   "date": "2026-12-05",
-   "start": "18:00",
-   "channel": "フジテレビ",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQgXZwAM",
-   "program_id": 282
-  },
-  {
-   "title": "☆乃木坂46 スペシャル",
-   "date": "2026-12-06",
-   "start": "00:00",
-   "channel": "MusicJapan",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQFB3zQAI",
-   "program_id": -1
-  },
   {
    "title": "乃木坂工事中【厳選！アクスタにしたい瞬間　貴重な名場面が続々！！】🈑",
    "date": "2026-12-07",
@@ -269,6 +239,36 @@
    "program_id": -1
   },
   {
+   "title": "乃木坂46アンダードキュメンタリー〜42ndSGアンダーライブ舞台裏〜",
+   "date": "2026-12-13",
+   "start": "00:00",
+   "channel": "TBSチャンネル1",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAEoYRYAI",
+   "program_id": -1
+  },
+  {
+   "title": "【集中放送】ラーメンを食べる。 #10",
+   "date": "2026-12-13",
+   "start": "14:30",
+   "channel": "ＭＯＮＤＯ ＴＶ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAEnrlcAI",
+   "program_id": -1
+  },
+  {
+   "title": "【集中放送】ラーメンを食べる。 #14",
+   "date": "2026-12-13",
+   "start": "16:30",
+   "channel": "ＭＯＮＤＯ ＴＶ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAEnrlsAI",
+   "program_id": -1
+  },
+  {
    "title": "乃木坂46の「の」",
    "date": "2026-11-29",
    "start": "18:00",
@@ -449,16 +449,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-10",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14243284",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-10",
    "start": "01:00",
@@ -466,6 +456,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14291151",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-10",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14243284",
    "program_id": null
   },
   {

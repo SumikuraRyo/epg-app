@@ -4,30 +4,10 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-05T07:07:26+09:00",
+ "fetched_at": "2026-12-05T16:58:17+09:00",
  "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト　（４６）🈑",
-   "date": "2026-12-05",
-   "start": "17:31",
-   "channel": "NHK BS",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZABldxwAE",
-   "program_id": 969193
-  },
-  {
-   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト　（４６）🈑",
-   "date": "2026-12-05",
-   "start": "18:34",
-   "channel": "NHK総合1・東京",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQAb9sAM",
-   "program_id": 969217
-  },
   {
    "title": "🆞豊臣兄弟！（４７）小田原攻め🆠🈖🈑🆧",
    "date": "2026-12-06",
@@ -167,6 +147,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawQAck4AM",
    "program_id": 969217
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-13",
+   "start": "01:58",
+   "channel": "NHK総合1・東京",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQAhq8AM",
+   "program_id": -1
+  },
+  {
+   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
+   "date": "2026-12-13",
+   "start": "04:58",
+   "channel": "NHK総合1・東京",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQAgNUAM",
+   "program_id": -1
   }
  ]
 }

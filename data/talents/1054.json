@@ -4,22 +4,12 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-05T07:08:03+09:00",
+ "fetched_at": "2026-12-05T16:58:51+09:00",
  "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
-   "title": "サクサクヒムヒム★大人気声優・梶裕貴＆佐倉綾音が登場！【声優】の魅力を深掘り！🈑",
-   "date": "2026-12-05",
-   "start": "23:45",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQQLWEAM",
-   "program_id": 882860
-  },
-  {
-   "title": "バナナマンの早起きせっかくグルメ★極上食材を堪能！せっかく秋の今すぐグルメSP！🈑",
+   "title": "バナナマンの早起きせっかくグルメ★身も心も温まるせっかく冬のあったかグルメSP🈑",
    "date": "2026-12-06",
    "start": "06:00",
    "channel": "TBS1",
@@ -117,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawQQLjUAM",
    "program_id": 882860
+  },
+  {
+   "title": "バナナマンの早起きせっかくグルメ★笑って腹ペコ！最高の朝ごはんを応援します！🈑",
+   "date": "2026-12-13",
+   "start": "06:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQYySEAM",
+   "program_id": 648254
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

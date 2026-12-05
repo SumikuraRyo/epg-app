@@ -4,34 +4,14 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-05T07:07:17+09:00",
+ "fetched_at": "2026-12-05T16:58:09+09:00",
  "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
-   "title": "🈑おぎやはぎの愛車遍歴▽富士スピードウェイ６０周年‼舞台裏に番組初潜入",
-   "date": "2026-12-05",
-   "start": "21:30",
-   "channel": "ＢＳ日テレ ４Ｋ",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmYwCNRwcBQ",
-   "program_id": -1
-  },
-  {
-   "title": "🈑おぎやはぎの愛車遍歴▽富士スピードウェイ６０周年‼舞台裏に番組初潜入",
-   "date": "2026-12-05",
-   "start": "21:30",
-   "channel": "BS日テレ",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZACNRwcAE",
-   "program_id": 24402
-  },
-  {
    "title": "ゴッドタン【ネタギリッシュNIGHT】",
    "date": "2026-12-06",
-   "start": "02:10",
+   "start": "02:30",
    "channel": "テレ東",
    "genre": "バラエティ",
    "medium": "tv",
@@ -117,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawCNSPMAE",
    "program_id": 24402
+  },
+  {
+   "title": "ゴッドタン",
+   "date": "2026-12-13",
+   "start": "02:10",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQwHf8AM",
+   "program_id": 2720
+  },
+  {
+   "title": "家、ついて行ってイイですか？予習復習スペシャル　最新作は今夜8時50分！🈑",
+   "date": "2026-12-13",
+   "start": "12:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQwIuUAM",
+   "program_id": -1
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

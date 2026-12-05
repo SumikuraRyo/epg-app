@@ -4,20 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-05T07:09:06+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-05T16:59:54+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "どえらい大学。福井県立大学編　恐竜と海洋資源を地域の力に！🈑",
-   "date": "2026-12-05",
-   "start": "20:30",
-   "channel": "NHKEテレ１東京",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQIY8kAM",
-   "program_id": 961174
-  },
   {
    "title": "くりぃむクイズ　ミラクル９　傑作選【９日よる…今年誕生したものＱで対決！】🈑",
    "date": "2026-12-06",
@@ -29,7 +19,7 @@
    "program_id": 30116
   },
   {
-   "title": "上田晋也のサンデーＱ🈑",
+   "title": "上田晋也のサンデーＱ🈑AI暴走×20歳の“超天才”▼マネー白井注目ベトナムの経済成長",
    "date": "2026-12-06",
    "start": "11:35",
    "channel": "TBS1",

@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-05T07:07:41+09:00",
+ "fetched_at": "2026-12-05T16:58:31+09:00",
  "tv_count": 27,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "すっかり　にちようチャップリン★ウエストランド井口が公開説教！漫才工房ＳＰ🈑",
-   "date": "2026-12-06",
-   "start": "00:25",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQwHJgAM",
-   "program_id": 921796
-  },
   {
    "title": "いろはに千鳥🈑🅂🈞",
    "date": "2026-12-06",
@@ -277,6 +267,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawD6dnQAI",
    "program_id": -1
+  },
+  {
+   "title": "千鳥の鬼レンチャン🈑",
+   "date": "2026-12-13",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQgfVwAM",
+   "program_id": 613111
   }
  ]
 }
