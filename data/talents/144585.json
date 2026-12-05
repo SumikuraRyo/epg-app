@@ -4,20 +4,10 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-04T23:07:35+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-05T07:08:21+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "鶴瓶の「スジナシ」 ゲスト:マツコデラックス",
-   "date": "2026-12-05",
-   "start": "11:00",
-   "channel": "TBSチャンネル1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAEoTesAI",
-   "program_id": -1
-  },
   {
    "title": "週刊さんまとマツコ🈖🈑 大食いぽっちゃりアイドルの超高カロリー食生活に完全密着",
    "date": "2026-12-06",

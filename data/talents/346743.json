@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-04T23:06:07+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-05T07:06:53+09:00",
+ "tv_count": 5,
  "radio_count": 2,
  "programs": [
   {
@@ -47,6 +47,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmZwQgXmgAM",
    "program_id": 648585
+  },
+  {
+   "title": "いくらかわかる金？食リポで店員さんを笑わせたら賞金＆キノコ狩りでいくら分稼げる？",
+   "date": "2026-12-12",
+   "start": "20:54",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQYyREAM",
+   "program_id": 832042
   },
   {
    "title": "ラランド・ツキの兎",

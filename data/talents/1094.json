@@ -4,50 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-04T23:07:28+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-12-05T07:08:11+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#348「新春SP」",
-   "date": "2026-12-05",
-   "start": "09:55",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAEzD0QAI",
-   "program_id": -1
-  },
-  {
-   "title": "有吉のお金発見　突撃！カネオくん　密かに進化を遂げていた「公園」の秘密🈑🈞",
-   "date": "2026-12-05",
-   "start": "10:33",
-   "channel": "NHK総合1・東京",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQAYzIAM",
-   "program_id": 513242
-  },
-  {
-   "title": "有吉くんの正直さんぽ　#349「糀谷」",
-   "date": "2026-12-05",
-   "start": "10:45",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAEzD0UAI",
-   "program_id": -1
-  },
-  {
-   "title": "ぶらサタ・有吉くんの正直さんぽ▼名店と貴重な体験がいっぱいの阿佐ヶ谷＆清澄白河🈑",
-   "date": "2026-12-05",
-   "start": "12:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQgXZYAM",
-   "program_id": 37137
-  },
   {
    "title": "有吉クイズ　傑作選　【Ｕ字工事・益子クッキングＱで新展開⁉】🈑",
    "date": "2026-12-06",

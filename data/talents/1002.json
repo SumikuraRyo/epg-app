@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-04T23:08:16+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-05T07:08:58+09:00",
+ "tv_count": 13,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#348「新春SP」",
-   "date": "2026-12-05",
-   "start": "09:55",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAEzD0QAI",
-   "program_id": -1
-  },
-  {
-   "title": "アンタッチャブルの早速行ってみた　#3",
-   "date": "2026-12-05",
-   "start": "12:45",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAEzDTQAI",
-   "program_id": -1
-  },
   {
    "title": "いくらかわかる金？ドケチ春日デカ盛りグルメ！3COINSでカゴいっぱい買ったら？🈑🈓",
    "date": "2026-12-05",
@@ -142,21 +122,21 @@
    "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
    "date": "2026-12-12",
    "start": "22:00",
-   "channel": "ＢＳテレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawCrJJoAE",
-   "program_id": 898418
-  },
-  {
-   "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
-   "date": "2026-12-12",
-   "start": "22:00",
    "channel": "ＢＳテレ東４Ｋ",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawCrJJoBQ",
    "program_id": 898412
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
+   "date": "2026-12-12",
+   "start": "22:00",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawCrJJoAE",
+   "program_id": 898418
   },
   {
    "title": "オードリーのオールナイトニッポン",

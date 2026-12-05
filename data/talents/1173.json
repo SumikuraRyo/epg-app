@@ -4,40 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-04T23:06:32+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-05T07:07:17+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#349「糀谷」",
-   "date": "2026-12-05",
-   "start": "10:45",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAEzD0UAI",
-   "program_id": -1
-  },
-  {
-   "title": "天才！！カンパニー🈑年末年始の風物詩！サトウの鏡餅がさらに進化した！",
-   "date": "2026-12-05",
-   "start": "11:25",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQQLU0AM",
-   "program_id": 4368
-  },
-  {
-   "title": "ぶらサタ・有吉くんの正直さんぽ▼名店と貴重な体験がいっぱいの阿佐ヶ谷＆清澄白河🈑",
-   "date": "2026-12-05",
-   "start": "12:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZAQgXZYAM",
-   "program_id": 37137
-  },
   {
    "title": "🈑おぎやはぎの愛車遍歴▽富士スピードウェイ６０周年‼舞台裏に番組初潜入",
    "date": "2026-12-05",
