@@ -4,30 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-05T16:58:44+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-06T06:56:45+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "[無料]🈑世界が注目　ニッポンの凄腕漁師2015夏",
-   "date": "2026-12-06",
-   "start": "08:25",
-   "channel": "映画・chNECO",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQDfhRIAI",
-   "program_id": -1
-  },
-  {
-   "title": "かのサンド◆祝！伊達みきお復帰！仲良しＵ字工事と海ほたる＆㊙海底トンネル探検！🈑",
-   "date": "2026-12-06",
-   "start": "10:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQgXdMAM",
-   "program_id": 924003
-  },
   {
    "title": "帰れマンデー見っけ隊！！🈑",
    "date": "2026-12-07",

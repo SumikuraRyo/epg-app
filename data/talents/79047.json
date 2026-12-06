@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-05T16:58:31+09:00",
- "tv_count": 27,
+ "fetched_at": "2026-12-06T06:56:32+09:00",
+ "tv_count": 28,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "いろはに千鳥🈑🅂🈞",
-   "date": "2026-12-06",
-   "start": "13:00",
-   "channel": "テレ玉1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZXQ4HTIAM",
-   "program_id": 223511
-  },
   {
    "title": "ＴＨＥ　ＭＡＮＺＡＩ　２０２６　マスターズ▽年に一度！漫才師最高峰の祭典が開幕🈑",
    "date": "2026-12-06",
@@ -267,6 +257,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawD6dnQAI",
    "program_id": -1
+  },
+  {
+   "title": "すっかり　にちようチャップリン★ネコニスズ赤ちゃんが進化＆Ｍ１準決勝イチゴ🈑",
+   "date": "2026-12-13",
+   "start": "00:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQwHfsAM",
+   "program_id": 921796
+  },
+  {
+   "title": "いろはに千鳥🈑🅂🈞",
+   "date": "2026-12-13",
+   "start": "13:00",
+   "channel": "テレ玉1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbHQ4HuoAM",
+   "program_id": 223511
   },
   {
    "title": "千鳥の鬼レンチャン🈑",

@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-05T16:58:59+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-06T06:57:01+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -39,7 +39,7 @@
    "program_id": 567207
   },
   {
-   "title": "有吉ゼミ▼ギャル曽根VS大食いアイドルEBiDAN＆紗栄子の牧場経営に新展開！🈑",
+   "title": "有吉ゼミ▼ギャル曽根VS紅白出場EBiDAN＆紗栄子の牧場経営に新展開！🈑",
    "date": "2026-12-07",
    "start": "19:00",
    "channel": "日テレ1",
@@ -147,6 +147,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawQgX2wAM",
    "program_id": 284
+  },
+  {
+   "title": "有吉のお金発見　突撃！カネオくん　みんな大好き！「イカ」のお金のヒミツ🈑",
+   "date": "2026-12-13",
+   "start": "18:05",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQAdh8AM",
+   "program_id": 512841
   },
   {
    "title": "有吉ぃぃｅｅｅｅｅ！〜そうだ！今からお前んチでゲームしない？🈑",

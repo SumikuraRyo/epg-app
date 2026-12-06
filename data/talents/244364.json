@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-05T16:59:39+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-06T06:57:43+09:00",
+ "tv_count": 11,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "ミラモンＧＯＬＤ🈑",
-   "date": "2026-12-06",
-   "start": "11:15",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQgXdQAM",
-   "program_id": 921819
-  },
   {
    "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈑🈓",
    "date": "2026-12-06",
@@ -109,7 +99,7 @@
    "program_id": 984975
   },
   {
-   "title": "新しいカギ🈑",
+   "title": "新しいカギ　全力疾走名曲大好き土八先生！キテレツ猪狩＆中村参戦！冬の恋うたＳＰ🈑",
    "date": "2026-12-12",
    "start": "18:30",
    "channel": "フジテレビ",
@@ -149,16 +139,6 @@
    "program_id": null
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-12",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14296553",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-12",
    "start": "01:00",
@@ -166,6 +146,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280770",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-12",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14296553",
    "program_id": null
   }
  ]

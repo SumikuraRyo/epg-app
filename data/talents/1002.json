@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-05T16:59:46+09:00",
+ "fetched_at": "2026-12-06T06:57:51+09:00",
  "tv_count": 11,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "スクール革命！心も体もポッカポカ！絶品スープSP🈑",
-   "date": "2026-12-06",
-   "start": "11:45",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQQLXUAM",
-   "program_id": 2060
-  },
   {
    "title": "ベスコングルメ★VIVANT聖地巡り!乃木と野崎も食べた月島のもんじゃ焼きへ🈖🈑🈓",
    "date": "2026-12-06",
@@ -117,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQQLksAM",
    "program_id": 2060
+  },
+  {
+   "title": "ベスコングルメ★U字工事と栃木・日光へ！地元ブランド牛の絶品すき焼きをめざす🈖🈑",
+   "date": "2026-12-13",
+   "start": "18:30",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQYyTYAM",
+   "program_id": 750197
   },
   {
    "title": "オードリーのオールナイトニッポン",

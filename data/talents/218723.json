@@ -4,8 +4,8 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-05T16:57:54+09:00",
- "tv_count": 26,
+ "fetched_at": "2026-12-06T06:55:51+09:00",
+ "tv_count": 27,
  "radio_count": 21,
  "programs": [
   {
@@ -259,6 +259,16 @@
    "program_id": -1
   },
   {
+   "title": "２０２６ＮＨＫ杯フィギュア　総集編🈑",
+   "date": "2026-12-13",
+   "start": "15:05",
+   "channel": "NHK総合1・東京",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQAdhwAM",
+   "program_id": 1017054
+  },
+  {
    "title": "【集中放送】ラーメンを食べる。 #14",
    "date": "2026-12-13",
    "start": "16:30",
@@ -449,16 +459,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-10",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14291151",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-10",
    "start": "01:00",
@@ -466,6 +466,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14243284",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-10",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14291151",
    "program_id": null
   },
   {

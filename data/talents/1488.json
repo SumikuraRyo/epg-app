@@ -4,50 +4,10 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-05T16:58:02+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-06T06:55:59+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "上田ちゃんネル　ドンココバチェラー完結編！今夜、運命の先輩が決定！",
-   "date": "2026-12-06",
-   "start": "02:30",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQoBSIAM",
-   "program_id": 887667
-  },
-  {
-   "title": "サンデー・ジャポン　“革ジャン”CEO…宮内Jアメリカ横断取材▽今年注目の人！生登場",
-   "date": "2026-12-06",
-   "start": "09:54",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQYyDoAM",
-   "program_id": 688
-  },
-  {
-   "title": "くりぃむクイズ　ミラクル９　傑作選【９日よる…今年誕生したものＱで対決！】🈑",
-   "date": "2026-12-06",
-   "start": "10:06",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQoBgkAM",
-   "program_id": 30116
-  },
-  {
-   "title": "上田晋也のサンデーＱ🈑AI暴走×20歳の“超天才”▼マネー白井注目ベトナムの経済成長",
-   "date": "2026-12-06",
-   "start": "11:35",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQYyDsAM",
-   "program_id": 984560
-  },
   {
    "title": "Ｇｏｉｎｇ！🈑生出演レスリング須﨑優衣＆陸上・中島ひとみ▼阿部一二三の最新大会",
    "date": "2026-12-06",
@@ -177,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQYySgAM",
    "program_id": 984560
+  },
+  {
+   "title": "Ｇｏｉｎｇ！🈑生出演！体操・橋本大輝＆杉原愛子▼陸上・村竹ラシッドが競馬予想対決",
+   "date": "2026-12-13",
+   "start": "23:55",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQQLloAM",
+   "program_id": 554
   }
  ]
 }

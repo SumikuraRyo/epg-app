@@ -4,30 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-05T16:59:31+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-06T06:57:34+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "古畑任三郎（第２シリーズ）＜デジタルリマスター版＞ #1-#5 ※#4は放送なし",
-   "date": "2026-12-06",
-   "start": "06:30",
-   "channel": "日本映画専門ｃｈ",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQEkBTsAI",
-   "program_id": -1
-  },
-  {
-   "title": "週刊さんまとマツコ🈖🈑 大食いぽっちゃりアイドルの超高カロリー食生活に完全密着",
-   "date": "2026-12-06",
-   "start": "13:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQYyD4AM",
-   "program_id": 650776
-  },
   {
    "title": "日テレ＋「明日は誰も知らない明石家さんま」🈑",
    "date": "2026-12-12",
@@ -59,6 +39,16 @@
    "program_id": 650776
   },
   {
+   "title": "誰も知らない明石家さんま傑作選🈑",
+   "date": "2026-12-13",
+   "start": "15:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQQLk4AM",
+   "program_id": 413864
+  },
+  {
    "title": "誰も知らない明石家さんま🈑",
    "date": "2026-12-13",
    "start": "19:00",
@@ -66,7 +56,7 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQQLlQAM",
-   "program_id": -1
+   "program_id": 349844
   }
  ]
 }

@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-05T16:59:15+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-06T06:57:17+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "所さんの目がテン！🈑かがくの里収穫祭！所＆民生＆トータスで秋の味覚をその場で食す",
-   "date": "2026-12-06",
-   "start": "07:00",
-   "channel": "日テレ1",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQQLXAAM",
-   "program_id": 865
-  },
   {
    "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「毎日外食の家」",
    "date": "2026-12-06",
@@ -117,6 +107,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawC1OPABQ",
    "program_id": 484815
+  },
+  {
+   "title": "所さんの目がテン！🈑所さん＆民生さん＆トータスさんで昆虫観察＆秋の味覚",
+   "date": "2026-12-13",
+   "start": "07:00",
+   "channel": "日テレ1",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQQLkYAM",
+   "program_id": 865
+  },
+  {
+   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「玄関に靴が浮かぶ家」",
+   "date": "2026-12-13",
+   "start": "16:00",
+   "channel": "BS朝日1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbACXL0QAE",
+   "program_id": 22288
+  },
+  {
+   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「玄関に靴が浮かぶ家」",
+   "date": "2026-12-13",
+   "start": "16:00",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawCXL0QBQ",
+   "program_id": 486101
   },
   {
    "title": "ポツンと一軒家🈑",
