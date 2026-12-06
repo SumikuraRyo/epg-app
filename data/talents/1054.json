@@ -4,30 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-06T06:56:53+09:00",
+ "fetched_at": "2026-12-06T16:57:25+09:00",
  "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "バナナマンのせっかくグルメ★VIVANT堺雅人が岡山倉敷へ！冬の観光地SP🈑",
-   "date": "2026-12-06",
-   "start": "19:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQYyEsAM",
-   "program_id": 183116
-  },
-  {
-   "title": "乃木坂工事中【厳選！アクスタにしたい瞬間　貴重な名場面が続々！！】🈑",
-   "date": "2026-12-07",
-   "start": "00:20",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQwHMYAM",
-   "program_id": 241078
-  },
   {
    "title": "ＹＯＵは何しに日本へ？★福岡から北海道まで全国屋台ツアー＆穴場カレー店の隠し味🈑",
    "date": "2026-12-07",
@@ -79,6 +59,16 @@
    "program_id": 1018319
   },
   {
+   "title": "タクうま〜冬の温泉地【鬼怒川VS銀山】あったかグルメ〜秘伝の鍋焼うどん＆味噌炒飯🈑",
+   "date": "2026-12-10",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaQQwHZcAM",
+   "program_id": 682970
+  },
+  {
    "title": "ジョブチューン★丸亀製麺×リンガーハット×丸源ラーメン!冬メニュー3社ジャッジ🈑🈓",
    "date": "2026-12-12",
    "start": "18:51",
@@ -107,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQYySEAM",
    "program_id": 648254
+  },
+  {
+   "title": "乃木坂工事中🈑",
+   "date": "2026-12-14",
+   "start": "00:15",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQwHioAM",
+   "program_id": 241078
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

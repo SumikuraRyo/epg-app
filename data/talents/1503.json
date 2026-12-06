@@ -4,8 +4,8 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-06T06:56:24+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-06T16:56:57+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -157,6 +157,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbADa4bkAI",
    "program_id": -1
+  },
+  {
+   "title": "くりぃむナンタラ🈑",
+   "date": "2026-12-14",
+   "start": "23:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQoDhMAM",
+   "program_id": 678611
   }
  ]
 }

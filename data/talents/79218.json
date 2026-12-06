@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-06T06:56:37+09:00",
+ "fetched_at": "2026-12-06T16:57:10+09:00",
  "tv_count": 13,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ＴＨＥ　ＭＡＮＺＡＩ　２０２６　マスターズ▽年に一度！漫才師最高峰の祭典が開幕🈑",
-   "date": "2026-12-06",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQgfVoAM",
-   "program_id": 692312
-  },
   {
    "title": "🈑かまいたちの掟 #240",
    "date": "2026-12-07",
@@ -137,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQgfVwAM",
    "program_id": 613111
+  },
+  {
+   "title": "🈑かまいたちの掟 #241",
+   "date": "2026-12-14",
+   "start": "12:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQEJouQAE",
+   "program_id": 712591
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

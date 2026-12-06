@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-06T06:56:45+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-06T16:57:17+09:00",
+ "tv_count": 13,
  "radio_count": 2,
  "programs": [
   {
@@ -127,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQgX58AM",
    "program_id": 924003
+  },
+  {
+   "title": "帰れマンデー見っけ隊！！　３時間ＳＰ🈑",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQoDiAAM",
+   "program_id": 438256
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

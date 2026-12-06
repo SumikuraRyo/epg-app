@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-06T06:57:43+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-06T16:58:11+09:00",
+ "tv_count": 10,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "世界中のカメラが捉えた衝撃的瞬間ＴＯＰ５０🈑🈓",
-   "date": "2026-12-06",
-   "start": "18:30",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQwIg8AM",
-   "program_id": 937052
-  },
   {
    "title": "令和に足りないテレビ第７話　令和のテレビにはかつての自由さが足りない　MCせいや",
    "date": "2026-12-09",
@@ -139,16 +129,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-12",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280770",
-   "program_id": null
-  },
-  {
    "title": "霜降り明星のオールナイトニッポン",
    "date": "2026-12-12",
    "start": "01:00",
@@ -156,6 +136,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14296553",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-12",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280770",
    "program_id": null
   }
  ]

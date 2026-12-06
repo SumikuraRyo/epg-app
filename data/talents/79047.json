@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-06T06:56:32+09:00",
- "tv_count": 28,
+ "fetched_at": "2026-12-06T16:57:05+09:00",
+ "tv_count": 27,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ＴＨＥ　ＭＡＮＺＡＩ　２０２６　マスターズ▽年に一度！漫才師最高峰の祭典が開幕🈑",
-   "date": "2026-12-06",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQgfVoAM",
-   "program_id": 692312
-  },
-  {
-   "title": "テレビ千鳥　ＤＡＩＧＯ´Ｓキッチン　クリスマスＳＰ🈑",
-   "date": "2026-12-06",
-   "start": "22:15",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQoBi8AM",
-   "program_id": 452956
-  },
   {
    "title": "[無料]千鳥の相席食堂 #291",
    "date": "2026-12-07",
@@ -287,6 +267,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQgfVwAM",
    "program_id": 613111
+  },
+  {
+   "title": "🈑特攻フルスインガー #8",
+   "date": "2026-12-14",
+   "start": "07:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQEJotsAE",
+   "program_id": 849851
   }
  ]
 }

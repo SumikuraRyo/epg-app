@@ -4,20 +4,10 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-06T06:55:59+09:00",
+ "fetched_at": "2026-12-06T16:56:35+09:00",
  "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "Ｇｏｉｎｇ！🈑生出演レスリング須﨑優衣＆陸上・中島ひとみ▼阿部一二三の最新大会",
-   "date": "2026-12-06",
-   "start": "23:55",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQQLYYAM",
-   "program_id": 554
-  },
   {
    "title": "しゃべくり００７🈑岡田准一×松坂桃李×仲野太賀！大河俳優トリオが大集結",
    "date": "2026-12-07",
@@ -147,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQQLloAM",
    "program_id": 554
+  },
+  {
+   "title": "くりぃむナンタラ🈑",
+   "date": "2026-12-14",
+   "start": "23:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQoDhMAM",
+   "program_id": 678611
   }
  ]
 }

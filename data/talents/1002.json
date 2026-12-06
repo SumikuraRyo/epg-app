@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-06T06:57:51+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-06T16:58:19+09:00",
+ "tv_count": 10,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "ベスコングルメ★VIVANT聖地巡り!乃木と野崎も食べた月島のもんじゃ焼きへ🈖🈑🈓",
-   "date": "2026-12-06",
-   "start": "18:30",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZQQYyEkAM",
-   "program_id": 750197
-  },
   {
    "title": "あちこちオードリー🈑",
    "date": "2026-12-09",
@@ -139,16 +129,6 @@
    "program_id": null
   },
   {
-   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-13",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280790",
-   "program_id": null
-  },
-  {
    "title": "オードリーのオールナイトニッポン",
    "date": "2026-12-13",
    "start": "01:00",
@@ -156,6 +136,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14301457",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-12-13",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280790",
    "program_id": null
   }
  ]
