@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-06T16:57:25+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-07T07:31:18+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQwHioAM",
    "program_id": 241078
+  },
+  {
+   "title": "ＹＯＵは何しに日本へ？＆スーツケースにつめ込んで！合体SP🈑",
+   "date": "2026-12-14",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQwHmEAM",
+   "program_id": 923070
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

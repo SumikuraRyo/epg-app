@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-06T16:57:10+09:00",
+ "fetched_at": "2026-12-07T07:31:03+09:00",
  "tv_count": 13,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑かまいたちの掟 #240",
-   "date": "2026-12-07",
-   "start": "12:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgEJn04AE",
-   "program_id": 712591
-  },
   {
    "title": "華大さんと千鳥くん　お尻頂上決戦「ケツ－１グランプリ」開幕🈑🈓",
    "date": "2026-12-08",
@@ -109,7 +99,7 @@
    "program_id": -1
   },
   {
-   "title": "一茂×かまいたちゲンバ🈑",
+   "title": "一茂×かまいたちゲンバ▼富士山を望める高級別荘＆有名人御用達生フルーツゼリー🈑",
    "date": "2026-12-13",
    "start": "10:25",
    "channel": "日テレ1",
@@ -137,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQEJouQAE",
    "program_id": 712591
+  },
+  {
+   "title": "ＹＯＵは何しに日本へ？＆スーツケースにつめ込んで！合体SP🈑",
+   "date": "2026-12-14",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQwHmEAM",
+   "program_id": 923070
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

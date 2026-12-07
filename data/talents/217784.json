@@ -4,20 +4,10 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-06T16:56:49+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-07T07:30:43+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "編成王川島　Ｓｅａｓｏｎ２　スピンオフ　１分小説🈑🈞",
-   "date": "2026-12-07",
-   "start": "01:50",
-   "channel": "NHK総合1・東京",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQAgOAAM",
-   "program_id": 1002736
-  },
   {
    "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
    "date": "2026-12-07",
@@ -127,6 +117,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQAgNUAM",
    "program_id": 969217
+  },
+  {
+   "title": "🆞豊臣兄弟！（４８）天下の先に🆠🈖🈑🆧",
+   "date": "2026-12-13",
+   "start": "12:15",
+   "channel": "ＮＨＫ ＢＳＰ４Ｋ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbABlduEBQ",
+   "program_id": 968694
+  },
+  {
+   "title": "🆞豊臣兄弟！（４８）天下の先に🆠🈖🈑🆧🈞",
+   "date": "2026-12-13",
+   "start": "18:00",
+   "channel": "ＮＨＫ ＢＳＰ４Ｋ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbABldu8BQ",
+   "program_id": 968697
   }
  ]
 }

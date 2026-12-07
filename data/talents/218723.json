@@ -4,7 +4,7 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-06T16:56:27+09:00",
+ "fetched_at": "2026-12-07T07:30:19+09:00",
  "tv_count": 28,
  "radio_count": 21,
  "programs": [
@@ -309,16 +309,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-01",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14256769",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-12-01",
    "start": "00:00",
@@ -326,6 +316,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14214360",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-01",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14256769",
    "program_id": null
   },
   {
@@ -349,16 +349,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14257871",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-03",
    "start": "01:00",
@@ -366,6 +356,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14214405",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-03",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14257871",
    "program_id": null
   },
   {

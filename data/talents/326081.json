@@ -4,8 +4,8 @@
  "reading": "クボ シオリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/326081",
- "fetched_at": "2026-12-06T16:58:50+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-07T07:32:46+09:00",
+ "tv_count": 3,
  "radio_count": 0,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQDfhbsAI",
    "program_id": -1
+  },
+  {
+   "title": "南田南弁護士は天才肌　＃０９🈑🈓",
+   "date": "2026-12-14",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQgX_UAM",
+   "program_id": 1011469
   }
  ]
 }

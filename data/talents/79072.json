@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-06T16:58:26+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-07T07:32:22+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawQIctAAM",
    "program_id": 961174
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす▽まぐろの幻の一貫を食べてみて！",
+   "date": "2026-12-14",
+   "start": "23:30",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbWw4T0QAM",
+   "program_id": 717027
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

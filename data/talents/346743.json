@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-06T16:56:19+09:00",
+ "fetched_at": "2026-12-07T07:30:11+09:00",
  "tv_count": 3,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "エンタメサーチバラエティ　プレミアの巣窟",
-   "date": "2026-12-07",
-   "start": "02:25",
-   "channel": "フジテレビ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQgXeoAM",
-   "program_id": 5250
-  },
   {
    "title": "華大さんと千鳥くん　お尻頂上決戦「ケツ－１グランプリ」開幕🈑🈓",
    "date": "2026-12-08",
@@ -37,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawQYyREAM",
    "program_id": 832042
+  },
+  {
+   "title": "プラチナイト　プラチナイト「大悟の芸人領収書」＆「ドラマＤＥＥＰ　十六夜膳房」🈑",
+   "date": "2026-12-14",
+   "start": "23:59",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbQQQLnIAM",
+   "program_id": 1010681
   },
   {
    "title": "ラランド・ツキの兎",
