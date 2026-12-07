@@ -4,40 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-07T07:30:50+09:00",
+ "fetched_at": "2026-12-07T21:38:47+09:00",
  "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "しゃべくり００７🈑岡田准一×松坂桃李×仲野太賀！大河俳優トリオが大集結",
-   "date": "2026-12-07",
-   "start": "21:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQQLZ4AM",
-   "program_id": 151
-  },
-  {
-   "title": "くりぃむナンタラ　衝撃15分…クロちゃん自作動画で笑えるか実験‼上田屈辱の爆笑⁉🈑",
-   "date": "2026-12-07",
-   "start": "23:45",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQoBxMAM",
-   "program_id": 678611
-  },
-  {
-   "title": "全力！脱力タイムズ　#184　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-08",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwEzDYoAI",
-   "program_id": -1
-  },
   {
    "title": "全力！脱力タイムズ　#226　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-08",
@@ -159,7 +129,7 @@
    "program_id": -1
   },
   {
-   "title": "くりぃむナンタラ🈑",
+   "title": "くりぃむナンタラ　コント中のハプニングを笑いに変えろ！王者ジェラードンが大暴走🈑",
    "date": "2026-12-14",
    "start": "23:45",
    "channel": "テレビ朝日",
@@ -167,6 +137,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQoDhMAM",
    "program_id": 678611
+  },
+  {
+   "title": "全力！脱力タイムズ　#187　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-15",
+   "start": "05:28",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgEzDpAAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#227　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-15",
+   "start": "17:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgEzECgAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#228　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-15",
+   "start": "17:35",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgEzEH4AI",
+   "program_id": -1
   }
  ]
 }

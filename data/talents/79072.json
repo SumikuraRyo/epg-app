@@ -4,30 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-07T07:32:22+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-07T21:40:15+09:00",
+ "tv_count": 9,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ダイアンのガチで！ごめんやす▽フェンシング滋賀県王者の実力を見せて！",
-   "date": "2026-12-07",
-   "start": "23:30",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZmw4SKIAM",
-   "program_id": 717027
-  },
-  {
-   "title": "ダイアンのガチで！ごめんやす　★群馬唯一の体験型カフェに遊びに来て！",
-   "date": "2026-12-08",
-   "start": "03:35",
-   "channel": "TOKYO MX1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZ1w4sb4AM",
-   "program_id": 717027
-  },
   {
    "title": "深夜のダイアン　うろ覚え歌謡祭‼津田＆ニューヨーク＆銀シャリ橋本が大熱唱！",
    "date": "2026-12-09",
@@ -120,22 +100,22 @@
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
-   "date": "2026-11-30",
-   "start": "23:30",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14261834",
-   "program_id": null
-  },
-  {
-   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
    "date": "2026-12-07",
    "start": "23:30",
    "channel": "TBSラジオ",
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14291047",
+   "program_id": null
+  },
+  {
+   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
+   "date": "2026-12-14",
+   "start": "23:30",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14324496",
    "program_id": null
   }
  ]

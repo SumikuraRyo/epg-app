@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-07T07:32:06+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-07T21:40:00+09:00",
+ "tv_count": 13,
  "radio_count": 4,
  "programs": [
   {
@@ -119,14 +119,24 @@
    "program_id": 921819
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-05",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14263388",
-   "program_id": null
+   "title": "天才てれびくんｇｒｏｗ▽ほめラップリーグ最終節▽クイズだれの日記？🈑🈓",
+   "date": "2026-12-15",
+   "start": "17:30",
+   "channel": "NHKEテレ１東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgQIekkAM",
+   "program_id": 983263
+  },
+  {
+   "title": "Ｘ秒後の新世界🈑",
+   "date": "2026-12-15",
+   "start": "22:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgQQLokAM",
+   "program_id": 908810
   },
   {
    "title": "オールナイトニッポン",
@@ -139,13 +149,13 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-12",
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-05",
    "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
+   "channel": "ニッポン放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280770",
+   "event_url": "https://bangumi.org/radio_events/r_14263388",
    "program_id": null
   },
   {
@@ -156,6 +166,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14296553",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-12",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280770",
    "program_id": null
   }
  ]

@@ -4,30 +4,10 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-07T07:31:34+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-07T21:39:29+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈢５時に夢中！　★若林カレンダーついに完成▼視聴者がマツコ＆若林に引越し相談🈓",
-   "date": "2026-12-07",
-   "start": "17:00",
-   "channel": "TOKYO MX1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZlw4sYYAM",
-   "program_id": 185644
-  },
-  {
-   "title": "月曜から夜ふかし【12月恒例！街行く人に今年の漢字を書いてもらった件】🈑",
-   "date": "2026-12-07",
-   "start": "22:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQQLaAAM",
-   "program_id": 34573
-  },
   {
    "title": "マツコの知らない世界 冬旅で行きたい極上“銭湯”＆進化が止まらない最旬“みかん”",
    "date": "2026-12-08",
@@ -57,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbVw4tn0AM",
    "program_id": 185644
+  },
+  {
+   "title": "マツコの知らない世界🈖🈑【毎週火曜よる８時５５分！マツコ仰天！驚きの世界】",
+   "date": "2026-12-15",
+   "start": "20:55",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgQYyX4AM",
+   "program_id": 24863
   }
  ]
 }

@@ -4,40 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-07T07:31:10+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-07T21:39:07+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "帰れマンデー見っけ隊！！🈑",
-   "date": "2026-12-07",
-   "start": "19:00",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQoBx8AM",
-   "program_id": 438256
-  },
-  {
-   "title": "サンド＆キスマイの気になるマン　まだ間に合う！高級お取り寄せおせちランキング🈑",
-   "date": "2026-12-07",
-   "start": "20:40",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQoByIAM",
-   "program_id": 984793
-  },
-  {
-   "title": "Ｅテレ２３５５　月曜日🈑",
-   "date": "2026-12-07",
-   "start": "23:55",
-   "channel": "NHKEテレ１東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQIaf8AM",
-   "program_id": 4592
-  },
   {
    "title": "バナナサンド☆サンド伊達が大活躍！？あたまおしりゲーム＆ワード回転寿司SP🈖🈑🈓",
    "date": "2026-12-08",
@@ -137,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQoDiAAM",
    "program_id": 438256
+  },
+  {
+   "title": "バナナサンド🈖🈑🈓",
+   "date": "2026-12-15",
+   "start": "20:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgQYyXwAM",
+   "program_id": 566326
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

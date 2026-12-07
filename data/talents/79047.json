@@ -4,40 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-07T07:30:58+09:00",
- "tv_count": 26,
+ "fetched_at": "2026-12-07T21:38:54+09:00",
+ "tv_count": 29,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃９🈑",
-   "date": "2026-12-07",
-   "start": "23:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQQLaIAM",
-   "program_id": 1010681
-  },
-  {
-   "title": "千鳥のクセがスゴいネタGP　#13　　人気芸人たちが“クセがスゴいネタ”を披露！",
-   "date": "2026-12-08",
-   "start": "00:30",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwEzD7wAI",
-   "program_id": -1
-  },
-  {
-   "title": "千鳥の相席食堂 #352",
-   "date": "2026-12-08",
-   "start": "02:00",
-   "channel": "スカイA",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwD6dg4AI",
-   "program_id": -1
-  },
   {
    "title": "🈑特攻フルスインガー #1",
    "date": "2026-12-08",
@@ -267,6 +237,66 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQQLnIAM",
    "program_id": 1010681
+  },
+  {
+   "title": "華◆FILTER　私と彼の複雑な事情＃１０［字］",
+   "date": "2026-12-15",
+   "start": "05:00",
+   "channel": "LaLaTV",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgE6daUAI",
+   "program_id": -1
+  },
+  {
+   "title": "🈡🈑特攻フルスインガー #9",
+   "date": "2026-12-15",
+   "start": "07:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgEJov4AE",
+   "program_id": 849851
+  },
+  {
+   "title": "千鳥のクセスゴ！　#93「賞レース王者＆名優が濃厚クセネタ連発！」",
+   "date": "2026-12-15",
+   "start": "20:30",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgEzDq8AI",
+   "program_id": -1
+  },
+  {
+   "title": "華大さんと千鳥くん🈑🈓",
+   "date": "2026-12-15",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgQgYDQAM",
+   "program_id": 648585
+  },
+  {
+   "title": "いろはに千鳥🅂",
+   "date": "2026-12-15",
+   "start": "23:00",
+   "channel": "テレ玉1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbnQ4H3IAM",
+   "program_id": 161597
+  },
+  {
+   "title": "テレビ千鳥🈑",
+   "date": "2026-12-15",
+   "start": "23:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgQoDxIAM",
+   "program_id": 452956
   }
  ]
 }

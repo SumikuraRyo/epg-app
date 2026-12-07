@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-07T07:31:27+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-07T21:39:22+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉ゼミ▼ギャル曽根VS紅白出場EBiDAN＆紗栄子の牧場経営に新展開！🈑",
-   "date": "2026-12-07",
-   "start": "19:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZgQQLZwAM",
-   "program_id": 84418
-  },
   {
    "title": "🈑夢が咲く 有吉園芸　「レア品種に超巨大品種！エアープランツの魅力に迫る」",
    "date": "2026-12-08",
@@ -139,7 +129,7 @@
    "program_id": 512841
   },
   {
-   "title": "有吉ぃぃｅｅｅｅｅ！〜そうだ！今からお前んチでゲームしない？🈑",
+   "title": "有吉ぃぃeeeee!【Nintendo　Switch　Sports】ゲーム好きtimelesz橋本とクリスマス会🈑",
    "date": "2026-12-13",
    "start": "22:00",
    "channel": "テレ東",
@@ -147,6 +137,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQwHiUAM",
    "program_id": 477624
+  },
+  {
+   "title": "🈑夢が咲く 有吉園芸　「先生サンタからプレゼント＆有吉ビカクシダの子株ラッシュ」",
+   "date": "2026-12-15",
+   "start": "22:30",
+   "channel": "BS朝日1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgCXL5kAE",
+   "program_id": 826982
+  },
+  {
+   "title": "🈑夢が咲く 有吉園芸　「先生サンタからプレゼント＆有吉ビカクシダの子株ラッシュ」",
+   "date": "2026-12-15",
+   "start": "22:30",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgCXL5kBQ",
+   "program_id": 888415
   }
  ]
 }
