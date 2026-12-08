@@ -4,30 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-07T21:38:47+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-08T10:37:23+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#226　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-08",
-   "start": "17:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwEzD8kAI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ　#227　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-08",
-   "start": "17:35",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwEzD84AI",
-   "program_id": -1
-  },
   {
    "title": "くりぃむクイズ　ミラクル９　【2026年に誕生したものトラベルＱ東西出身対決ＳＰ】🈑",
    "date": "2026-12-09",
@@ -109,7 +89,7 @@
    "program_id": 1011240
   },
   {
-   "title": "土曜くりぃむ雑学🈑",
+   "title": "土曜くりぃむ雑学　【思わず人に話したくなる雑学10連発！エレベーターガールの今】🈑",
    "date": "2026-12-12",
    "start": "18:30",
    "channel": "テレビ朝日",

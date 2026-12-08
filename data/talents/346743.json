@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-07T21:38:09+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-08T10:36:43+09:00",
+ "tv_count": 4,
  "radio_count": 2,
  "programs": [
   {
@@ -19,6 +19,16 @@
    "program_id": 648585
   },
   {
+   "title": "見取り図じゃん　【小声の会】後輩の悪ノリに小峠ブチギレ?暴走ニューヨーク&ニシダ🈑",
+   "date": "2026-12-11",
+   "start": "00:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQoChUAM",
+   "program_id": 716444
+  },
+  {
    "title": "いくらかわかる金？食リポで店員さんを笑わせたら賞金＆キノコ狩りでいくら分稼げる？",
    "date": "2026-12-12",
    "start": "20:54",
@@ -29,7 +39,7 @@
    "program_id": 832042
   },
   {
-   "title": "プラチナイト　プラチナイト「大悟の芸人領収書」＆「ドラマＤＥＥＰ　十六夜膳房」🈑",
+   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃10🈑",
    "date": "2026-12-14",
    "start": "23:59",
    "channel": "日テレ1",

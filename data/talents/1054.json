@@ -4,7 +4,7 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-07T21:39:15+09:00",
+ "fetched_at": "2026-12-08T10:37:52+09:00",
  "tv_count": 13,
  "radio_count": 2,
  "programs": [
@@ -49,7 +49,7 @@
    "program_id": 1018319
   },
   {
-   "title": "タクうま〜冬の温泉地【鬼怒川VS銀山】あったかグルメ〜秘伝の鍋焼うどん＆味噌炒飯🈑",
+   "title": "タクうま〜冬の温泉地【鬼怒川VS銀山】あったかグルメ〜イケメン店主の鍋焼うどん🈑",
    "date": "2026-12-10",
    "start": "18:25",
    "channel": "テレ東",
@@ -69,7 +69,7 @@
    "program_id": 18153
   },
   {
-   "title": "サクサクヒムヒム　☆推しの降る夜☆SnowMan佐久間×バナナマン日村のWMC🈑",
+   "title": "サクサクヒムヒム★デビュー直後のKIT TO LIT猪狩&中村【ミスド】深掘り🈑",
    "date": "2026-12-12",
    "start": "23:30",
    "channel": "日テレ1",
@@ -122,21 +122,21 @@
    "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！愛知県豊田編」",
    "date": "2026-12-15",
    "start": "22:00",
-   "channel": "BS朝日1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgCXL5gAE",
-   "program_id": 680714
-  },
-  {
-   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！愛知県豊田編」",
-   "date": "2026-12-15",
-   "start": "22:00",
    "channel": "ＢＳ朝日 ４Ｋ",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbgCXL5gBQ",
    "program_id": 680685
+  },
+  {
+   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！愛知県豊田編」",
+   "date": "2026-12-15",
+   "start": "22:00",
+   "channel": "BS朝日1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgCXL5gAE",
+   "program_id": 680714
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

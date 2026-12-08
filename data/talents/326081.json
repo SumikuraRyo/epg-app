@@ -4,10 +4,20 @@
  "reading": "クボ シオリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/326081",
- "fetched_at": "2026-12-07T21:40:39+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-08T10:39:18+09:00",
+ "tv_count": 3,
  "radio_count": 0,
  "programs": [
+  {
+   "title": "南田南弁護士は天才肌　＃０８🈞",
+   "date": "2026-12-13",
+   "start": "02:15",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQgX3MAM",
+   "program_id": 1012743
+  },
   {
    "title": "誰よりもつよく抱きしめて【内田英治監督】",
    "date": "2026-12-14",
@@ -19,7 +29,7 @@
    "program_id": -1
   },
   {
-   "title": "南田南弁護士は天才肌　＃０９🈑🈓",
+   "title": "南田南弁護士は天才肌　絶滅はしないでください　＃０９🈑🈓",
    "date": "2026-12-14",
    "start": "22:00",
    "channel": "フジテレビ",

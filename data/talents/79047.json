@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-07T21:38:54+09:00",
- "tv_count": 29,
+ "fetched_at": "2026-12-08T10:37:31+09:00",
+ "tv_count": 26,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑特攻フルスインガー #1",
-   "date": "2026-12-08",
-   "start": "07:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwEJn2gAE",
-   "program_id": 849851
-  },
-  {
-   "title": "🈑特攻フルスインガー #2",
-   "date": "2026-12-08",
-   "start": "08:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwEJn2kAE",
-   "program_id": 849851
-  },
   {
    "title": "華大さんと千鳥くん　お尻頂上決戦「ケツ－１グランプリ」開幕🈑🈓",
    "date": "2026-12-08",
@@ -229,7 +209,7 @@
    "program_id": 849851
   },
   {
-   "title": "プラチナイト　プラチナイト「大悟の芸人領収書」＆「ドラマＤＥＥＰ　十六夜膳房」🈑",
+   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃10🈑",
    "date": "2026-12-14",
    "start": "23:59",
    "channel": "日テレ1",
@@ -237,16 +217,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQQLnIAM",
    "program_id": 1010681
-  },
-  {
-   "title": "華◆FILTER　私と彼の複雑な事情＃１０［字］",
-   "date": "2026-12-15",
-   "start": "05:00",
-   "channel": "LaLaTV",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgE6daUAI",
-   "program_id": -1
   },
   {
    "title": "🈡🈑特攻フルスインガー #9",

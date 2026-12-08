@@ -4,8 +4,8 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-07T21:38:32+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-08T10:37:08+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQIbKEAM",
    "program_id": 765201
+  },
+  {
+   "title": "水曜日のダウンタウン#478🈑",
+   "date": "2026-12-09",
+   "start": "22:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQYyLAAM",
+   "program_id": 170437
   },
   {
    "title": "ＤａｙＤａｙ．【MCは武田真一と山里亮太！情報＆エンタメ＆おしゃべり】🈑",

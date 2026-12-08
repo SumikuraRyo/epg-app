@@ -4,12 +4,12 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-07T21:40:08+09:00",
+ "fetched_at": "2026-12-08T10:38:47+09:00",
  "tv_count": 10,
  "radio_count": 4,
  "programs": [
   {
-   "title": "あちこちオードリー🈑",
+   "title": "あちこちオードリー【みなみかわ＆井上咲楽＆芝＆なかるてぃん】🈑",
    "date": "2026-12-09",
    "start": "00:30",
    "channel": "テレ東",
@@ -72,21 +72,21 @@
    "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
    "date": "2026-12-12",
    "start": "22:00",
-   "channel": "ＢＳテレ東４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawCrJJoBQ",
-   "program_id": 898412
-  },
-  {
-   "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
-   "date": "2026-12-12",
-   "start": "22:00",
    "channel": "ＢＳテレ東",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawCrJJoAE",
    "program_id": 898418
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
+   "date": "2026-12-12",
+   "start": "22:00",
+   "channel": "ＢＳテレ東４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawCrJJoBQ",
+   "program_id": 898412
   },
   {
    "title": "スクール革命！ILLIT参戦「ピッタリゲーム」で春日と因縁の対決⁉🈑",
@@ -109,16 +109,6 @@
    "program_id": 750197
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-06",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14268498",
-   "program_id": null
-  },
-  {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
    "date": "2026-12-06",
    "start": "01:00",
@@ -130,12 +120,12 @@
   },
   {
    "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-13",
+   "date": "2026-12-06",
    "start": "01:00",
    "channel": "ニッポン放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14301457",
+   "event_url": "https://bangumi.org/radio_events/r_14268498",
    "program_id": null
   },
   {
@@ -146,6 +136,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280790",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-13",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14301457",
    "program_id": null
   }
  ]

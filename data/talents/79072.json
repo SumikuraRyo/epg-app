@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-07T21:40:15+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-08T10:38:55+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
   {
@@ -17,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmaAQoCBgAM",
    "program_id": 950087
+  },
+  {
+   "title": "水曜日のダウンタウン#478🈑",
+   "date": "2026-12-09",
+   "start": "22:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmaAQYyLAAM",
+   "program_id": 170437
   },
   {
    "title": "ダイアンのガチで！ごめんやす",

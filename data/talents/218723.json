@@ -4,30 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-07T21:38:18+09:00",
- "tv_count": 29,
+ "fetched_at": "2026-12-08T10:36:51+09:00",
+ "tv_count": 30,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "ビルボードジャパンカウントダウン50▼JO1、BUDDiiS 他",
-   "date": "2026-12-08",
-   "start": "04:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwFCw1wAI",
-   "program_id": -1
-  },
-  {
-   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
-   "date": "2026-12-08",
-   "start": "08:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwFCw14AI",
-   "program_id": -1
-  },
   {
    "title": "乃木坂46 スペシャル",
    "date": "2026-12-08",
@@ -149,6 +129,16 @@
    "program_id": 1010987
   },
   {
+   "title": "ビルボードジャパンカウントダウン50▼JO1、BUDDiiS 他",
+   "date": "2026-12-11",
+   "start": "04:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagFCw4IAI",
+   "program_id": -1
+  },
+  {
    "title": "伊藤かりんのアナログゲーム同好会 #1",
    "date": "2026-12-11",
    "start": "16:00",
@@ -156,6 +146,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagEtj5sAI",
+   "program_id": -1
+  },
+  {
+   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
+   "date": "2026-12-11",
+   "start": "19:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagFCw4oAI",
    "program_id": -1
   },
   {
@@ -186,6 +186,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawEtj7IAI",
+   "program_id": -1
+  },
+  {
+   "title": "ビルボードジャパンカウントダウン▼EBiDAN、Ayumu Imazu 他",
+   "date": "2026-12-12",
+   "start": "17:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawFCw5AAI",
    "program_id": -1
   },
   {
@@ -319,16 +329,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14214405",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-03",
    "start": "01:00",
@@ -336,6 +336,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14257871",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-03",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14214405",
    "program_id": null
   },
   {
