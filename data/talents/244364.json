@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-09T01:48:18+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-09T23:19:43+09:00",
+ "tv_count": 14,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "吉田と粗品と▽港区出身女性「もう一度港区に住みたい」",
-   "date": "2026-12-10",
-   "start": "00:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQQQLdkAM",
-   "program_id": 950276
-  },
   {
    "title": "ぐるナイ永作博美が初参戦！残り２戦忘年会ゴチ！佐野リンボー&倉科くまモン応援🈑🈓",
    "date": "2026-12-10",
@@ -57,6 +47,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagEJoTsAE",
    "program_id": 935896
+  },
+  {
+   "title": "Ａ－Ｓｔｕｄｉｏ＋【大橋和也】家族大集合！藤原丈一郎＆せいやが明かす素顔とは🈖🈑",
+   "date": "2026-12-11",
+   "start": "23:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQYyPIAM",
+   "program_id": 582038
   },
   {
    "title": "ラブ‼Ｊリーグ🈑",
@@ -109,7 +109,7 @@
    "program_id": 983263
   },
   {
-   "title": "Ｘ秒後の新世界🈑",
+   "title": "Ｘ秒後の新世界🈑ロバート馬場VS 専門家!もやし料理大白熱！絶品爆速レシピ30品",
    "date": "2026-12-15",
    "start": "22:00",
    "channel": "日テレ1",
@@ -119,7 +119,7 @@
    "program_id": 908810
   },
   {
-   "title": "令和に足りないテレビ　",
+   "title": "令和に足りないテレビ第８話　テレビにはかつての自由さが足りない後半戦　MCせいや",
    "date": "2026-12-16",
    "start": "00:24",
    "channel": "TBS1",
@@ -139,14 +139,14 @@
    "program_id": 790461
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-05",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14263388",
-   "program_id": null
+   "title": "吉田と粗品と▽婚約破棄…手元に残った指輪どうすればいい？",
+   "date": "2026-12-17",
+   "start": "01:35",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQQLqsAM",
+   "program_id": 950276
   },
   {
    "title": "オールナイトニッポン",
@@ -156,6 +156,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14243158",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-05",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14263388",
    "program_id": null
   },
   {

@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-09T01:47:42+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-09T23:19:03+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
   {
@@ -127,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbgCXL5kBQ",
    "program_id": 888415
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#336「ナイトさんぽ」",
+   "date": "2026-12-17",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAEzDtkAI",
+   "program_id": -1
+  },
+  {
+   "title": "櫻井・有吉ＴＨＥ夜会🈑櫻井翔・有吉弘行がお届けする大人のバラエティ",
+   "date": "2026-12-17",
+   "start": "22:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQYycUAM",
+   "program_id": 310990
   }
  ]
 }

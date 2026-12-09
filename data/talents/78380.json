@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-09T01:47:27+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-09T23:18:47+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
@@ -59,7 +59,7 @@
    "program_id": 479157
   },
   {
-   "title": "サンド＆芦田愛菜の博士ちゃん🈑",
+   "title": "サンド＆芦田愛菜の博士ちゃん　伊達さん復帰記念！寒さに負けない！冬グルメＳＰ🈑",
    "date": "2026-12-12",
    "start": "18:56",
    "channel": "テレビ朝日",
@@ -89,7 +89,7 @@
    "program_id": 438256
   },
   {
-   "title": "バナナサンド🈖🈑🈓",
+   "title": "バナナサンド☆大泉洋ハモリ我慢＆祝デビューKEY TO LIT全員集合SP🈖🈑🈓",
    "date": "2026-12-15",
    "start": "20:00",
    "channel": "TBS1",
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwEl1KIAI",
    "program_id": -1
+  },
+  {
+   "title": "突破ファイル２時間SP🈑▼豪華俳優陣×突破ファミリー命を守れ！今年最後の突破納め",
+   "date": "2026-12-17",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQQLr8AM",
+   "program_id": 457374
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

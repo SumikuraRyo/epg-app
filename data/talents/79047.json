@@ -4,50 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-09T01:47:15+09:00",
+ "fetched_at": "2026-12-09T23:18:34+09:00",
  "tv_count": 22,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ノブゴルフクラシック　#33「相棒不在でノブピンチ!?」",
-   "date": "2026-12-10",
-   "start": "00:30",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQEzDbIAI",
-   "program_id": -1
-  },
-  {
-   "title": "千鳥の相席食堂 #335",
-   "date": "2026-12-10",
-   "start": "02:00",
-   "channel": "スカイA",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQD6dkEAI",
-   "program_id": -1
-  },
-  {
-   "title": "千鳥のクセスゴ！　#91　爆笑ネタ41連発SP",
-   "date": "2026-12-10",
-   "start": "03:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQEzDbkAI",
-   "program_id": -1
-  },
-  {
-   "title": "🈑特攻フルスインガー #4",
-   "date": "2026-12-10",
-   "start": "07:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQEJoP8AE",
-   "program_id": 849851
-  },
   {
    "title": "🈑特攻フルスインガー #5",
    "date": "2026-12-10",
@@ -227,6 +187,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbgQoDxIAM",
    "program_id": 452956
+  },
+  {
+   "title": "米津玄師「春が灯り」今年イチバン聴いた歌 特別版▽テレビ初出し貴重なエピソード",
+   "date": "2026-12-16",
+   "start": "00:59",
+   "channel": "日テレ1",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQQLo4AM",
+   "program_id": 1019667
+  },
+  {
+   "title": "ノブゴルフクラシック　#34「歴史に残るデッドヒート!?」",
+   "date": "2026-12-17",
+   "start": "00:30",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAEzDskAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥のクセスゴ！　#92　　今夜限りの爆笑コラボ祭",
+   "date": "2026-12-17",
+   "start": "03:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAEzDtAAI",
+   "program_id": -1
+  },
+  {
+   "title": "いろはに千鳥🈑▽１年目芸人が大集合！",
+   "date": "2026-12-17",
+   "start": "22:00",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcGw4AAkAM",
+   "program_id": 161597
   }
  ]
 }

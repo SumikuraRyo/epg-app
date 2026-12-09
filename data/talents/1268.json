@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-09T01:47:56+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-09T23:19:19+09:00",
+ "tv_count": 12,
  "radio_count": 0,
  "programs": [
   {
@@ -117,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQQLm4AM",
    "program_id": 173
+  },
+  {
+   "title": "所さん！事件ですよ　伊能忠敬界わいがトレンド！？令和の「歩く」新常識🈑🈞",
+   "date": "2026-12-17",
+   "start": "23:00",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQAfbMAM",
+   "program_id": 718659
   }
  ]
 }

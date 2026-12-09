@@ -4,8 +4,8 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-09T01:48:41+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-09T23:20:06+09:00",
+ "tv_count": 11,
  "radio_count": 4,
  "programs": [
   {
@@ -37,16 +37,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmagQoChUAM",
    "program_id": 716444
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-11",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQYyN8AM",
-   "program_id": 646577
   },
   {
    "title": "夜明けのラヴィット！🈑",
@@ -109,24 +99,24 @@
    "program_id": 646577
   },
   {
-   "title": "喋るズ「リリー・嶋佐のソプラノC」",
-   "date": "2026-12-02",
-   "start": "20:00",
-   "channel": "TOKYO FM",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14253847",
-   "program_id": null
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-17",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQYybYAM",
+   "program_id": 646577
   },
   {
-   "title": "スタンド・バイ・見取り図",
-   "date": "2026-12-03",
-   "start": "00:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14269903",
-   "program_id": null
+   "title": "🆞シャーロック・ホームズの冒険（２１）「四人の署名」🈔🈑",
+   "date": "2026-12-17",
+   "start": "21:00",
+   "channel": "ＮＨＫ ＢＳＰ４Ｋ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcABlfn8BQ",
+   "program_id": 670751
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",
@@ -146,6 +136,26 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14305383",
+   "program_id": null
+  },
+  {
+   "title": "喋るズ「リリー・嶋佐のソプラノC」",
+   "date": "2026-12-16",
+   "start": "20:00",
+   "channel": "TOKYO FM",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14321302",
+   "program_id": null
+  },
+  {
+   "title": "スタンド・バイ・見取り図",
+   "date": "2026-12-17",
+   "start": "00:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14336907",
    "program_id": null
   }
  ]

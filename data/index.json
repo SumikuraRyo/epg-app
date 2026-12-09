@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:46:17+09:00",
+ "generated_at": "2026-12-09T23:17:31+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
  "channel_count": 174,
  "channel_by_category": {
@@ -9,7 +9,7 @@
   "other": 0,
   "radio": 13
  },
- "programme_count": 28903,
+ "programme_count": 28568,
  "dates": [
   "2026-12-08",
   "2026-12-09",
@@ -30,26 +30,26 @@
   {
    "feed": "japanterebi",
    "channels": 158,
-   "programmes": 24180
+   "programmes": 22857
   }
  ],
  "radio": {
   "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
-  "programme_count": 3038,
+  "programme_count": 3164,
   "by_channel": {
-   "TBSラジオ": 213,
-   "文化放送": 300,
-   "ニッポン放送": 216,
-   "interfm": 353,
-   "TOKYO FM": 310,
-   "J-WAVE": 151,
-   "ラジオ日本": 345,
-   "bayfm": 251,
-   "NACK5": 216,
-   "FMヨコハマ": 199,
-   "IBS茨城放送": 192,
-   "ラジオNIKKEI": 220,
-   "ラジオNIKKEI第2": 72
+   "TBSラジオ": 233,
+   "文化放送": 323,
+   "ニッポン放送": 235,
+   "interfm": 393,
+   "TOKYO FM": 251,
+   "J-WAVE": 165,
+   "ラジオ日本": 380,
+   "bayfm": 188,
+   "NACK5": 238,
+   "FMヨコハマ": 212,
+   "IBS茨城放送": 211,
+   "ラジオNIKKEI": 253,
+   "ラジオNIKKEI第2": 82
   },
   "feeds": [
    {
@@ -65,7 +65,7 @@
    {
     "feed": "radiko:LFR",
     "channel": "ニッポン放送",
-    "programmes": 377
+    "programmes": 374
    },
    {
     "feed": "radiko:JORF",
@@ -75,7 +75,7 @@
    {
     "feed": "radiko:RN1",
     "channel": "ラジオNIKKEI",
-    "programmes": 381
+    "programmes": 383
    },
    {
     "feed": "radiko:RN2",
@@ -88,11 +88,6 @@
     "programmes": 596
    },
    {
-    "feed": "radiko:FMT",
-    "channel": "TOKYO FM",
-    "programmes": 548
-   },
-   {
     "feed": "radiko:FMJ",
     "channel": "J-WAVE",
     "programmes": 257
@@ -100,12 +95,7 @@
    {
     "feed": "radiko:YFM",
     "channel": "FMヨコハマ",
-    "programmes": 338
-   },
-   {
-    "feed": "radiko:BAYFM78",
-    "channel": "bayfm",
-    "programmes": 428
+    "programmes": 339
    },
    {
     "feed": "radiko:NACK5",
@@ -120,30 +110,30 @@
   ]
  },
  "genre": {
-  "total": 28903,
-  "with_category": 4704,
-  "category_rate": 16.3,
-  "with_genre": 20045,
-  "genre_rate": 69.4,
+  "total": 28568,
+  "with_category": 4706,
+  "category_rate": 16.5,
+  "with_genre": 19852,
+  "genre_rate": 69.5,
   "by_source": {
-   "feed": 4704,
-   "title": 7488,
-   "channel": 7853
+   "feed": 4706,
+   "title": 7505,
+   "channel": 7641
   },
   "by_bucket": {
-   "ニュース／報道": 2646,
-   "スポーツ": 3331,
+   "ニュース／報道": 2604,
+   "スポーツ": 3297,
    "ドラマ": 2336,
    "映画": 1123,
    "アニメ／特撮": 2085,
-   "バラエティ": 714,
-   "音楽": 1294,
-   "ドキュメンタリー／教養": 1614,
-   "情報／ワイドショー": 3022,
+   "バラエティ": 718,
+   "音楽": 1274,
+   "ドキュメンタリー／教養": 1598,
+   "情報／ワイドショー": 3009,
    "趣味／教育": 415,
-   "劇場／公演": 222,
-   "ショッピング": 1243,
-   "その他": 8858
+   "劇場／公演": 226,
+   "ショッピング": 1167,
+   "その他": 8716
   },
   "by_channel_category": {
    "terrestrial": {
@@ -154,29 +144,29 @@
     "genre_rate": 25.0
    },
    "bs": {
-    "total": 3544,
-    "with_category": 806,
-    "category_rate": 22.7,
-    "with_genre": 1913,
-    "genre_rate": 54.0
+    "total": 3546,
+    "with_category": 808,
+    "category_rate": 22.8,
+    "with_genre": 1911,
+    "genre_rate": 53.9
    },
    "cs": {
-    "total": 21900,
+    "total": 21563,
     "with_category": 3760,
-    "category_rate": 17.2,
-    "with_genre": 17266,
-    "genre_rate": 78.8
+    "category_rate": 17.4,
+    "with_genre": 17075,
+    "genre_rate": 79.2
    }
   }
  },
  "cast": {
-  "total": 31941,
-  "with_cast": 3786,
-  "cast_rate": 11.9,
+  "total": 31732,
+  "with_cast": 3511,
+  "cast_rate": 11.1,
   "tv": {
-   "total": 28903,
+   "total": 28568,
    "with_cast": 1457,
-   "cast_rate": 5.0,
+   "cast_rate": 5.1,
    "by_channel_category": {
     "terrestrial": {
      "total": 3459,
@@ -184,21 +174,21 @@
      "cast_rate": 0.6
     },
     "bs": {
-     "total": 3544,
+     "total": 3546,
      "with_cast": 32,
      "cast_rate": 0.9
     },
     "cs": {
-     "total": 21900,
+     "total": 21563,
      "with_cast": 1403,
-     "cast_rate": 6.4
+     "cast_rate": 6.5
     }
    }
   },
   "radio": {
-   "total": 3038,
-   "with_cast": 2329,
-   "cast_rate": 76.7
+   "total": 3164,
+   "with_cast": 2054,
+   "cast_rate": 64.9
   }
  }
 }

@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-09T01:47:20+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-09T23:18:39+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑かまいたちの掟 #240",
-   "date": "2026-12-09",
-   "start": "17:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAEJoOkAE",
-   "program_id": 712591
-  },
-  {
-   "title": "かまいガチ　ピックルボール部！なにわ藤原＆ACEes浮所＆エース！みなみかわの逆襲🈑",
-   "date": "2026-12-09",
-   "start": "23:15",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQoCRMAM",
-   "program_id": 594970
-  },
   {
    "title": "川島・山内のマンガ沼★マンガ家ガチアンケート後編",
    "date": "2026-12-11",
@@ -149,7 +129,7 @@
    "program_id": 712591
   },
   {
-   "title": "かまいガチ🈑",
+   "title": "かまいガチ　中村倫也VS暴露を賭けて「達成したら即帰宅」コント王者ジェラードン🈑",
    "date": "2026-12-16",
    "start": "23:15",
    "channel": "テレビ朝日",
@@ -157,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwQoEBIAM",
    "program_id": 594970
+  },
+  {
+   "title": "🈑OmOセレクション Y-tube大賞 Wednesday #33",
+   "date": "2026-12-17",
+   "start": "03:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAEJo7EAE",
+   "program_id": 1009698
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

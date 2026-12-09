@@ -4,50 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-09T01:46:39+09:00",
- "tv_count": 31,
+ "fetched_at": "2026-12-09T23:17:54+09:00",
+ "tv_count": 33,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "波うららかに、めおと日和　みどころ＜第９話のみどころを一足早くお届け！＞🈑",
-   "date": "2026-12-09",
-   "start": "22:54",
-   "channel": "フジテレビ",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQgXqoAM",
-   "program_id": -1
-  },
-  {
-   "title": "漫画クリスタル【ブラクロの作者来ちゃった】田畠裕基先生が出演！読者必見の超裏話🈑",
-   "date": "2026-12-10",
-   "start": "00:30",
-   "channel": "ＢＳテレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQCrJCcAE",
-   "program_id": 977372
-  },
-  {
-   "title": "漫画クリスタル【ブラクロの作者来ちゃった】田畠裕基先生が出演！読者必見の超裏話🈑",
-   "date": "2026-12-10",
-   "start": "00:30",
-   "channel": "ＢＳテレ東４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQCrJCcBQ",
-   "program_id": 977373
-  },
-  {
-   "title": "いまアツいボーイズ＆ガールズグループ大集結！#4▼Stray Kids 他",
-   "date": "2026-12-10",
-   "start": "06:00",
-   "channel": "エムオン!",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQFFmGoAI",
-   "program_id": -1
-  },
   {
    "title": "ビルボードジャパンカウントダウン50▼JO1、BUDDiiS 他",
    "date": "2026-12-10",
@@ -309,7 +269,7 @@
    "program_id": -1
   },
   {
-   "title": "波うららかに、めおと日和　みどころ🈑",
+   "title": "波うららかに、めおと日和　みどころ＜第１０話のみどころを一足早くお届け！＞🈑",
    "date": "2026-12-16",
    "start": "22:54",
    "channel": "フジテレビ",
@@ -319,34 +279,64 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂46 小川彩のbaby baby maybe",
-   "date": "2026-12-03",
-   "start": "00:00",
-   "channel": "BAYFM78",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14255153",
-   "program_id": null
+   "title": "漫画クリスタル【漫画がもうおつまみじゃん】美味しさの表現を追求『お酒漫画』特集🈑",
+   "date": "2026-12-17",
+   "start": "00:30",
+   "channel": "ＢＳテレ東４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwCrJY0BQ",
+   "program_id": 977373
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14257871",
-   "program_id": null
+   "title": "漫画クリスタル【漫画がもうおつまみじゃん】美味しさの表現を追求『お酒漫画』特集🈑",
+   "date": "2026-12-17",
+   "start": "00:30",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcACrJY0AE",
+   "program_id": 977372
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-03",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14214405",
-   "program_id": null
+   "title": "２０２６ＮＨＫ杯フィギュア　総集編🈑🈞",
+   "date": "2026-12-17",
+   "start": "01:51",
+   "channel": "NHK総合1・東京",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQAfUgAM",
+   "program_id": -1
+  },
+  {
+   "title": "【集中放送】ラーメンを食べる。 #14",
+   "date": "2026-12-17",
+   "start": "19:30",
+   "channel": "ＭＯＮＤＯ ＴＶ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAEnrtUAI",
+   "program_id": -1
+  },
+  {
+   "title": "ナゾトレＭＡＸＸＸ🈑",
+   "date": "2026-12-17",
+   "start": "20:54",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQgYLcAM",
+   "program_id": 983915
+  },
+  {
+   "title": "＜木曜劇場＞波うららかに、めおと日和　＃１０🈑🈖",
+   "date": "2026-12-17",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQgYLkAM",
+   "program_id": 1010987
   },
   {
    "title": "ベルク presents 乃木坂46の乃木坂に相談だ！",
@@ -439,16 +429,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-10",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14243284",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-10",
    "start": "01:00",
@@ -456,6 +436,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14291151",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-10",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14243284",
    "program_id": null
   },
   {
@@ -526,6 +516,36 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14316153",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46 小川彩のbaby baby maybe",
+   "date": "2026-12-17",
+   "start": "00:00",
+   "channel": "BAYFM78",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14320962",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280896",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14324568",
    "program_id": null
   }
  ]

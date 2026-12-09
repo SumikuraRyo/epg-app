@@ -4,10 +4,20 @@
  "reading": "コタケセイギカン",
  "group": "",
  "source_url": "https://bangumi.org/talents/373710",
- "fetched_at": "2026-12-09T01:46:23+09:00",
- "tv_count": 1,
+ "fetched_at": "2026-12-09T23:17:38+09:00",
+ "tv_count": 2,
  "radio_count": 0,
  "programs": [
+  {
+   "title": "ゴッドタン【気づいちゃったランキング】",
+   "date": "2026-12-13",
+   "start": "02:10",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQwHf8AM",
+   "program_id": 2720
+  },
   {
    "title": "診療中！こどもネタクリニック　患者：ぱーてぃーちゃん、こたけ正義感🈑",
    "date": "2026-12-14",

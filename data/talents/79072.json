@@ -4,30 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-09T01:48:33+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-09T23:19:58+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "水曜日のダウンタウン#478🈑",
-   "date": "2026-12-09",
-   "start": "22:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQYyLAAM",
-   "program_id": 170437
-  },
-  {
-   "title": "ダイアンのガチで！ごめんやす",
-   "date": "2026-12-10",
-   "start": "00:00",
-   "channel": "tvk1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaWA4CwkAM",
-   "program_id": 717027
-  },
   {
    "title": "🈑ダイアンのガチで！ごめんやす #239",
    "date": "2026-12-10",
@@ -107,6 +87,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwQoDxgAM",
    "program_id": 950087
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす",
+   "date": "2026-12-17",
+   "start": "00:00",
+   "channel": "tvk1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcGA4DUQAM",
+   "program_id": 717027
+  },
+  {
+   "title": "🈑ダイアンのガチで！ごめんやす #240",
+   "date": "2026-12-17",
+   "start": "20:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAEJo8kAE",
+   "program_id": 718746
+  },
+  {
+   "title": "どえらい大学。挑戦も失敗も全力応援！？立命館大学🈑🈞",
+   "date": "2026-12-17",
+   "start": "22:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQIfhYAM",
+   "program_id": 966857
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす🅂",
+   "date": "2026-12-17",
+   "start": "23:00",
+   "channel": "テレ玉1",
+   "genre": "",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcHQ4H-AAM",
+   "program_id": 717027
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
