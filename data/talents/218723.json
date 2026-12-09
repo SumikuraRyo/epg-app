@@ -4,60 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-08T10:36:51+09:00",
- "tv_count": 30,
+ "fetched_at": "2026-12-09T01:46:39+09:00",
+ "tv_count": 31,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "乃木坂46 スペシャル",
-   "date": "2026-12-08",
-   "start": "20:00",
-   "channel": "MusicJapan",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwFB33oAI",
-   "program_id": -1
-  },
-  {
-   "title": "小峠英二のなんて美だ！",
-   "date": "2026-12-09",
-   "start": "00:00",
-   "channel": "TOKYO MX1",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaFw4slwAM",
-   "program_id": 682228
-  },
-  {
-   "title": "漫画クリスタル【若手芸人のリアルを描いた話題作】『ニラメッコ』久世岳先生が登場",
-   "date": "2026-12-09",
-   "start": "03:35",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQwHVkAM",
-   "program_id": 1010879
-  },
-  {
-   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
-   "date": "2026-12-09",
-   "start": "04:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAFCw2cAI",
-   "program_id": -1
-  },
-  {
-   "title": "最新最強! 歌えるヒッツ【歌詞入り】▼乃木坂46 他",
-   "date": "2026-12-09",
-   "start": "05:00",
-   "channel": "エムオン!",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAFFmFMAI",
-   "program_id": -1
-  },
   {
    "title": "波うららかに、めおと日和　みどころ＜第９話のみどころを一足早くお届け！＞🈑",
    "date": "2026-12-09",
@@ -159,6 +109,16 @@
    "program_id": -1
   },
   {
+   "title": "夜バゲット",
+   "date": "2026-12-12",
+   "start": "01:59",
+   "channel": "日テレ1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQQLhcAM",
+   "program_id": 582367
+  },
+  {
    "title": "乃木坂46出演！東京パソコンクラブ",
    "date": "2026-12-12",
    "start": "02:00",
@@ -217,6 +177,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmawEoYRUAI",
    "program_id": -1
+  },
+  {
+   "title": "Ｖｅｎｕｅ１０１　紅白ＳＰＥＣＩＡＬ🈑",
+   "date": "2026-12-12",
+   "start": "23:00",
+   "channel": "NHK総合1・東京",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmawQAgREAM",
+   "program_id": 717210
   },
   {
    "title": "乃木坂46アンダードキュメンタリー〜42ndSGアンダーライブ舞台裏〜",
@@ -309,14 +279,44 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂46 柴田柚菜のDreaming time",
-   "date": "2026-12-01",
-   "start": "23:00",
-   "channel": "BAYFM78",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14250191",
-   "program_id": null
+   "title": "小峠英二のなんて美だ！",
+   "date": "2026-12-16",
+   "start": "00:00",
+   "channel": "TOKYO MX1",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amb1w4t08AM",
+   "program_id": 682228
+  },
+  {
+   "title": "漫画クリスタル【ブラクロの作者来ちゃった】田畠裕基先生が出演！読者必見の超裏話",
+   "date": "2026-12-16",
+   "start": "03:35",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQwHrMAM",
+   "program_id": 1010879
+  },
+  {
+   "title": "シネマタイムプラス#154『人生を変えたコント』、舞台『千と千尋の神隠し』",
+   "date": "2026-12-16",
+   "start": "20:00",
+   "channel": "ミュージック・エア",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwFElgYAI",
+   "program_id": -1
+  },
+  {
+   "title": "波うららかに、めおと日和　みどころ🈑",
+   "date": "2026-12-16",
+   "start": "22:54",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQgYHYAM",
+   "program_id": -1
   },
   {
    "title": "乃木坂46 小川彩のbaby baby maybe",
@@ -499,6 +499,16 @@
    "program_id": null
   },
   {
+   "title": "レコメン！",
+   "date": "2026-12-15",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280851",
+   "program_id": null
+  },
+  {
    "title": "レコメン！ 24時～25時",
    "date": "2026-12-15",
    "start": "00:00",
@@ -509,13 +519,13 @@
    "program_id": null
   },
   {
-   "title": "レコメン！",
+   "title": "乃木坂46 柴田柚菜のDreaming time",
    "date": "2026-12-15",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
+   "start": "23:00",
+   "channel": "BAYFM78",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280851",
+   "event_url": "https://bangumi.org/radio_events/r_14316153",
    "program_id": null
   }
  ]

@@ -4,20 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-08T10:38:55+09:00",
+ "fetched_at": "2026-12-09T01:48:33+09:00",
  "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "深夜のダイアン　うろ覚え歌謡祭‼津田＆ニューヨーク＆銀シャリ橋本が大熱唱！",
-   "date": "2026-12-09",
-   "start": "01:55",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQoCBgAM",
-   "program_id": 950087
-  },
   {
    "title": "水曜日のダウンタウン#478🈑",
    "date": "2026-12-09",
@@ -107,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbWw4T0QAM",
    "program_id": 717027
+  },
+  {
+   "title": "深夜のダイアン🈞",
+   "date": "2026-12-16",
+   "start": "01:55",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQoDxgAM",
+   "program_id": 950087
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

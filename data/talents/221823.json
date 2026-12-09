@@ -4,20 +4,10 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-08T10:39:02+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-09T01:48:41+09:00",
+ "tv_count": 10,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "ラヴィット！北山宏光＆長濱ねる参戦！アンタ柴田の動物面白雑学＆へんてこ進化クイズ",
-   "date": "2026-12-09",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQYyKAAM",
-   "program_id": 646577
-  },
   {
    "title": "見取り図の間取り図ミステリー！謎の激安＆大家族スペシャル🈑",
    "date": "2026-12-10",
@@ -96,6 +86,26 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbgQYyXAAM",
+   "program_id": 646577
+  },
+  {
+   "title": "🈑OmOセレクション Y-tube大賞 Tuesday #32",
+   "date": "2026-12-16",
+   "start": "02:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwEJoxoAE",
+   "program_id": 1009698
+  },
+  {
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-16",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQYyZMAM",
    "program_id": 646577
   },
   {

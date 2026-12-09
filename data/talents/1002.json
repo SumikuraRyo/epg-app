@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-08T10:38:47+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-09T01:48:26+09:00",
+ "tv_count": 12,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "あちこちオードリー【みなみかわ＆井上咲楽＆芝＆なかるてぃん】🈑",
-   "date": "2026-12-09",
-   "start": "00:30",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQwHVAAM",
-   "program_id": 534918
-  },
   {
    "title": "アンパラレルド〜ニッポン発、世界へ〜🈑",
    "date": "2026-12-09",
@@ -107,6 +97,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQYyTYAM",
    "program_id": 750197
+  },
+  {
+   "title": "あちこちオードリー🈑",
+   "date": "2026-12-16",
+   "start": "00:30",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQwHqoAM",
+   "program_id": 534918
+  },
+  {
+   "title": "ソレダメ！〜あなたの常識は非常識！？〜🈑",
+   "date": "2026-12-16",
+   "start": "20:30",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQwHskAM",
+   "program_id": 238432
+  },
+  {
+   "title": "アンパラレルド〜ニッポン発、世界へ〜🈑",
+   "date": "2026-12-16",
+   "start": "23:06",
+   "channel": "テレ東",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQwHs4AM",
+   "program_id": 985211
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",

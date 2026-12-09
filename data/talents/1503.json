@@ -4,8 +4,8 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-08T10:37:23+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-09T01:47:07+09:00",
+ "tv_count": 18,
  "radio_count": 0,
  "programs": [
   {
@@ -147,6 +147,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbgEzEH4AI",
    "program_id": -1
+  },
+  {
+   "title": "世界で一番怖い答え★有田哲平が贈る最恐クイズ…映像に隠された恐怖見抜け！名作再び",
+   "date": "2026-12-16",
+   "start": "00:45",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQgYDkAM",
+   "program_id": 537097
+  },
+  {
+   "title": "全力！脱力タイムズ　#207　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-16",
+   "start": "17:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwEzDsEAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#224　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-16",
+   "start": "17:35",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwEzDsIAI",
+   "program_id": -1
+  },
+  {
+   "title": "くりぃむナンタラ　傑作選🈑",
+   "date": "2026-12-16",
+   "start": "23:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQoECUAM",
+   "program_id": 715786
   }
  ]
 }

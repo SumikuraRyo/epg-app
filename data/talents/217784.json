@@ -4,8 +4,8 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-08T10:37:15+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-09T01:47:00+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
   {
@@ -127,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQAdjgAM",
    "program_id": 968775
+  },
+  {
+   "title": "シネマタイムプラス#154『人生を変えたコント』、舞台『千と千尋の神隠し』",
+   "date": "2026-12-16",
+   "start": "20:00",
+   "channel": "ミュージック・エア",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwFElgYAI",
+   "program_id": -1
   }
  ]
 }

@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-08T10:38:30+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-09T01:48:11+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
   {
@@ -57,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQQLlQAM",
    "program_id": 349844
+  },
+  {
+   "title": "ホンマでっか！？ＴＶ🈑",
+   "date": "2026-12-16",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQgYHMAM",
+   "program_id": 1026
   }
  ]
 }

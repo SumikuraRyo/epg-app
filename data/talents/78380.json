@@ -4,30 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-08T10:37:44+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-09T01:47:27+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "バナナサンド☆サンド伊達が大活躍！？あたまおしりゲーム＆ワード回転寿司SP🈖🈑🈓",
-   "date": "2026-12-08",
-   "start": "20:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwQYyIsAM",
-   "program_id": 566326
-  },
-  {
-   "title": "Ｅテレ０６５５　水曜日🈑",
-   "date": "2026-12-09",
-   "start": "06:55",
-   "channel": "NHKEテレ１東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQIbJQAM",
-   "program_id": 4583
-  },
   {
    "title": "突破ファイル🈑空港税関SP！娘思い父卑劣な悪徳密輸&国税ジャンボ×税関コラボ",
    "date": "2026-12-10",
@@ -117,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbgQYyXwAM",
    "program_id": 566326
+  },
+  {
+   "title": "🅊志村座#37-40",
+   "date": "2026-12-16",
+   "start": "01:20",
+   "channel": "ファミリー劇場",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwEl1KIAI",
+   "program_id": -1
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

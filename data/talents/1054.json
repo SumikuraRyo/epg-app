@@ -4,50 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-08T10:37:52+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-09T01:47:35+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "バナナサンド☆サンド伊達が大活躍！？あたまおしりゲーム＆ワード回転寿司SP🈖🈑🈓",
-   "date": "2026-12-08",
-   "start": "20:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwQYyIsAM",
-   "program_id": 566326
-  },
-  {
-   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！千葉・幕張編」",
-   "date": "2026-12-08",
-   "start": "22:00",
-   "channel": "ＢＳ朝日 ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwCXLmsBQ",
-   "program_id": 680685
-  },
-  {
-   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！千葉・幕張編」",
-   "date": "2026-12-08",
-   "start": "22:00",
-   "channel": "BS朝日1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmZwCXLmsAE",
-   "program_id": 680714
-  },
-  {
-   "title": "サクサクヒムヒム×アニメ「薬屋のひとりごと」コラボＳＰ",
-   "date": "2026-12-09",
-   "start": "00:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaAQQLb0AM",
-   "program_id": 1018319
-  },
   {
    "title": "タクうま〜冬の温泉地【鬼怒川VS銀山】あったかグルメ〜イケメン店主の鍋焼うどん🈑",
    "date": "2026-12-10",
@@ -137,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbgCXL5gAE",
    "program_id": 680714
+  },
+  {
+   "title": "奇跡体験！アンビリバボー【家族の大決断〜それが神展開を呼んだＳＰ〜】🈑",
+   "date": "2026-12-16",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQgfUIAM",
+   "program_id": 269
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",
