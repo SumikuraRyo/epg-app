@@ -4,40 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-09T23:17:54+09:00",
- "tv_count": 33,
+ "fetched_at": "2026-12-10T14:00:49+09:00",
+ "tv_count": 31,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "ビルボードジャパンカウントダウン50▼JO1、BUDDiiS 他",
-   "date": "2026-12-10",
-   "start": "12:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQFCw3gAI",
-   "program_id": -1
-  },
-  {
-   "title": "乃木坂46 スペシャル",
-   "date": "2026-12-10",
-   "start": "14:00",
-   "channel": "MusicJapan",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQFB37YAI",
-   "program_id": -1
-  },
-  {
-   "title": "＜木曜劇場＞波うららかに、めおと日和　初めて語られる過去。胸に刻む今　＃０９🈑🈖",
-   "date": "2026-12-10",
-   "start": "22:00",
-   "channel": "フジテレビ",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQQgXu0AM",
-   "program_id": 1010987
-  },
   {
    "title": "ビルボードジャパンカウントダウン50▼JO1、BUDDiiS 他",
    "date": "2026-12-11",
@@ -209,6 +179,16 @@
    "program_id": -1
   },
   {
+   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
+   "date": "2026-12-15",
+   "start": "01:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgFCw6YAI",
+   "program_id": -1
+  },
+  {
    "title": "乃木坂46 スペシャル",
    "date": "2026-12-15",
    "start": "01:00",
@@ -219,7 +199,7 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂スター誕生！ＳＩＸ",
+   "title": "乃木坂スター誕生！SIX　＃74　鈴木鈴木と令和の冬ソング「ホワイトキス」コラボ",
    "date": "2026-12-15",
    "start": "01:35",
    "channel": "日テレ1",
@@ -306,7 +286,7 @@
    "genre": "スポーツ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQAfUgAM",
-   "program_id": -1
+   "program_id": 1019701
   },
   {
    "title": "【集中放送】ラーメンを食べる。 #14",
@@ -325,7 +305,7 @@
    "channel": "フジテレビ",
    "genre": "バラエティ",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQgYLcAM",
+   "event_url": "https://bangumi.org/tv_events/AmcAQgfx4AM",
    "program_id": 983915
   },
   {
@@ -379,16 +359,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！",
-   "date": "2026-12-08",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14243239",
-   "program_id": null
-  },
-  {
    "title": "レコメン！ 24時～25時",
    "date": "2026-12-08",
    "start": "00:00",
@@ -396,6 +366,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14289898",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2026-12-08",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14243239",
    "program_id": null
   },
   {

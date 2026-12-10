@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-09T23:17:45+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-10T14:00:40+09:00",
+ "tv_count": 4,
  "radio_count": 2,
  "programs": [
   {
@@ -19,6 +19,16 @@
    "program_id": 716444
   },
   {
+   "title": "ＤａｙＤａｙ．【フィギュア千葉＆中井＆島田 史上初快挙へ▼横浜中華街食べ放題】🈑",
+   "date": "2026-12-11",
+   "start": "09:00",
+   "channel": "日テレ1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmagQQLgUAM",
+   "program_id": 786693
+  },
+  {
    "title": "いくらかわかる金？食リポで店員さんを笑わせたら賞金＆キノコ狩りでいくら分稼げる？",
    "date": "2026-12-12",
    "start": "20:54",
@@ -29,7 +39,7 @@
    "program_id": 832042
   },
   {
-   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃10🈑",
+   "title": "「大悟の芸人領収書」１年のネット通販履歴＆ドラマDEEP「十六夜膳房」＃10🈑",
    "date": "2026-12-14",
    "start": "23:59",
    "channel": "日テレ1",

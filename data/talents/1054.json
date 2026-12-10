@@ -4,20 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-09T23:18:55+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-10T14:01:50+09:00",
+ "tv_count": 9,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "タクうま〜冬の温泉地【鬼怒川VS銀山】あったかグルメ〜イケメン店主の鍋焼うどん🈑",
-   "date": "2026-12-10",
-   "start": "18:25",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQQwHZcAM",
-   "program_id": 682970
-  },
   {
    "title": "ジョブチューン★丸亀製麺×リンガーハット×丸源ラーメン!冬メニュー3社ジャッジ🈑🈓",
    "date": "2026-12-12",
@@ -29,7 +19,7 @@
    "program_id": 18153
   },
   {
-   "title": "サクサクヒムヒム【ミスタードーナッツ深掘り】デビュー直後KEY TO LITも🈑",
+   "title": "サクサクヒムヒム【ミスタードーナツ深掘り】デビュー直後KEY TO LITも！🈑",
    "date": "2026-12-12",
    "start": "23:30",
    "channel": "日テレ1",

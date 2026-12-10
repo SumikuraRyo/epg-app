@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-09T23:18:34+09:00",
- "tv_count": 22,
+ "fetched_at": "2026-12-10T14:01:29+09:00",
+ "tv_count": 20,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑特攻フルスインガー #5",
-   "date": "2026-12-10",
-   "start": "08:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQEJoQAAE",
-   "program_id": 849851
-  },
-  {
-   "title": "いろはに千鳥🈑▽武将様劇場　完結編",
-   "date": "2026-12-10",
-   "start": "22:00",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaWw4TlQAM",
-   "program_id": 161597
-  },
   {
    "title": "千鳥の相席食堂 #336",
    "date": "2026-12-11",
@@ -109,7 +89,7 @@
    "program_id": 223511
   },
   {
-   "title": "千鳥の鬼レンチャン🈑",
+   "title": "千鳥の鬼レンチャン◆４×２００ｍリレー！ＥＸＩＬＥ・ＭＡＴＳＵ率いるＬＤＨ軍🈑",
    "date": "2026-12-13",
    "start": "19:00",
    "channel": "フジテレビ",
@@ -129,7 +109,7 @@
    "program_id": 849851
   },
   {
-   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃10🈑",
+   "title": "「大悟の芸人領収書」１年のネット通販履歴＆ドラマDEEP「十六夜膳房」＃10🈑",
    "date": "2026-12-14",
    "start": "23:59",
    "channel": "日テレ1",
@@ -179,7 +159,7 @@
    "program_id": 161597
   },
   {
-   "title": "テレビ千鳥🈑",
+   "title": "テレビ千鳥　大悟サンタ２０２６🈑",
    "date": "2026-12-15",
    "start": "23:45",
    "channel": "テレビ朝日",

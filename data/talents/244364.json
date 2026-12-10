@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-09T23:19:43+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-10T14:02:37+09:00",
+ "tv_count": 13,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "ぐるナイ永作博美が初参戦！残り２戦忘年会ゴチ！佐野リンボー&倉科くまモン応援🈑🈓",
-   "date": "2026-12-10",
-   "start": "19:54",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQQQLfIAM",
-   "program_id": 142
-  },
   {
    "title": "アメトーーク！　熊元プロレス大好き芸人🈑",
    "date": "2026-12-10",
@@ -109,7 +99,7 @@
    "program_id": 983263
   },
   {
-   "title": "Ｘ秒後の新世界🈑ロバート馬場VS 専門家!もやし料理大白熱！絶品爆速レシピ30品",
+   "title": "Ｘ秒後の新世界🈑ロバート馬場VS専門家!コスパ最強…もやしで絶品爆速レシピ３０品",
    "date": "2026-12-15",
    "start": "22:00",
    "channel": "日テレ1",
@@ -169,16 +159,6 @@
    "program_id": null
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-12",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14296553",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-12",
    "start": "01:00",
@@ -186,6 +166,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280770",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-12",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14296553",
    "program_id": null
   }
  ]
