@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-10T14:01:42+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-11T08:00:27+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQQLr8AM",
    "program_id": 457374
+  },
+  {
+   "title": "坂上どうぶつ王国🈑",
+   "date": "2026-12-18",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQgYPkAM",
+   "program_id": 474617
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

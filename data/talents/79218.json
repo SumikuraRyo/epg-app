@@ -4,40 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-10T14:01:34+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-11T08:00:19+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "川島・山内のマンガ沼★マンガ家ガチアンケート後編",
-   "date": "2026-12-11",
-   "start": "02:05",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQQLf0AM",
-   "program_id": 630960
-  },
-  {
-   "title": "かまいたちの知らんけど「かまいたち、藤崎マーケット」#182",
-   "date": "2026-12-11",
-   "start": "09:00",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagD-dzYAI",
-   "program_id": -1
-  },
-  {
-   "title": "かまいたちの知らんけど「同世代芸人バスツアー」#183",
-   "date": "2026-12-11",
-   "start": "10:30",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagD-dzgAI",
-   "program_id": -1
-  },
   {
    "title": "かまいたちの瞬間回答！〜６０秒でお悩み解決〜▼ビックカメラ＆ニトリ年末裏技ＳＰ🈑",
    "date": "2026-12-11",
@@ -109,7 +79,7 @@
    "program_id": 923070
   },
   {
-   "title": "華大さんと千鳥くん🈑🈓",
+   "title": "華大さんと千鳥くん　芦田愛菜＆高橋文哉がスパイ参戦！山内が暴言連発🈑🈓",
    "date": "2026-12-15",
    "start": "22:00",
    "channel": "フジテレビ",
@@ -147,6 +117,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAEJo7EAE",
    "program_id": 1009698
+  },
+  {
+   "title": "川島・山内のマンガ沼★「マンガ沼大賞２０２６」前編",
+   "date": "2026-12-18",
+   "start": "02:05",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQQLsgAM",
+   "program_id": 630960
+  },
+  {
+   "title": "かまいたちの知らんけど「かまいたち、ダイアン・ユースケ ほか」#184",
+   "date": "2026-12-18",
+   "start": "09:00",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQD-d-EAI",
+   "program_id": -1
+  },
+  {
+   "title": "かまいたちの知らんけど「ダイアン津田軍団バスツアー」#185",
+   "date": "2026-12-18",
+   "start": "10:30",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQD-d-MAI",
+   "program_id": -1
+  },
+  {
+   "title": "🈑かまいたちの掟 #242",
+   "date": "2026-12-18",
+   "start": "22:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQEJo_UAE",
+   "program_id": 712591
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

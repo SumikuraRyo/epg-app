@@ -4,30 +4,10 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-10T14:03:02+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-11T08:01:45+09:00",
+ "tv_count": 8,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "🈑Y-Tube大賞(12/10)",
-   "date": "2026-12-11",
-   "start": "00:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEJoRcAE",
-   "program_id": 751876
-  },
-  {
-   "title": "見取り図じゃん　【小声の会】後輩の悪ノリに小峠ブチギレ?暴走ニューヨーク&ニシダ🈑",
-   "date": "2026-12-11",
-   "start": "00:45",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQoChUAM",
-   "program_id": 716444
-  },
   {
    "title": "夜明けのラヴィット！🈑",
    "date": "2026-12-12",
@@ -47,26 +27,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQEJotIAE",
    "program_id": 751876
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-14",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQQYyU8AM",
-   "program_id": 646577
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-15",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQYyXAAM",
-   "program_id": 646577
   },
   {
    "title": "🈑OmOセレクション Y-tube大賞 Tuesday #32",
@@ -107,6 +67,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcABlfn8BQ",
    "program_id": 670751
+  },
+  {
+   "title": "見取り図じゃん🈑",
+   "date": "2026-12-18",
+   "start": "00:51",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQoERUAM",
+   "program_id": 716444
+  },
+  {
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-18",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQYydkAM",
+   "program_id": 646577
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",

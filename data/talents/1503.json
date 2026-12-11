@@ -4,30 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-10T14:01:21+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-12-11T08:00:06+09:00",
+ "tv_count": 21,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "くりぃむトーク！超体験！？グランプリ★トラジャ中村血まみれ号泣＆良純天気で激怒🈑",
-   "date": "2026-12-10",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQQgXu8AM",
-   "program_id": 1010988
-  },
-  {
-   "title": "全力！脱力タイムズ　#186　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-11",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEzDfQAI",
-   "program_id": -1
-  },
   {
    "title": "全力！脱力タイムズ　#201　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-11",
@@ -179,7 +159,7 @@
    "program_id": -1
   },
   {
-   "title": "ナゾトレＭＡＸＸＸ🈑",
+   "title": "ナゾトレＭＡＸＸＸ★１万人に聞いた！歌詞が響く最強クリスマスソング★ゴマキ熱唱🈑",
    "date": "2026-12-17",
    "start": "20:54",
    "channel": "フジテレビ",
@@ -189,7 +169,7 @@
    "program_id": 983915
   },
   {
-   "title": "くりぃむトーク！超体験！？グランプリ🈑",
+   "title": "くりぃむトーク！超体験！？グランプリ★トラビス中村説教事件＆浅田真央㊙泥棒ヒゲ🈑",
    "date": "2026-12-17",
    "start": "23:00",
    "channel": "フジテレビ",
@@ -197,6 +177,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQgYLsAM",
    "program_id": 1010988
+  },
+  {
+   "title": "全力！脱力タイムズ　#189　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-18",
+   "start": "05:28",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQEzDu0AI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#228　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-18",
+   "start": "17:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQEzERcAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#229　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-18",
+   "start": "17:35",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQEzERgAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ【＆ＴＥＡＭ・ＪＯ＆相席山添▼人間関係でリスクは…⁉】🈑🈖",
+   "date": "2026-12-18",
+   "start": "23:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQgYP4AM",
+   "program_id": 239387
   }
  ]
 }

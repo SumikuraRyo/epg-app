@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-10T14:02:14+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-11T08:00:57+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "所さん！事件ですよ　コンクリートが自らを修復？！インフラ新時代🈑🈞",
-   "date": "2026-12-10",
-   "start": "23:00",
-   "channel": "NHK総合1・東京",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQQAbggAM",
-   "program_id": 718659
-  },
   {
    "title": "所さんのそこんトコロ【お宝大量の特別編！開かずの金庫を開けろSP！】🈑",
    "date": "2026-12-11",
@@ -109,6 +99,16 @@
    "program_id": 473063
   },
   {
+   "title": "明日まる見えＳＰ全員逮捕ＳP▼ローマ税関＆激ヤバ逮捕者＆飛行機が急降下で墜落寸前",
+   "date": "2026-12-13",
+   "start": "21:57",
+   "channel": "日テレ1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQQLlYAM",
+   "program_id": 1019309
+  },
+  {
    "title": "世界まる見え！全員逮捕ＳP▼ローマ税関＆激ヤバ逮捕者＆飛行機が急降下で墜落寸前🈑",
    "date": "2026-12-14",
    "start": "19:00",
@@ -127,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQAfbMAM",
    "program_id": 718659
+  },
+  {
+   "title": "所さんのそこんトコロ🈑",
+   "date": "2026-12-18",
+   "start": "19:28",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQwHxwAM",
+   "program_id": 129
   }
  ]
 }

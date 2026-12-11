@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-10T14:01:58+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-11T08:00:42+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#335「大井町」",
-   "date": "2026-12-11",
-   "start": "10:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEzDfoAI",
-   "program_id": -1
-  },
   {
    "title": "有吉くんの正直さんぽ　#335「大井町」",
    "date": "2026-12-12",
@@ -109,6 +99,16 @@
    "program_id": 888415
   },
   {
+   "title": "ロンドンハーツ　テレビ番組を分析「芸人リアルパワーランキング」今年の1位&最下位🈑",
+   "date": "2026-12-15",
+   "start": "23:15",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgQoDxEAM",
+   "program_id": 716424
+  },
+  {
    "title": "有吉くんの正直さんぽ　#336「ナイトさんぽ」",
    "date": "2026-12-17",
    "start": "10:00",
@@ -119,7 +119,7 @@
    "program_id": -1
   },
   {
-   "title": "櫻井・有吉ＴＨＥ夜会🈑櫻井翔・有吉弘行がお届けする大人のバラエティ",
+   "title": "櫻井・有吉ＴＨＥ夜会🈑木村カエラ＆松村北斗と作るクリスマスパーティー",
    "date": "2026-12-17",
    "start": "22:00",
    "channel": "TBS1",
@@ -127,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQYycUAM",
    "program_id": 310990
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#337「名店グルメ」",
+   "date": "2026-12-18",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQEzDvMAI",
+   "program_id": -1
   }
  ]
 }

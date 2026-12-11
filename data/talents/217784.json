@@ -4,20 +4,10 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-10T14:01:13+09:00",
+ "fetched_at": "2026-12-11T07:59:58+09:00",
  "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
-   "date": "2026-12-11",
-   "start": "15:57",
-   "channel": "NHK BS",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagBlfw4AE",
-   "program_id": 969193
-  },
   {
    "title": "大河ドラマ「豊臣兄弟！」２分ダイジェスト（４７）🈑",
    "date": "2026-12-11",
@@ -116,6 +106,16 @@
    "genre": "映画",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwFElgYAI",
+   "program_id": -1
+  },
+  {
+   "title": "シネマタイムプラス#154『人生を変えたコント』、舞台『千と千尋の神隠し』",
+   "date": "2026-12-18",
+   "start": "08:00",
+   "channel": "ミュージック・エア",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQFElgsAI",
    "program_id": -1
   }
  ]

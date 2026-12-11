@@ -4,30 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-10T14:02:37+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-11T08:01:21+09:00",
+ "tv_count": 12,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "アメトーーク！　熊元プロレス大好き芸人🈑",
-   "date": "2026-12-10",
-   "start": "23:15",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmaQQoChMAM",
-   "program_id": 419
-  },
-  {
-   "title": "ＧＯＬＤＥＮ　ＭＩＣ〜伝説の幕開け〜",
-   "date": "2026-12-11",
-   "start": "00:59",
-   "channel": "日テレ1",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQQLfoAM",
-   "program_id": 1004242
-  },
   {
    "title": "🈑霜降り明星のあてみなげ #75",
    "date": "2026-12-11",
@@ -59,7 +39,7 @@
    "program_id": 715796
   },
   {
-   "title": "霜降り明星せいやのスーパーキングTV",
+   "title": "霜降り明星せいやのスーパーキングTV　★憧れはエルフ荒川！ギャル目指す「秘密の夢」",
    "date": "2026-12-12",
    "start": "08:00",
    "channel": "TOKYO MX1",
@@ -99,7 +79,7 @@
    "program_id": 983263
   },
   {
-   "title": "Ｘ秒後の新世界🈑ロバート馬場VS専門家!コスパ最強…もやしで絶品爆速レシピ３０品",
+   "title": "Ｘ秒後の新世界🈑コスパ最強…もやしで絶品爆速レシピ３０品！料理人頂上決戦",
    "date": "2026-12-15",
    "start": "22:00",
    "channel": "日テレ1",
@@ -137,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQQLqsAM",
    "program_id": 950276
+  },
+  {
+   "title": "🈑霜降り明星のあてみなげ #76",
+   "date": "2026-12-18",
+   "start": "22:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQEJo_QAE",
+   "program_id": 935896
   },
   {
    "title": "オールナイトニッポン",

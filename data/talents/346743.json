@@ -4,30 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-10T14:00:40+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-11T07:59:25+09:00",
+ "tv_count": 2,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "見取り図じゃん　【小声の会】後輩の悪ノリに小峠ブチギレ?暴走ニューヨーク&ニシダ🈑",
-   "date": "2026-12-11",
-   "start": "00:45",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQoChUAM",
-   "program_id": 716444
-  },
-  {
-   "title": "ＤａｙＤａｙ．【フィギュア千葉＆中井＆島田 史上初快挙へ▼横浜中華街食べ放題】🈑",
-   "date": "2026-12-11",
-   "start": "09:00",
-   "channel": "日テレ1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQQLgUAM",
-   "program_id": 786693
-  },
   {
    "title": "いくらかわかる金？食リポで店員さんを笑わせたら賞金＆キノコ狩りでいくら分稼げる？",
    "date": "2026-12-12",

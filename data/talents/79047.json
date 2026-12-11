@@ -4,40 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-10T14:01:29+09:00",
- "tv_count": 20,
+ "fetched_at": "2026-12-11T08:00:14+09:00",
+ "tv_count": 18,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥の相席食堂 #336",
-   "date": "2026-12-11",
-   "start": "02:00",
-   "channel": "スカイA",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagD6dlwAI",
-   "program_id": -1
-  },
-  {
-   "title": "🈑特攻フルスインガー #6",
-   "date": "2026-12-11",
-   "start": "07:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEJoSIAE",
-   "program_id": 849851
-  },
-  {
-   "title": "🈑特攻フルスインガー #7",
-   "date": "2026-12-11",
-   "start": "08:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEJoSMAE",
-   "program_id": 849851
-  },
   {
    "title": "千鳥のクセスゴ！　#99　3時間SP",
    "date": "2026-12-11",
@@ -139,7 +109,7 @@
    "program_id": -1
   },
   {
-   "title": "華大さんと千鳥くん🈑🈓",
+   "title": "華大さんと千鳥くん　芦田愛菜＆高橋文哉がスパイ参戦！山内が暴言連発🈑🈓",
    "date": "2026-12-15",
    "start": "22:00",
    "channel": "フジテレビ",
@@ -207,6 +177,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcGw4AAkAM",
    "program_id": 161597
+  },
+  {
+   "title": "🈑いろはに千鳥 #239 ガチンコ卓球バラエティ 完結編",
+   "date": "2026-12-18",
+   "start": "19:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQEJo_EAE",
+   "program_id": 712901
   }
  ]
 }

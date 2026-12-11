@@ -4,8 +4,8 @@
  "reading": "コタケセイギカン",
  "group": "",
  "source_url": "https://bangumi.org/talents/373710",
- "fetched_at": "2026-12-10T14:00:33+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-11T07:59:17+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
   {
@@ -27,6 +27,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQIeNgAM",
    "program_id": 696985
+  },
+  {
+   "title": "永野＆くるまのひっかかりニーチェ　たかまつななが永野の“あの発言”にひっかかる",
+   "date": "2026-12-16",
+   "start": "00:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQoDxQAM",
+   "program_id": 887427
+  },
+  {
+   "title": "診療中！こどもネタクリニック　患者：ぱーてぃーちゃん、こたけ正義感🈑🈞",
+   "date": "2026-12-18",
+   "start": "17:30",
+   "channel": "NHKEテレ１東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQIf-8AM",
+   "program_id": 699893
   }
  ]
 }

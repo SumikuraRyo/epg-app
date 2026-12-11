@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-10T14:02:29+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-11T08:01:13+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
   {
@@ -67,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwQgYHMAM",
    "program_id": 1026
+  },
+  {
+   "title": "さんまの日本ｖｓ世界㊙映像バトル　森保監督ありがとう！ＳＰ🈑",
+   "date": "2026-12-18",
+   "start": "20:00",
+   "channel": "フジテレビ",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQgfVAAM",
+   "program_id": 1019906
   }
  ]
 }
