@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-11T07:59:25+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-12T01:21:19+09:00",
+ "tv_count": 4,
  "radio_count": 2,
  "programs": [
   {
@@ -27,6 +27,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbQQQLnIAM",
    "program_id": 1010681
+  },
+  {
+   "title": "そこんトコロ　予習復習スペシャル【野人危険生物ハント＆極小アート＆巨大施設】🈑",
+   "date": "2026-12-19",
+   "start": "12:15",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQwKmEAM",
+   "program_id": 4057
+  },
+  {
+   "title": "沼にハマってきいてみた　ハマったさん大集合！聖なる夜のコラボパーティー🈑",
+   "date": "2026-12-19",
+   "start": "20:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQIgiYAM",
+   "program_id": 459947
   },
   {
    "title": "ラランド・ツキの兎",

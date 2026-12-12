@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-11T08:00:42+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-12T01:22:35+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
   {
@@ -137,6 +137,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQEzDvMAI",
    "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#349「糀谷」",
+   "date": "2026-12-19",
+   "start": "09:30",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEzER8AI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉のお金発見　突撃！カネオくん　みんな大好き！「イカ」のお金のヒミツ🈑🈞",
+   "date": "2026-12-19",
+   "start": "10:33",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQAgY4AM",
+   "program_id": 513242
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#350「西永福　浜田山」",
+   "date": "2026-12-19",
+   "start": "10:45",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEzESEAI",
+   "program_id": -1
+  },
+  {
+   "title": "ぶらぶらサタデー・有吉くんの正直さんぽ🈑",
+   "date": "2026-12-19",
+   "start": "12:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQgYS4AM",
+   "program_id": 37137
   }
  ]
 }

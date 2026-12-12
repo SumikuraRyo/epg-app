@@ -4,50 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-11T08:01:21+09:00",
- "tv_count": 12,
- "radio_count": 4,
+ "fetched_at": "2026-12-12T01:23:15+09:00",
+ "tv_count": 10,
+ "radio_count": 5,
  "programs": [
-  {
-   "title": "🈑霜降り明星のあてみなげ #75",
-   "date": "2026-12-11",
-   "start": "22:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEJoTsAE",
-   "program_id": 935896
-  },
-  {
-   "title": "Ａ－Ｓｔｕｄｉｏ＋【大橋和也】家族大集合！藤原丈一郎＆せいやが明かす素顔とは🈖🈑",
-   "date": "2026-12-11",
-   "start": "23:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQYyPIAM",
-   "program_id": 582038
-  },
-  {
-   "title": "ラブ‼Ｊリーグ🈑",
-   "date": "2026-12-12",
-   "start": "01:15",
-   "channel": "テレビ朝日",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQoCxcAM",
-   "program_id": 715796
-  },
-  {
-   "title": "霜降り明星せいやのスーパーキングTV　★憧れはエルフ荒川！ギャル目指す「秘密の夢」",
-   "date": "2026-12-12",
-   "start": "08:00",
-   "channel": "TOKYO MX1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Ama1w4tSwAM",
-   "program_id": 984975
-  },
   {
    "title": "新しいカギ　全力疾走名曲大好き土八先生！キテレツ猪狩＆中村参戦！冬の恋うたＳＰ🈑",
    "date": "2026-12-12",
@@ -129,24 +89,24 @@
    "program_id": 935896
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-05",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14243158",
-   "program_id": null
+   "title": "ラブ‼Ｊリーグ🈑",
+   "date": "2026-12-19",
+   "start": "01:15",
+   "channel": "テレビ朝日",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQoEhcAM",
+   "program_id": 715796
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-05",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14263388",
-   "program_id": null
+   "title": "霜降り明星せいやのスーパーキングTV",
+   "date": "2026-12-19",
+   "start": "08:00",
+   "channel": "TOKYO MX1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amclw4ui0AM",
+   "program_id": 984975
   },
   {
    "title": "オールナイトニッポン",
@@ -166,6 +126,36 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14296553",
+   "program_id": null
+  },
+  {
+   "title": "中川家 ザ・ラジオショー（14時台）",
+   "date": "2026-12-18",
+   "start": "14:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14329968",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-19",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280939",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-19",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14329978",
    "program_id": null
   }
  ]

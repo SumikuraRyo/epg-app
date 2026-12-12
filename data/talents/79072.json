@@ -4,20 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-11T08:01:37+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-12T01:23:31+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑ダイアンのガチで！ごめんやす #239",
-   "date": "2026-12-12",
-   "start": "09:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawEJoooAE",
-   "program_id": 718746
-  },
   {
    "title": "どえらい大学。挑戦も失敗も全力応援！？立命館大学🈑",
    "date": "2026-12-12",
@@ -107,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQQgYL0AM",
    "program_id": 820635
+  },
+  {
+   "title": "タイムレスマン🈑",
+   "date": "2026-12-18",
+   "start": "21:58",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQgYPwAM",
+   "program_id": 924129
+  },
+  {
+   "title": "🈑ダイアンのガチで！ごめんやす #240",
+   "date": "2026-12-19",
+   "start": "09:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEJpKMAE",
+   "program_id": 718746
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

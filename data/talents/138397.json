@@ -4,8 +4,8 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-11T08:01:05+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-12T01:22:57+09:00",
+ "tv_count": 3,
  "radio_count": 0,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAQAgp8AM",
    "program_id": 945342
+  },
+  {
+   "title": "ブラタモリ東京・奥多摩▼なぜ東京のオアシスに？絶景！初日の出スポット🈖🈑",
+   "date": "2026-12-19",
+   "start": "19:30",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQAgb0AM",
+   "program_id": 221177
   }
  ]
 }

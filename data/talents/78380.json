@@ -4,40 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-11T08:00:27+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-12T01:22:19+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "坂上どうぶつ王国ＳＰ▼被災地・熊本で命を救え！猫と飼い主の絆が生んだ奇跡の物語🈑",
-   "date": "2026-12-11",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQgfU4AM",
-   "program_id": 474617
-  },
-  {
-   "title": "🈑サンド伊達のコロッケあがってます▼なすなか絶賛！冬の福井グルメ＆珍味贅沢ツアー",
-   "date": "2026-12-11",
-   "start": "22:00",
-   "channel": "ＢＳ-ＴＢＳ ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagChHKQBQ",
-   "program_id": 717096
-  },
-  {
-   "title": "🈑サンド伊達のコロッケあがってます▼なすなか絶賛！冬の福井グルメ＆珍味贅沢ツアー",
-   "date": "2026-12-11",
-   "start": "22:00",
-   "channel": "BS-TBS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagChHGwAE",
-   "program_id": 714636
-  },
   {
    "title": "帰れマンデー見っけ隊！！　傑作選🈑",
    "date": "2026-12-12",
@@ -69,7 +39,7 @@
    "program_id": 924003
   },
   {
-   "title": "帰れマンデー見っけ隊！！　３時間ＳＰ🈑",
+   "title": "帰れマンデー見っけ隊！！　関東グルメ開運ツアーＳＰ！茨城〜千葉・成田山爆笑旅！🈑",
    "date": "2026-12-14",
    "start": "19:00",
    "channel": "テレビ朝日",
@@ -117,6 +87,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQQgYPkAM",
    "program_id": 474617
+  },
+  {
+   "title": "サンド＆芦田愛菜の博士ちゃん　傑作選🈑",
+   "date": "2026-12-19",
+   "start": "11:01",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQoEw4AM",
+   "program_id": 567824
+  },
+  {
+   "title": "サンド＆芦田愛菜の博士ちゃん　２時間ＳＰ🈑",
+   "date": "2026-12-19",
+   "start": "18:56",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQoEy4AM",
+   "program_id": 547812
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

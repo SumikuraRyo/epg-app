@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-11T08:00:35+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-12T01:22:27+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
   {
@@ -99,14 +99,14 @@
    "program_id": 269
   },
   {
-   "title": "JUNK バナナマンのバナナムーンGOLD",
-   "date": "2026-12-05",
-   "start": "01:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280056",
-   "program_id": null
+   "title": "サクサクヒムヒム　☆推しの降る夜☆SnowMan佐久間×バナナマン日村のWMC🈑",
+   "date": "2026-12-19",
+   "start": "23:45",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQQLwQAM",
+   "program_id": 882860
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",
@@ -116,6 +116,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14305416",
+   "program_id": null
+  },
+  {
+   "title": "JUNK バナナマンのバナナムーンGOLD",
+   "date": "2026-12-19",
+   "start": "01:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14336925",
    "program_id": null
   }
  ]

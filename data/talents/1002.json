@@ -4,8 +4,8 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-11T08:01:29+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-12T01:23:23+09:00",
+ "tv_count": 16,
  "radio_count": 4,
  "programs": [
   {
@@ -136,6 +136,36 @@
    "genre": "スポーツ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQEB48cAI",
+   "program_id": -1
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべ【西武池袋線・江古田駅】強烈ママ登場🈡🈑",
+   "date": "2026-12-19",
+   "start": "22:00",
+   "channel": "ＢＳテレ東４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQCrJgUBQ",
+   "program_id": 992403
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべ【西武池袋線・江古田駅】強烈ママ登場🈡🈑",
+   "date": "2026-12-19",
+   "start": "22:00",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgCrJgUAE",
+   "program_id": 898418
+  },
+  {
+   "title": "オードリーのNFL倶楽部 14[再]",
+   "date": "2026-12-19",
+   "start": "22:30",
+   "channel": "日テレジータス",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEB4-EAI",
    "program_id": -1
   },
   {

@@ -4,50 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-11T07:59:35+09:00",
- "tv_count": 31,
+ "fetched_at": "2026-12-12T01:21:28+09:00",
+ "tv_count": 33,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "伊藤かりんのアナログゲーム同好会 #1",
-   "date": "2026-12-11",
-   "start": "16:00",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEtj5sAI",
-   "program_id": -1
-  },
-  {
-   "title": "ウィークリーランキング on YouTube▼M!LK、EBiDAN 他",
-   "date": "2026-12-11",
-   "start": "19:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagFCw4oAI",
-   "program_id": -1
-  },
-  {
-   "title": "夜バゲット",
-   "date": "2026-12-12",
-   "start": "01:59",
-   "channel": "日テレ1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQQLhcAM",
-   "program_id": 582367
-  },
-  {
-   "title": "乃木坂46出演！東京パソコンクラブ",
-   "date": "2026-12-12",
-   "start": "02:00",
-   "channel": "テレ東",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQwHdAAM",
-   "program_id": 921592
-  },
   {
    "title": "伊藤かりんのアナログゲーム同好会 #2",
    "date": "2026-12-12",
@@ -117,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbAEoYRYAI",
    "program_id": -1
+  },
+  {
+   "title": "サンデー・ジャポン",
+   "date": "2026-12-13",
+   "start": "09:54",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbAQYyScAM",
+   "program_id": 688
   },
   {
    "title": "【集中放送】ラーメンを食べる。 #10",
@@ -319,14 +289,54 @@
    "program_id": -1
   },
   {
-   "title": "ベルク presents 乃木坂46の乃木坂に相談だ！",
-   "date": "2026-12-04",
-   "start": "20:30",
-   "channel": "TOKYO FM",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14263133",
-   "program_id": null
+   "title": "乃木坂46出演！東京パソコンクラブ",
+   "date": "2026-12-19",
+   "start": "02:00",
+   "channel": "テレ東",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQwHycAM",
+   "program_id": 921592
+  },
+  {
+   "title": "伊藤かりんのアナログゲーム同好会season２ #1",
+   "date": "2026-12-19",
+   "start": "15:00",
+   "channel": "メ〜テレNEXT",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEtkHEAI",
+   "program_id": -1
+  },
+  {
+   "title": "伊藤かりんのアナログゲーム同好会season２ #2",
+   "date": "2026-12-19",
+   "start": "15:30",
+   "channel": "メ〜テレNEXT",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEtkHIAI",
+   "program_id": -1
+  },
+  {
+   "title": "伊藤かりんのアナログゲーム同好会season２ #3",
+   "date": "2026-12-19",
+   "start": "16:00",
+   "channel": "メ〜テレNEXT",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEtkHMAI",
+   "program_id": -1
+  },
+  {
+   "title": "伊藤かりんのアナログゲーム同好会season２ #4",
+   "date": "2026-12-19",
+   "start": "16:30",
+   "channel": "メ〜テレNEXT",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEtkHQAI",
+   "program_id": -1
   },
   {
    "title": "乃木坂46の「の」",
@@ -526,6 +536,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280896",
+   "program_id": null
+  },
+  {
+   "title": "ベルク presents 乃木坂46の乃木坂に相談だ！",
+   "date": "2026-12-18",
+   "start": "20:30",
+   "channel": "TOKYO FM",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14331145",
    "program_id": null
   }
  ]

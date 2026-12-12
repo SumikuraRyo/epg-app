@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-11T08:01:13+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-12T01:23:06+09:00",
+ "tv_count": 10,
  "radio_count": 0,
  "programs": [
   {
@@ -29,7 +29,7 @@
    "program_id": 236868
   },
   {
-   "title": "週刊さんまとマツコ🈖🈑 植草美幸ＶＳ翔工務店ダメ人間 ３か月ダイエットの結果は!?",
+   "title": "週刊さんまとマツコ🈖🈑 植草美幸VS翔工務店ダメ人間 ３か月ダイエットの結果は!?",
    "date": "2026-12-13",
    "start": "13:00",
    "channel": "TBS1",
@@ -77,6 +77,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQQgfVAAM",
    "program_id": 1019906
+  },
+  {
+   "title": "ホンマでっか！？ＴＶ　ブームアップ（仮）🈑",
+   "date": "2026-12-19",
+   "start": "10:30",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQgfi4AM",
+   "program_id": -1
+  },
+  {
+   "title": "さんま御殿！！傑作選ＳＰ🈑",
+   "date": "2026-12-19",
+   "start": "13:30",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQQLvQAM",
+   "program_id": 2790
+  },
+  {
+   "title": "さんまのお笑い向上委員会🈑",
+   "date": "2026-12-19",
+   "start": "23:10",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQgYTkAM",
+   "program_id": 236868
   }
  ]
 }

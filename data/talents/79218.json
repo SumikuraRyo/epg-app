@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-11T08:00:19+09:00",
+ "fetched_at": "2026-12-12T01:22:11+09:00",
  "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かまいたちの瞬間回答！〜６０秒でお悩み解決〜▼ビックカメラ＆ニトリ年末裏技ＳＰ🈑",
-   "date": "2026-12-11",
-   "start": "21:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQgXy8AM",
-   "program_id": 985439
-  },
-  {
-   "title": "🈑かまいたちの掟 #241",
-   "date": "2026-12-11",
-   "start": "22:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEJoTwAE",
-   "program_id": 712591
-  },
   {
    "title": "かまいたちの知らんけど「かまいたち、NON STYLE井上 ほか」#202",
    "date": "2026-12-12",
@@ -39,7 +19,7 @@
    "program_id": -1
   },
   {
-   "title": "一茂×かまいたちゲンバ▼富士山を望める高級別荘＆有名人御用達生フルーツゼリー🈑",
+   "title": "一茂×かまいたちゲンバ▼富士山を望む8LDK高級別荘＆絶品フルーツ生ゼリー🈑",
    "date": "2026-12-13",
    "start": "10:25",
    "channel": "日テレ1",
@@ -157,6 +137,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQEJo_UAE",
    "program_id": 712591
+  },
+  {
+   "title": "かまいたちの知らんけど「かまいたち、ダイアン津田、ぼる塾あんり、ぼる塾田辺」#203",
+   "date": "2026-12-19",
+   "start": "12:00",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgD-eAAAI",
+   "program_id": -1
+  },
+  {
+   "title": "かまいガチ　傑作選🈑",
+   "date": "2026-12-19",
+   "start": "23:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQoEy8AM",
+   "program_id": 687002
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

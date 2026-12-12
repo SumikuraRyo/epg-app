@@ -4,50 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-11T08:00:06+09:00",
- "tv_count": 21,
+ "fetched_at": "2026-12-12T01:21:58+09:00",
+ "tv_count": 20,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#201　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-11",
-   "start": "17:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEzDgIAI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ　#202　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-11",
-   "start": "17:35",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagEzDgMAI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ【ディーン・フジオカ＆タイマ３号▼テレビを終わらせに⁉】🈑🈖",
-   "date": "2026-12-11",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmagQgXzIAM",
-   "program_id": 239387
-  },
-  {
-   "title": "アリタチャンピオン2★くりぃむしちゅー有田が手掛ける新お笑い番組",
-   "date": "2026-12-12",
-   "start": "00:48",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQYyPYAM",
-   "program_id": 1011240
-  },
   {
    "title": "土曜くりぃむ雑学　【思わず人に話したくなる雑学10連発！エレベーターガールの今】🈑",
    "date": "2026-12-12",
@@ -217,6 +177,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQQgYP4AM",
    "program_id": 239387
+  },
+  {
+   "title": "アリタチャンピオン2★くりぃむしちゅー有田が手掛ける新お笑い番組",
+   "date": "2026-12-19",
+   "start": "00:48",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYyfAAM",
+   "program_id": 1011240
+  },
+  {
+   "title": "全力！脱力タイムズ　#210　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-19",
+   "start": "06:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgEzDwkAI",
+   "program_id": -1
+  },
+  {
+   "title": "「ウンナンの気分は上々。」２２日火曜よる１０時〜２時間ＳＰ＆京本大我が初参戦！🈑",
+   "date": "2026-12-19",
+   "start": "14:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygMAM",
+   "program_id": -1
   }
  ]
 }

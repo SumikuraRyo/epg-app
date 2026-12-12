@@ -4,20 +4,10 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-11T08:01:45+09:00",
+ "fetched_at": "2026-12-12T01:23:39+09:00",
  "tv_count": 8,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "夜明けのラヴィット！🈑",
-   "date": "2026-12-12",
-   "start": "05:45",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQYyQAAM",
-   "program_id": 789093
-  },
   {
    "title": "🈑Y-Tube大賞(12/10)",
    "date": "2026-12-14",
@@ -87,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQQYydkAM",
    "program_id": 646577
+  },
+  {
+   "title": "夜明けのラヴィット！🈑",
+   "date": "2026-12-19",
+   "start": "05:45",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYyfwAM",
+   "program_id": 789093
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",
