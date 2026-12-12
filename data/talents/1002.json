@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-12T01:23:23+09:00",
+ "fetched_at": "2026-12-12T23:57:21+09:00",
  "tv_count": 16,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
-   "date": "2026-12-12",
-   "start": "22:00",
-   "channel": "ＢＳテレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawCrJJoAE",
-   "program_id": 898418
-  },
-  {
-   "title": "オードリー春日の知らない街で自腹せんべろ【東武東上線・志木駅】カッパ伝説を探る🈑",
-   "date": "2026-12-12",
-   "start": "22:00",
-   "channel": "ＢＳテレ東４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawCrJJoBQ",
-   "program_id": 898412
-  },
   {
    "title": "スクール革命！ILLIT参戦「ピッタリゲーム」で春日と因縁の対決⁉🈑",
    "date": "2026-12-13",
@@ -169,23 +149,33 @@
    "program_id": -1
   },
   {
+   "title": "しくじり先生　俺みたいになるな！！　傑作選🈑",
+   "date": "2026-12-20",
+   "start": "00:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQoEzAAM",
+   "program_id": -1
+  },
+  {
+   "title": "スクール革命！🈑",
+   "date": "2026-12-20",
+   "start": "11:45",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQQLxcAM",
+   "program_id": 2060
+  },
+  {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "start": "01:00",
    "channel": "LuckyFM 茨城放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14243178",
-   "program_id": null
-  },
-  {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-06",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14268498",
+   "event_url": "https://bangumi.org/radio_events/r_14280790",
    "program_id": null
   },
   {
@@ -199,13 +189,23 @@
    "program_id": null
   },
   {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-20",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14334410",
+   "program_id": null
+  },
+  {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-13",
+   "date": "2026-12-20",
    "start": "01:00",
    "channel": "LuckyFM 茨城放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280790",
+   "event_url": "https://bangumi.org/radio_events/r_14280959",
    "program_id": null
   }
  ]

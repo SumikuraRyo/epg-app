@@ -4,82 +4,12 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-12T01:21:28+09:00",
+ "fetched_at": "2026-12-12T23:55:26+09:00",
  "tv_count": 33,
  "radio_count": 21,
  "programs": [
   {
-   "title": "伊藤かりんのアナログゲーム同好会 #2",
-   "date": "2026-12-12",
-   "start": "15:00",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawEtj7EAI",
-   "program_id": -1
-  },
-  {
-   "title": "【終】伊藤かりんのアナログゲーム同好会 #3",
-   "date": "2026-12-12",
-   "start": "16:00",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawEtj7IAI",
-   "program_id": -1
-  },
-  {
-   "title": "ビルボードジャパンカウントダウン▼EBiDAN、Ayumu Imazu 他",
-   "date": "2026-12-12",
-   "start": "17:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawFCw5AAI",
-   "program_id": -1
-  },
-  {
-   "title": "VIVANT AKASAKA MISSION",
-   "date": "2026-12-12",
-   "start": "22:30",
-   "channel": "TBSチャンネル1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawEoYRQAI",
-   "program_id": -1
-  },
-  {
-   "title": "乃木坂お試し中 #70",
-   "date": "2026-12-12",
-   "start": "23:00",
-   "channel": "TBSチャンネル1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawEoYRUAI",
-   "program_id": -1
-  },
-  {
-   "title": "Ｖｅｎｕｅ１０１　紅白ＳＰＥＣＩＡＬ🈑",
-   "date": "2026-12-12",
-   "start": "23:00",
-   "channel": "NHK総合1・東京",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQAgREAM",
-   "program_id": 717210
-  },
-  {
-   "title": "乃木坂46アンダードキュメンタリー〜42ndSGアンダーライブ舞台裏〜",
-   "date": "2026-12-13",
-   "start": "00:00",
-   "channel": "TBSチャンネル1",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAEoYRYAI",
-   "program_id": -1
-  },
-  {
-   "title": "サンデー・ジャポン",
+   "title": "サンデー・ジャポン　ニュースに黙っていられない女SP▽フィギュア速報",
    "date": "2026-12-13",
    "start": "09:54",
    "channel": "TBS1",
@@ -169,6 +99,26 @@
    "program_id": 925690
   },
   {
+   "title": "ビルボードジャパンカウントダウン50▼EBiDAN、Ayumu Imazu 他",
+   "date": "2026-12-15",
+   "start": "04:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgFCw6cAI",
+   "program_id": -1
+  },
+  {
+   "title": "ウィークリーランキング on YouTube▼EBiDAN、M!LK 他",
+   "date": "2026-12-15",
+   "start": "08:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbgFCw6kAI",
+   "program_id": -1
+  },
+  {
    "title": "【集中放送】ラーメンを食べる。 #10",
    "date": "2026-12-15",
    "start": "19:30",
@@ -197,6 +147,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwQwHrMAM",
    "program_id": 1010879
+  },
+  {
+   "title": "ウィークリーランキング on YouTube▼EBiDAN、M!LK 他",
+   "date": "2026-12-16",
+   "start": "04:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwFCw7MAI",
+   "program_id": -1
   },
   {
    "title": "シネマタイムプラス#154『人生を変えたコント』、舞台『千と千尋の神隠し』",
@@ -257,6 +217,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQAfUgAM",
    "program_id": 1019701
+  },
+  {
+   "title": "ビルボードジャパンカウントダウン50▼EBiDAN、Ayumu Imazu 他",
+   "date": "2026-12-17",
+   "start": "12:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAFCw8UAI",
+   "program_id": -1
   },
   {
    "title": "【集中放送】ラーメンを食べる。 #14",
@@ -336,6 +306,36 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgEtkHQAI",
+   "program_id": -1
+  },
+  {
+   "title": "【集中放送】ラーメンを食べる。 #18",
+   "date": "2026-12-20",
+   "start": "15:00",
+   "channel": "ＭＯＮＤＯ ＴＶ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwEnryoAI",
+   "program_id": -1
+  },
+  {
+   "title": "【MTV独占】乃木坂46 井上和 ボカロライブ特番▼密着＆インタビュー",
+   "date": "2026-12-20",
+   "start": "20:00",
+   "channel": "MTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwFDi0AAI",
+   "program_id": -1
+  },
+  {
+   "title": "乃木坂46 スペシャル",
+   "date": "2026-12-20",
+   "start": "22:00",
+   "channel": "MusicJapan",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwFB4PcAI",
    "program_id": -1
   },
   {
@@ -419,16 +419,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-10",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14291151",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-10",
    "start": "01:00",
@@ -436,6 +426,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14243284",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-10",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14291151",
    "program_id": null
   },
   {

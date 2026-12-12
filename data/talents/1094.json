@@ -4,60 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-12T01:22:35+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-12T23:56:34+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#335「大井町」",
-   "date": "2026-12-12",
-   "start": "09:30",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawEzDhUAI",
-   "program_id": -1
-  },
-  {
-   "title": "有吉のお金発見　突撃！カネオくん　時代に合わせて進化！マネキンのヒミツ🈑🈞",
-   "date": "2026-12-12",
-   "start": "10:33",
-   "channel": "NHK総合1・東京",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQAciUAM",
-   "program_id": 513242
-  },
-  {
-   "title": "有吉くんの正直さんぽ　#336「ナイトさんぽ」",
-   "date": "2026-12-12",
-   "start": "10:45",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawEzDhYAI",
-   "program_id": -1
-  },
-  {
-   "title": "ぶらサタ・タカトシ温水の路線バスで！　クリスマスこそ！サンリオピューロランド🈑",
-   "date": "2026-12-12",
-   "start": "12:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQgX2IAM",
-   "program_id": 313841
-  },
-  {
-   "title": "土曜プレミアム・有吉弘行のスキマ芸能ニュースアワード！【Ｍ！ＬＫ曽野㊙告白！】🈑",
-   "date": "2026-12-12",
-   "start": "21:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQgX2wAM",
-   "program_id": 284
-  },
   {
    "title": "有吉のお金発見　突撃！カネオくん　みんな大好き！「イカ」のお金のヒミツ🈑",
    "date": "2026-12-13",
@@ -177,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQgYS4AM",
    "program_id": 37137
+  },
+  {
+   "title": "有吉のお金発見　突撃！カネオくん　缶から新幹線まで！アルミの驚きの世界🈑",
+   "date": "2026-12-20",
+   "start": "18:05",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQAhOsAM",
+   "program_id": 512841
+  },
+  {
+   "title": "有吉ぃぃｅｅｅｅｅ！〜そうだ！今からお前んチでゲームしない？🈑",
+   "date": "2026-12-20",
+   "start": "22:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQwH3gAM",
+   "program_id": 477624
   }
  ]
 }

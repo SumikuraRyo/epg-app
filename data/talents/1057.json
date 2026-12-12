@@ -4,30 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-12T01:23:06+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-12T23:57:06+09:00",
+ "tv_count": 9,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "「明日は誰も知らない明石家さんま」🈑さんまの孫が初公開！ドラマ主演は横山裕",
-   "date": "2026-12-12",
-   "start": "22:54",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQQLjMAM",
-   "program_id": 963468
-  },
-  {
-   "title": "さんまのお笑い向上委員会▼２０２６おもしろ流行語大賞！ナダル＆きむ禁断のビデオ🈑",
-   "date": "2026-12-12",
-   "start": "23:10",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQgX20AM",
-   "program_id": 236868
-  },
   {
    "title": "週刊さんまとマツコ🈖🈑 植草美幸VS翔工務店ダメ人間 ３か月ダイエットの結果は!?",
    "date": "2026-12-13",
@@ -107,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQgYTkAM",
    "program_id": 236868
+  },
+  {
+   "title": "週刊さんまとマツコ🈖🈑 植草美幸VS翔工務店ダメ人間 借金＆ギャンブル生活にメスが",
+   "date": "2026-12-20",
+   "start": "13:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQYyioAM",
+   "program_id": 650776
   }
  ]
 }

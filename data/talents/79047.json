@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-12T01:22:06+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-12T23:56:05+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "すっかり　にちようチャップリン★ネコニスズ赤ちゃんが進化＆Ｍ１準決勝イチゴ🈑",
-   "date": "2026-12-13",
-   "start": "00:25",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQwHfsAM",
-   "program_id": 921796
-  },
   {
    "title": "いろはに千鳥🈑🅂🈞",
    "date": "2026-12-13",
@@ -147,6 +137,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQEJo_EAE",
    "program_id": 712901
+  },
+  {
+   "title": "すっかり　にちようチャップリン★キングオブコント決勝芸人！ここだけの㊙ネタ🈑",
+   "date": "2026-12-20",
+   "start": "00:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQwH04AM",
+   "program_id": 921796
+  },
+  {
+   "title": "いろはに千鳥🈑🅂🈞",
+   "date": "2026-12-20",
+   "start": "13:00",
+   "channel": "テレ玉1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amc3Q4IJoAM",
+   "program_id": 223511
+  },
+  {
+   "title": "千鳥の鬼レンチャン🈑",
+   "date": "2026-12-20",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQgYXgAM",
+   "program_id": 613111
   }
  ]
 }

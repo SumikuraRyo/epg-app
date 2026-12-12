@@ -4,42 +4,22 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-12T01:21:36+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-12T23:55:33+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
   {
-   "title": "土曜くりぃむ雑学　【思わず人に話したくなる雑学10連発！エレベーターガールの今】🈑",
-   "date": "2026-12-12",
-   "start": "18:30",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQoDBoAM",
-   "program_id": 1011298
-  },
-  {
-   "title": "Ｇｏｉｎｇ！大谷翔平らメジャー衝撃プレーSP！マーリンズ佐々木麟太郎が生出演🈑",
-   "date": "2026-12-12",
-   "start": "23:55",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQQLjYAM",
-   "program_id": 554
-  },
-  {
-   "title": "上田ちゃんネル　中西智代梨vsアバンギャルディ！最強顔面女王決定戦",
+   "title": "サンデー・ジャポン　ニュースに黙っていられない女SP▽フィギュア速報",
    "date": "2026-12-13",
-   "start": "02:30",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
+   "start": "09:54",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQoDCIAM",
-   "program_id": 887667
+   "event_url": "https://bangumi.org/tv_events/AmbAQYyScAM",
+   "program_id": 688
   },
   {
-   "title": "上田晋也のサンデーＱ🈑",
+   "title": "上田晋也のサンデーＱ🈑ＡＩで寿命1000歳!?一家に一台家政婦ロボ?20歳研究者に聞く！",
    "date": "2026-12-13",
    "start": "11:35",
    "channel": "TBS1",
@@ -127,6 +107,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAQgYLsAM",
    "program_id": 1010988
+  },
+  {
+   "title": "Ｇｏｉｎｇ！箱根駅伝SP！柏原竜二＆神野大地が大予想▼V候補・青学＆早稲田密着🈑",
+   "date": "2026-12-20",
+   "start": "00:10",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQQLwUAM",
+   "program_id": -1
+  },
+  {
+   "title": "上田ちゃんネル",
+   "date": "2026-12-20",
+   "start": "02:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQoEyIAM",
+   "program_id": 887667
+  },
+  {
+   "title": "上田晋也のサンデーＱ🈑",
+   "date": "2026-12-20",
+   "start": "11:35",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQYyicAM",
+   "program_id": 984560
+  },
+  {
+   "title": "Ｇｏｉｎｇ！高校サッカー開幕直前！未来の日本代表SP▼赤星が厳選STARプレー🈑",
+   "date": "2026-12-20",
+   "start": "23:55",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQQLykAM",
+   "program_id": 554
   }
  ]
 }

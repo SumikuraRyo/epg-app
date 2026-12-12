@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-12T01:21:19+09:00",
+ "fetched_at": "2026-12-12T23:55:17+09:00",
  "tv_count": 4,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "いくらかわかる金？食リポで店員さんを笑わせたら賞金＆キノコ狩りでいくら分稼げる？",
-   "date": "2026-12-12",
-   "start": "20:54",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQYyREAM",
-   "program_id": 832042
-  },
   {
    "title": "「大悟の芸人領収書」１年のネット通販履歴＆ドラマDEEP「十六夜膳房」＃10🈑",
    "date": "2026-12-14",
@@ -47,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQIgiYAM",
    "program_id": 459947
+  },
+  {
+   "title": "デカ盛りハンター(2022/6/3 O.A.)",
+   "date": "2026-12-20",
+   "start": "18:30",
+   "channel": "ホームドラマCH",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwEm7zAAI",
+   "program_id": -1
   },
   {
    "title": "ラランド・ツキの兎",

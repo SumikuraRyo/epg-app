@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-12T01:23:15+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-12T23:57:13+09:00",
+ "tv_count": 11,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "新しいカギ　全力疾走名曲大好き土八先生！キテレツ猪狩＆中村参戦！冬の恋うたＳＰ🈑",
-   "date": "2026-12-12",
-   "start": "18:30",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawQgfVYAM",
-   "program_id": 629888
-  },
   {
    "title": "ミラモンＧＯＬＤ🈑",
    "date": "2026-12-13",
@@ -107,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/Amclw4ui0AM",
    "program_id": 984975
+  },
+  {
+   "title": "ミラモンＧＯＬＤ🈑",
+   "date": "2026-12-20",
+   "start": "11:15",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQgYWwAM",
+   "program_id": 921819
+  },
+  {
+   "title": "ぐるナイ永作博美と忘年会ゴチ！残り２戦で衝撃の結末！クビ発表直前のメンバー直撃🈑",
+   "date": "2026-12-20",
+   "start": "15:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQQLxoAM",
+   "program_id": 142
   },
   {
    "title": "オールナイトニッポン",
