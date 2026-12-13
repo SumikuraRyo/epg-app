@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-12T23:57:13+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-13T12:55:55+09:00",
+ "tv_count": 10,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "ミラモンＧＯＬＤ🈑",
-   "date": "2026-12-13",
-   "start": "11:15",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQgX6AAM",
-   "program_id": 921819
-  },
   {
    "title": "天才てれびくんｇｒｏｗ▽ほめラップリーグ最終節▽クイズだれの日記？🈑🈓",
    "date": "2026-12-15",
@@ -119,16 +109,6 @@
    "program_id": 142
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-12",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280770",
-   "program_id": null
-  },
-  {
    "title": "霜降り明星のオールナイトニッポン",
    "date": "2026-12-12",
    "start": "01:00",
@@ -136,6 +116,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14296553",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-12",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280770",
    "program_id": null
   },
   {
@@ -149,16 +139,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-19",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280939",
-   "program_id": null
-  },
-  {
    "title": "霜降り明星のオールナイトニッポン",
    "date": "2026-12-19",
    "start": "01:00",
@@ -166,6 +146,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14329978",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-19",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280939",
    "program_id": null
   }
  ]

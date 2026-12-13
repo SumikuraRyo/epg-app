@@ -4,50 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-12T23:55:26+09:00",
- "tv_count": 33,
+ "fetched_at": "2026-12-13T12:54:08+09:00",
+ "tv_count": 29,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "サンデー・ジャポン　ニュースに黙っていられない女SP▽フィギュア速報",
-   "date": "2026-12-13",
-   "start": "09:54",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQYyScAM",
-   "program_id": 688
-  },
-  {
-   "title": "【集中放送】ラーメンを食べる。 #10",
-   "date": "2026-12-13",
-   "start": "14:30",
-   "channel": "ＭＯＮＤＯ ＴＶ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAEnrlcAI",
-   "program_id": -1
-  },
-  {
-   "title": "２０２６ＮＨＫ杯フィギュア　総集編🈑",
-   "date": "2026-12-13",
-   "start": "15:05",
-   "channel": "NHK総合1・東京",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQAdhwAM",
-   "program_id": 1017054
-  },
-  {
-   "title": "【集中放送】ラーメンを食べる。 #14",
-   "date": "2026-12-13",
-   "start": "16:30",
-   "channel": "ＭＯＮＤＯ ＴＶ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAEnrlsAI",
-   "program_id": -1
-  },
   {
    "title": "乃木坂工事中【爆笑！カルタにしたい瞬間！！なぜかゴリラが続々！？】🈑",
    "date": "2026-12-14",
@@ -369,16 +329,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-08",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14289898",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-12-08",
    "start": "00:00",
@@ -386,6 +336,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14243239",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-08",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14289898",
    "program_id": null
   },
   {
@@ -519,16 +479,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-17",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14324568",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-17",
    "start": "01:00",
@@ -536,6 +486,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280896",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14324568",
    "program_id": null
   },
   {

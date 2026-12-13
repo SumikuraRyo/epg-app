@@ -4,20 +4,10 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-12T23:56:57+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-13T12:55:40+09:00",
+ "tv_count": 1,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "知的探求フロンティア　タモリ・山中伸弥の！？　認知症　克服のカギ🈖🈑🈞",
-   "date": "2026-12-13",
-   "start": "16:40",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQAgp8AM",
-   "program_id": 945342
-  },
   {
    "title": "ブラタモリ東京・奥多摩▼なぜ東京のオアシスに？絶景！初日の出スポット🈖🈑",
    "date": "2026-12-19",

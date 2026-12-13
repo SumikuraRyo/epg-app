@@ -4,32 +4,12 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-12T23:55:33+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-13T12:54:15+09:00",
+ "tv_count": 12,
  "radio_count": 0,
  "programs": [
   {
-   "title": "サンデー・ジャポン　ニュースに黙っていられない女SP▽フィギュア速報",
-   "date": "2026-12-13",
-   "start": "09:54",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQYyScAM",
-   "program_id": 688
-  },
-  {
-   "title": "上田晋也のサンデーＱ🈑ＡＩで寿命1000歳!?一家に一台家政婦ロボ?20歳研究者に聞く！",
-   "date": "2026-12-13",
-   "start": "11:35",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQYySgAM",
-   "program_id": 984560
-  },
-  {
-   "title": "Ｇｏｉｎｇ！快挙＆神技！スポーツ総決算SP！体操・橋本大輝＆杉原愛子が生出演🈑",
+   "title": "Ｇｏｉｎｇ！超速報！卓球年間王者へ戸上の決勝▼体操・橋本大輝＆杉原愛子が生出演🈑",
    "date": "2026-12-13",
    "start": "23:55",
    "channel": "日テレ1",
@@ -116,7 +96,7 @@
    "genre": "スポーツ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwQQLwUAM",
-   "program_id": -1
+   "program_id": 1020380
   },
   {
    "title": "上田ちゃんネル",

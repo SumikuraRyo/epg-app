@@ -4,40 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-12T23:56:50+09:00",
- "tv_count": 18,
+ "fetched_at": "2026-12-13T12:55:32+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「玄関に靴が浮かぶ家」",
-   "date": "2026-12-13",
-   "start": "16:00",
-   "channel": "BS朝日1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbACXL0QAE",
-   "program_id": 22288
-  },
-  {
-   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「玄関に靴が浮かぶ家」",
-   "date": "2026-12-13",
-   "start": "16:00",
-   "channel": "ＢＳ朝日 ４Ｋ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmawCXL0QBQ",
-   "program_id": 486101
-  },
-  {
-   "title": "ポツンと一軒家　捜索隊、約束の再会…100歳のお祝いに家族集合！感動ビデオレター🈑",
-   "date": "2026-12-13",
-   "start": "19:54",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQoDRoAM",
-   "program_id": 473063
-  },
   {
    "title": "明日まる見えＳＰ全員逮捕ＳP▼ローマ税関＆激ヤバ逮捕者＆飛行機が急降下で墜落寸前",
    "date": "2026-12-13",
@@ -109,16 +79,6 @@
    "program_id": 15894
   },
   {
-   "title": "新浜レオン コンサートツアー2026 〜New Beginning〜",
-   "date": "2026-12-19",
-   "start": "22:00",
-   "channel": "歌謡ポップス",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgFJ9MUAI",
-   "program_id": -1
-  },
-  {
    "title": "所さんの世田谷ベース　第306回「叩けば何かが生まれるさ。」🈑",
    "date": "2026-12-19",
    "start": "22:00",
@@ -127,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgC1O3cBQ",
    "program_id": 484815
+  },
+  {
+   "title": "新浜レオン コンサートツアー2026 〜New Beginning〜",
+   "date": "2026-12-19",
+   "start": "22:00",
+   "channel": "歌謡ポップス",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgFJ9MUAI",
+   "program_id": -1
   },
   {
    "title": "所さんの目がテン！🈑所さん＆民生さん＆トータスさん・収穫祭ラストに熱唱！",

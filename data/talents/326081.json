@@ -4,7 +4,7 @@
  "reading": "クボ シオリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/326081",
- "fetched_at": "2026-12-12T23:57:53+09:00",
+ "fetched_at": "2026-12-13T12:56:34+09:00",
  "tv_count": 3,
  "radio_count": 0,
  "programs": [
@@ -36,7 +36,7 @@
    "genre": "映画",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwC_IIUAE",
-   "program_id": -1
+   "program_id": 999873
   }
  ]
 }
