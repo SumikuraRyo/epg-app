@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-13T12:54:52+09:00",
+ "fetched_at": "2026-12-14T06:17:19+09:00",
  "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "千鳥の鬼レンチャン◆４×２００ｍリレー！ＥＸＩＬＥ・ＭＡＴＳＵ率いるＬＤＨ軍🈑",
-   "date": "2026-12-13",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQgfVwAM",
-   "program_id": 613111
-  },
-  {
-   "title": "🈑かまいたちの掟 #241",
-   "date": "2026-12-14",
-   "start": "12:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQEJouQAE",
-   "program_id": 712591
-  },
   {
    "title": "ＹＯＵは何しに日本へ？＆スーツケースにつめ込んで！合体SP🈑",
    "date": "2026-12-14",
@@ -129,6 +109,16 @@
    "program_id": -1
   },
   {
+   "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
+   "date": "2026-12-19",
+   "start": "18:51",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
+   "program_id": 964759
+  },
+  {
    "title": "かまいガチ　傑作選🈑",
    "date": "2026-12-19",
    "start": "23:00",
@@ -157,6 +147,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwQgYXgAM",
    "program_id": 613111
+  },
+  {
+   "title": "🈑かまいたちの掟 #242",
+   "date": "2026-12-21",
+   "start": "12:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdAEJpPwAE",
+   "program_id": 712591
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-13T12:56:03+09:00",
+ "fetched_at": "2026-12-14T06:18:27+09:00",
  "tv_count": 14,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "日向坂で会いましょう【真夜中の懺悔大会でメンバーにタライ地獄!?】",
-   "date": "2026-12-14",
-   "start": "01:20",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQQwHi0AM",
-   "program_id": 513261
-  },
   {
    "title": "あちこちオードリー🈑",
    "date": "2026-12-16",
@@ -102,21 +92,21 @@
    "title": "オードリー春日の知らない街で自腹せんべ【西武池袋線・江古田駅】強烈ママ登場🈡🈑",
    "date": "2026-12-19",
    "start": "22:00",
-   "channel": "ＢＳテレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgCrJgUAE",
-   "program_id": 898418
-  },
-  {
-   "title": "オードリー春日の知らない街で自腹せんべ【西武池袋線・江古田駅】強烈ママ登場🈡🈑",
-   "date": "2026-12-19",
-   "start": "22:00",
    "channel": "ＢＳテレ東４Ｋ",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQCrJgUBQ",
    "program_id": 898412
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべ【西武池袋線・江古田駅】強烈ママ登場🈡🈑",
+   "date": "2026-12-19",
+   "start": "22:00",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgCrJgUAE",
+   "program_id": 898418
   },
   {
    "title": "オードリーのNFL倶楽部 14[再]",
@@ -149,14 +139,14 @@
    "program_id": 2060
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-13",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14301457",
-   "program_id": null
+   "title": "日向坂で会いましょう【帰ってきた！日向坂名言大賞】",
+   "date": "2026-12-21",
+   "start": "01:20",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdAQwH4AAM",
+   "program_id": 513261
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
@@ -166,6 +156,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280790",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-13",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14301457",
    "program_id": null
   },
   {

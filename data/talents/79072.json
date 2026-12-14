@@ -4,20 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-13T12:56:11+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-14T06:18:35+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "千鳥の鬼レンチャン◆４×２００ｍリレー！ＥＸＩＬＥ・ＭＡＴＳＵ率いるＬＤＨ軍🈑",
-   "date": "2026-12-13",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQgfVwAM",
-   "program_id": 613111
-  },
   {
    "title": "ダイアンのガチで！ごめんやす▽まぐろの幻の一貫を食べてみて！",
    "date": "2026-12-14",
@@ -89,7 +79,7 @@
    "program_id": 820635
   },
   {
-   "title": "タイムレスマン🈑",
+   "title": "タイムレスマン▼風磨ＶＳ堂本光一！究極の心理戦▼韓国旅にサプライズゲストが！🈑",
    "date": "2026-12-18",
    "start": "21:58",
    "channel": "フジテレビ",
@@ -107,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgEJpKMAE",
    "program_id": 718746
+  },
+  {
+   "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
+   "date": "2026-12-19",
+   "start": "18:51",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
+   "program_id": 964759
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす▽最高に美味しいチーズを作りませんか？",
+   "date": "2026-12-21",
+   "start": "23:30",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdGw4An8AM",
+   "program_id": 717027
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

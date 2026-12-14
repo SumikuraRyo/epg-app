@@ -4,8 +4,8 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-13T12:54:39+09:00",
- "tv_count": 18,
+ "fetched_at": "2026-12-14T06:17:07+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
   {
@@ -187,6 +187,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQYygMAM",
    "program_id": 968498
+  },
+  {
+   "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
+   "date": "2026-12-19",
+   "start": "18:51",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
+   "program_id": 964759
   }
  ]
 }

@@ -4,8 +4,8 @@
  "reading": "コタケセイギカン",
  "group": "",
  "source_url": "https://bangumi.org/talents/373710",
- "fetched_at": "2026-12-13T12:53:51+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-14T06:16:20+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
   {
@@ -19,6 +19,16 @@
    "program_id": 696985
   },
   {
+   "title": "ニカゲーム🈞",
+   "date": "2026-12-17",
+   "start": "01:55",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQoEBkAM",
+   "program_id": 920894
+  },
+  {
    "title": "診療中！こどもネタクリニック　患者：ぱーてぃーちゃん、こたけ正義感🈑🈞",
    "date": "2026-12-18",
    "start": "17:30",
@@ -27,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQQIf-8AM",
    "program_id": 699893
+  },
+  {
+   "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
+   "date": "2026-12-19",
+   "start": "18:51",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
+   "program_id": 964759
   }
  ]
 }

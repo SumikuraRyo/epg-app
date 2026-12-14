@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-13T12:54:47+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-14T06:17:14+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥の鬼レンチャン◆４×２００ｍリレー！ＥＸＩＬＥ・ＭＡＴＳＵ率いるＬＤＨ軍🈑",
-   "date": "2026-12-13",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbAQgfVwAM",
-   "program_id": 613111
-  },
-  {
-   "title": "🈑特攻フルスインガー #8",
-   "date": "2026-12-14",
-   "start": "07:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQEJotsAE",
-   "program_id": 849851
-  },
   {
    "title": "「大悟の芸人領収書」１年のネット通販履歴＆ドラマDEEP「十六夜膳房」＃10🈑",
    "date": "2026-12-14",
@@ -129,6 +109,16 @@
    "program_id": 712901
   },
   {
+   "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
+   "date": "2026-12-19",
+   "start": "18:51",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
+   "program_id": 964759
+  },
+  {
    "title": "すっかり　にちようチャップリン★キングオブコント決勝芸人！ここだけの㊙ネタ🈑",
    "date": "2026-12-20",
    "start": "00:25",
@@ -157,6 +147,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwQgYXgAM",
    "program_id": 613111
+  },
+  {
+   "title": "千鳥の相席食堂 #295",
+   "date": "2026-12-21",
+   "start": "01:00",
+   "channel": "スカイA",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdAD6d3sAI",
+   "program_id": -1
+  },
+  {
+   "title": "[初]千鳥の相席食堂 #353",
+   "date": "2026-12-21",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdAD6d3wAI",
+   "program_id": -1
+  },
+  {
+   "title": "プラチナイト　プラチナイト「大悟の芸人領収書」＆「ドラマＤＥＥＰ　十六夜膳房」🈑",
+   "date": "2026-12-21",
+   "start": "23:59",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdAQQL0EAM",
+   "program_id": 1010681
   }
  ]
 }
