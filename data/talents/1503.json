@@ -4,30 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-14T06:17:07+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-12-15T04:50:11+09:00",
+ "tv_count": 18,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "くりぃむナンタラ　コント中のハプニングを笑いに変えろ！王者ジェラードンが大暴走🈑",
-   "date": "2026-12-14",
-   "start": "23:45",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQQoDhMAM",
-   "program_id": 678611
-  },
-  {
-   "title": "全力！脱力タイムズ　#187　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-15",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgEzDpAAI",
-   "program_id": -1
-  },
   {
    "title": "全力！脱力タイムズ　#227　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-15",
@@ -197,6 +177,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
    "program_id": 964759
+  },
+  {
+   "title": "全力！脱力タイムズ　#190　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-22",
+   "start": "05:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQEzD2YAI",
+   "program_id": -1
   }
  ]
 }

@@ -4,20 +4,10 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-14T06:17:50+09:00",
+ "fetched_at": "2026-12-15T04:50:55+09:00",
  "tv_count": 3,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈢５時に夢中！　★何かが起こる…年内最後の月曜ゴジム▼今年のＮｏ．１グルメ🈓",
-   "date": "2026-12-14",
-   "start": "17:00",
-   "channel": "TOKYO MX1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbVw4tn0AM",
-   "program_id": 185644
-  },
   {
    "title": "マツコの知らない世界 年末年始に！絶品いなり寿司＆家族で楽しめるボードゲーム",
    "date": "2026-12-15",
@@ -29,7 +19,7 @@
    "program_id": 24863
   },
   {
-   "title": "週刊さんまとマツコ🈖🈑 植草美幸VS翔工務店ダメ人間 借金＆ギャンブル生活にメスが",
+   "title": "週刊さんまとマツコ🈖🈑 植草美幸VSダメ人間 翔工務店の借金＆ギャンブル生活にメスが",
    "date": "2026-12-20",
    "start": "13:00",
    "channel": "TBS1",
@@ -37,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwQYyioAM",
    "program_id": 650776
+  },
+  {
+   "title": "マツコの知らない世界🈖🈑【毎週火曜よる８時５５分！マツコ仰天！驚きの世界】",
+   "date": "2026-12-22",
+   "start": "20:55",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQYyoUAM",
+   "program_id": 24863
   }
  ]
 }

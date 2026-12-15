@@ -4,20 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-14T06:18:35+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-15T04:51:43+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ダイアンのガチで！ごめんやす▽まぐろの幻の一貫を食べてみて！",
-   "date": "2026-12-14",
-   "start": "23:30",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbWw4T0QAM",
-   "program_id": 717027
-  },
   {
    "title": "深夜のダイアン　傑作選　ドンデコルテ銀次VS津田　炒飯対決でスー‼≠MEが審査🈞",
    "date": "2026-12-16",
@@ -27,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwQoDxgAM",
    "program_id": 950087
+  },
+  {
+   "title": "水曜日のダウンタウンSP🈑",
+   "date": "2026-12-16",
+   "start": "21:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQYyaIAM",
+   "program_id": 170437
   },
   {
    "title": "ダイアンのガチで！ごめんやす",
@@ -119,14 +119,14 @@
    "program_id": 717027
   },
   {
-   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
-   "date": "2026-12-07",
-   "start": "23:30",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14291047",
-   "program_id": null
+   "title": "ダイアンのガチで！ごめんやす　★コーヒーの概念が変わります！",
+   "date": "2026-12-22",
+   "start": "03:35",
+   "channel": "TOKYO MX1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdVw4u3AAM",
+   "program_id": 717027
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
@@ -136,6 +136,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14324496",
+   "program_id": null
+  },
+  {
+   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
+   "date": "2026-12-21",
+   "start": "23:30",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14347433",
    "program_id": null
   }
  ]

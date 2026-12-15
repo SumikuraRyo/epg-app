@@ -4,20 +4,10 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-14T06:16:44+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-15T04:49:47+09:00",
+ "tv_count": 12,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "くりぃむナンタラ　コント中のハプニングを笑いに変えろ！王者ジェラードンが大暴走🈑",
-   "date": "2026-12-14",
-   "start": "23:45",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQQoDhMAM",
-   "program_id": 678611
-  },
   {
    "title": "太田上田　〜ついに横須賀流星がやってきた〜",
    "date": "2026-12-15",
@@ -117,6 +107,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwQQLykAM",
    "program_id": 554
+  },
+  {
+   "title": "太田上田　〜横浜流星と太田がバディを組む〜",
+   "date": "2026-12-22",
+   "start": "22:30",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdWw4AroAM",
+   "program_id": 265621
+  },
+  {
+   "title": "「上田と女がDEEPに吠える夜」＆「夜の音」🈑",
+   "date": "2026-12-22",
+   "start": "23:59",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQQL1sAM",
+   "program_id": 984966
   }
  ]
 }

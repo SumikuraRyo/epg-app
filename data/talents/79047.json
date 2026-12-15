@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-14T06:17:14+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-15T04:50:18+09:00",
+ "tv_count": 18,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "「大悟の芸人領収書」１年のネット通販履歴＆ドラマDEEP「十六夜膳房」＃10🈑",
-   "date": "2026-12-14",
-   "start": "23:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQQQLnIAM",
-   "program_id": 1010681
-  },
-  {
-   "title": "🈡🈑特攻フルスインガー #9",
-   "date": "2026-12-15",
-   "start": "07:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgEJov4AE",
-   "program_id": 849851
-  },
   {
    "title": "千鳥のクセスゴ！　#93「賞レース王者＆名優が濃厚クセネタ連発！」",
    "date": "2026-12-15",
@@ -169,7 +149,7 @@
    "program_id": -1
   },
   {
-   "title": "プラチナイト　プラチナイト「大悟の芸人領収書」＆「ドラマＤＥＥＰ　十六夜膳房」🈑",
+   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃11🈑",
    "date": "2026-12-21",
    "start": "23:59",
    "channel": "日テレ1",
@@ -177,6 +157,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdAQQL0EAM",
    "program_id": 1010681
+  },
+  {
+   "title": "千鳥のクセがスゴいネタGP　#14　　人気芸人たちが“クセがスゴいネタ”を披露！",
+   "date": "2026-12-22",
+   "start": "01:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQEzEbkAI",
+   "program_id": -1
+  },
+  {
+   "title": "華大さんと千鳥くん🈑🈓",
+   "date": "2026-12-22",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQgfXQAM",
+   "program_id": 648585
+  },
+  {
+   "title": "いろはに千鳥🅂",
+   "date": "2026-12-22",
+   "start": "23:00",
+   "channel": "テレ玉1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdXQ4ISYAM",
+   "program_id": 161597
   }
  ]
 }

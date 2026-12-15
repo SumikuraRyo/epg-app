@@ -4,8 +4,8 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-14T06:18:42+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-15T04:51:51+09:00",
+ "tv_count": 10,
  "radio_count": 4,
  "programs": [
   {
@@ -19,7 +19,7 @@
    "program_id": 1009698
   },
   {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "title": "ラヴィット！エビダン超特急タカシ登場！年末年始差し入れ対決＆矢田VS夏菜の演技対決",
    "date": "2026-12-16",
    "start": "08:00",
    "channel": "TBS1",
@@ -86,6 +86,26 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdAQYylYAM",
+   "program_id": 646577
+  },
+  {
+   "title": "見取り図じゃん　傑作選",
+   "date": "2026-12-22",
+   "start": "01:15",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQoFSMAM",
+   "program_id": 723638
+  },
+  {
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-22",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQYynYAM",
    "program_id": 646577
   },
   {

@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-14T06:16:28+09:00",
+ "fetched_at": "2026-12-15T04:49:31+09:00",
  "tv_count": 6,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "「大悟の芸人領収書」１年のネット通販履歴＆ドラマDEEP「十六夜膳房」＃10🈑",
-   "date": "2026-12-14",
-   "start": "23:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQQQLnIAM",
-   "program_id": 1010681
-  },
   {
    "title": "ニカゲーム🈞",
    "date": "2026-12-17",
@@ -67,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdAQQLz0AM",
    "program_id": 1020508
+  },
+  {
+   "title": "沼にハマってきいてみた　ハマったさん大集合！聖なる夜のコラボパーティー🈑🈞",
+   "date": "2026-12-22",
+   "start": "00:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQIACMAM",
+   "program_id": 461212
   },
   {
    "title": "ラランド・ツキの兎",

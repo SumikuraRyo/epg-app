@@ -4,8 +4,8 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-14T06:16:52+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-15T04:49:55+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmbwQIe5sAM",
    "program_id": 765201
+  },
+  {
+   "title": "水曜日のダウンタウンSP🈑",
+   "date": "2026-12-16",
+   "start": "21:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmbwQYyaIAM",
+   "program_id": 170437
   },
   {
    "title": "ＤａｙＤａｙ．【MCは武田真一と山里亮太！情報＆エンタメ＆おしゃべり】🈑",
@@ -127,6 +137,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwEs70MAI",
    "program_id": -1
+  },
+  {
+   "title": "おぎやはぎのハピキャン　〜名産品のブルーベリーを使った絶品パンケーキ〜🈑",
+   "date": "2026-12-22",
+   "start": "20:00",
+   "channel": "tvk1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdWA4DpYAM",
+   "program_id": 507856
+  },
+  {
+   "title": "オフ・ザ・ピッチ🈑",
+   "date": "2026-12-22",
+   "start": "22:54",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQQL1kAM",
+   "program_id": 885378
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

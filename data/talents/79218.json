@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-14T06:17:19+09:00",
+ "fetched_at": "2026-12-15T04:50:23+09:00",
  "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ＹＯＵは何しに日本へ？＆スーツケースにつめ込んで！合体SP🈑",
-   "date": "2026-12-14",
-   "start": "18:25",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbQQwHmEAM",
-   "program_id": 923070
-  },
   {
    "title": "華大さんと千鳥くん　芦田愛菜＆高橋文哉がスパイ参戦！山内が暴言連発🈑🈓",
    "date": "2026-12-15",
@@ -159,14 +149,14 @@
    "program_id": 712591
   },
   {
-   "title": "かまいたちのヘイ！タクシー！",
-   "date": "2026-12-07",
-   "start": "23:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14291046",
-   "program_id": null
+   "title": "華大さんと千鳥くん🈑🈓",
+   "date": "2026-12-22",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQgfXQAM",
+   "program_id": 648585
   },
   {
    "title": "かまいたちのヘイ！タクシー！",
@@ -176,6 +166,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14324495",
+   "program_id": null
+  },
+  {
+   "title": "かまいたちのヘイ！タクシー！",
+   "date": "2026-12-21",
+   "start": "23:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14347432",
    "program_id": null
   }
  ]
