@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-16T03:38:32+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-16T18:49:25+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -69,7 +69,7 @@
    "program_id": -1
   },
   {
-   "title": "ぶらぶらサタデー・有吉くんの正直さんぽ🈑",
+   "title": "ぶらサタ・有吉くんの正直さんぽ▼都会の便利さと豊かな自然が調和する調布・深大寺🈑",
    "date": "2026-12-19",
    "start": "12:00",
    "channel": "フジテレビ",
@@ -156,6 +156,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdgEzD4gAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#340「蔵前」",
+   "date": "2026-12-24",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwEzD6cAI",
    "program_id": -1
   }
  ]

@@ -4,19 +4,19 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-16T03:39:12+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-16T18:50:01+09:00",
+ "tv_count": 11,
  "radio_count": 5,
  "programs": [
   {
-   "title": "吉田と粗品と▽婚約破棄…手元に残った指輪どうすればいい？",
-   "date": "2026-12-17",
-   "start": "01:35",
-   "channel": "日テレ1",
+   "title": "ラヴィット！小栗旬＆兵頭功海！大橋和也＆せいや参戦★好きな男性アナランキング発表",
+   "date": "2026-12-18",
+   "start": "08:00",
+   "channel": "TBS1",
    "genre": "バラエティ",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQQLqsAM",
-   "program_id": 950276
+   "event_url": "https://bangumi.org/tv_events/AmcQQYydkAM",
+   "program_id": 646577
   },
   {
    "title": "🈑霜降り明星のあてみなげ #76",
@@ -39,7 +39,7 @@
    "program_id": 715796
   },
   {
-   "title": "霜降り明星せいやのスーパーキングTV",
+   "title": "霜降り明星せいやのスーパーキングTV　★ボル姉さんがねば〜る君に弟子入り！",
    "date": "2026-12-19",
    "start": "08:00",
    "channel": "TOKYO MX1",
@@ -109,6 +109,16 @@
    "program_id": 790461
   },
   {
+   "title": "吉田と粗品と▽元日本代表で現役最年長Ｊリーガー！妻に優しくしてほしい…",
+   "date": "2026-12-24",
+   "start": "02:19",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwQQL30AM",
+   "program_id": 950276
+  },
+  {
    "title": "オールナイトニッポン",
    "date": "2026-12-12",
    "start": "01:00",
@@ -139,16 +149,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-19",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280939",
-   "program_id": null
-  },
-  {
    "title": "霜降り明星のオールナイトニッポン",
    "date": "2026-12-19",
    "start": "01:00",
@@ -156,6 +156,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14329978",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-19",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280939",
    "program_id": null
   }
  ]

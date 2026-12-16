@@ -4,7 +4,7 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-16T03:39:38+09:00",
+ "fetched_at": "2026-12-16T18:50:23+09:00",
  "tv_count": 9,
  "radio_count": 4,
  "programs": [
@@ -27,16 +27,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcQQoERUAM",
    "program_id": 716444
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-18",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQQYydkAM",
-   "program_id": 646577
   },
   {
    "title": "夜明けのラヴィット！🈑",
@@ -99,24 +89,14 @@
    "program_id": 646577
   },
   {
-   "title": "喋るズ「リリー・嶋佐のソプラノC」",
-   "date": "2026-12-09",
-   "start": "20:00",
-   "channel": "TOKYO FM",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14288539",
-   "program_id": null
-  },
-  {
-   "title": "スタンド・バイ・見取り図",
-   "date": "2026-12-10",
-   "start": "00:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14305383",
-   "program_id": null
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-24",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwQYysAAM",
+   "program_id": 646577
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",
@@ -136,6 +116,26 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14336907",
+   "program_id": null
+  },
+  {
+   "title": "喋るズ「リリー・嶋佐のソプラノC」",
+   "date": "2026-12-23",
+   "start": "20:00",
+   "channel": "TOKYO FM",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14353309",
+   "program_id": null
+  },
+  {
+   "title": "スタンド・バイ・見取り図",
+   "date": "2026-12-24",
+   "start": "00:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14354664",
    "program_id": null
   }
  ]

@@ -4,20 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-16T03:39:04+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-16T18:49:54+09:00",
+ "tv_count": 8,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ホンマでっか！？ＴＶ◆なぜ歌いたくなる？松田聖子・米津玄師の歌詞のチカラＳＰ🈑",
-   "date": "2026-12-16",
-   "start": "21:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbwQgYHMAM",
-   "program_id": 1026
-  },
   {
    "title": "さんまの日本ｖｓ世界㊙映像バトル　森保監督ありがとう！ＳＰ🈑",
    "date": "2026-12-18",
@@ -79,7 +69,7 @@
    "program_id": -1
   },
   {
-   "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆M！LK塩﨑＆豪華ゲストお祝い！🈑",
+   "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆Ｍ！ＬＫ塩﨑＆豪華ゲストお祝い！🈑",
    "date": "2026-12-22",
    "start": "19:00",
    "channel": "日テレ1",

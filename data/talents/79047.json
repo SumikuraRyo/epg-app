@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-16T03:38:04+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-16T18:48:57+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ノブゴルフクラシック　#34「歴史に残るデッドヒート!?」",
-   "date": "2026-12-17",
-   "start": "00:30",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAEzDskAI",
-   "program_id": -1
-  },
   {
    "title": "千鳥のクセスゴ！　#92　　今夜限りの爆笑コラボ祭",
    "date": "2026-12-17",
@@ -27,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcAEzDtAAI",
    "program_id": -1
+  },
+  {
+   "title": "めざましテレビ【東京今季一寒さ日曜は初雪か／曽野舜太に一問一答】🈓",
+   "date": "2026-12-17",
+   "start": "05:25",
+   "channel": "フジテレビ",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcAQgYKgAM",
+   "program_id": 42
   },
   {
    "title": "いろはに千鳥🈑▽１年目芸人が大集合！",
@@ -147,6 +147,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdXQ4ISYAM",
    "program_id": 161597
+  },
+  {
+   "title": "「トーキング千鳥！」ナビ",
+   "date": "2026-12-24",
+   "start": "00:56",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwQYyrMAM",
+   "program_id": -1
   }
  ]
 }
