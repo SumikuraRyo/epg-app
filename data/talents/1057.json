@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-15T04:51:19+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-16T03:39:04+09:00",
+ "tv_count": 9,
  "radio_count": 0,
  "programs": [
   {
@@ -29,7 +29,7 @@
    "program_id": 1019906
   },
   {
-   "title": "ホンマでっか！？ＴＶ　ブームアップ（仮）🈑🈓",
+   "title": "ホンマでっか！？ＴＶ来週は年末２時間ＳＰモナキはなぜ好かれるのか？緊急診断！🈑🈓",
    "date": "2026-12-19",
    "start": "10:30",
    "channel": "フジテレビ",
@@ -39,7 +39,7 @@
    "program_id": -1
   },
   {
-   "title": "さんま御殿！！傑作選ＳＰ🈑",
+   "title": "さんま御殿‼傑作選！フィギュアスケート祭！坂本花織㊙ピンチ＆浅田姉妹ライバル心🈑",
    "date": "2026-12-19",
    "start": "13:30",
    "channel": "日テレ1",
@@ -69,7 +69,7 @@
    "program_id": 650776
   },
   {
-   "title": "ホンマでっか！？ＴＶ　みどころ（仮）🈑",
+   "title": "ホンマでっか！？ＴＶ水曜９時は２時間ＳＰモナキはなぜ好かれるのか？緊急診断！🈑",
    "date": "2026-12-21",
    "start": "22:54",
    "channel": "フジテレビ",
@@ -87,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQQQL1gAM",
    "program_id": 150
+  },
+  {
+   "title": "ホンマでっか！？ＴＶ🈑",
+   "date": "2026-12-23",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQgfXcAM",
+   "program_id": 1026
   }
  ]
 }

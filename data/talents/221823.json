@@ -4,40 +4,10 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-15T04:51:51+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-16T03:39:38+09:00",
+ "tv_count": 9,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "🈑OmOセレクション Y-tube大賞 Tuesday #32",
-   "date": "2026-12-16",
-   "start": "02:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbwEJoxoAE",
-   "program_id": 1009698
-  },
-  {
-   "title": "ラヴィット！エビダン超特急タカシ登場！年末年始差し入れ対決＆矢田VS夏菜の演技対決",
-   "date": "2026-12-16",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbwQYyZMAM",
-   "program_id": 646577
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-17",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQYybYAM",
-   "program_id": 646577
-  },
   {
    "title": "🆞シャーロック・ホームズの冒険（２１）「四人の署名」🈔🈑",
    "date": "2026-12-17",
@@ -106,6 +76,26 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQQYynYAM",
+   "program_id": 646577
+  },
+  {
+   "title": "🈑OmOセレクション Y-tube大賞 Tuesday #34",
+   "date": "2026-12-23",
+   "start": "01:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgEJpS8AE",
+   "program_id": 1009698
+  },
+  {
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2026-12-23",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQYypwAM",
    "program_id": 646577
   },
   {

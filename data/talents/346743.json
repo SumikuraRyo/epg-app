@@ -4,9 +4,9 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-15T04:49:31+09:00",
- "tv_count": 6,
- "radio_count": 2,
+ "fetched_at": "2026-12-16T03:37:17+09:00",
+ "tv_count": 7,
+ "radio_count": 3,
  "programs": [
   {
    "title": "ニカゲーム🈞",
@@ -69,14 +69,14 @@
    "program_id": 461212
   },
   {
-   "title": "ラランド・ツキの兎",
-   "date": "2026-12-08",
-   "start": "23:30",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14291062",
-   "program_id": null
+   "title": "ウンナンの気分は上々。南原VIVANT竜星涼と石川旅＆内村テニス25年ぶり再始動🈑",
+   "date": "2026-12-22",
+   "start": "22:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQYyocAM",
+   "program_id": 968498
   },
   {
    "title": "ラランド・ツキの兎",
@@ -86,6 +86,26 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14332350",
+   "program_id": null
+  },
+  {
+   "title": "イースト駅前クリニック presents 川島明のねごと",
+   "date": "2026-12-20",
+   "start": "19:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14347357",
+   "program_id": null
+  },
+  {
+   "title": "ラランド・ツキの兎",
+   "date": "2026-12-22",
+   "start": "23:30",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14350624",
    "program_id": null
   }
  ]

@@ -4,40 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-15T04:49:55+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-16T03:37:41+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "おぎやはぎのハピキャン　〜ランチをかけて卓球対決！贅沢すぎる牛とじ丼〜🈑",
-   "date": "2026-12-15",
-   "start": "20:00",
-   "channel": "tvk1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbmA4DQMAM",
-   "program_id": 507856
-  },
-  {
-   "title": "オフ・ザ・ピッチ🈑",
-   "date": "2026-12-15",
-   "start": "21:54",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQQLogAM",
-   "program_id": 885378
-  },
-  {
-   "title": "キキとカンリ　ひとりのときのキケン🈖🈑",
-   "date": "2026-12-16",
-   "start": "09:00",
-   "channel": "NHKEテレ１東京",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbwQIe5sAM",
-   "program_id": 765201
-  },
   {
    "title": "水曜日のダウンタウンSP🈑",
    "date": "2026-12-16",

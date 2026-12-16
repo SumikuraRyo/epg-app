@@ -4,40 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-15T04:50:48+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-16T03:38:32+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑夢が咲く 有吉園芸　「先生サンタからプレゼント＆有吉ビカクシダの子株ラッシュ」",
-   "date": "2026-12-15",
-   "start": "22:30",
-   "channel": "BS朝日1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgCXL5kAE",
-   "program_id": 826982
-  },
-  {
-   "title": "🈑夢が咲く 有吉園芸　「先生サンタからプレゼント＆有吉ビカクシダの子株ラッシュ」",
-   "date": "2026-12-15",
-   "start": "22:30",
-   "channel": "ＢＳ朝日 ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgCXL5kBQ",
-   "program_id": 888415
-  },
-  {
-   "title": "ロンドンハーツ　テレビ番組を分析「芸人リアルパワーランキング」今年の1位&最下位🈑",
-   "date": "2026-12-15",
-   "start": "23:15",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQoDxEAM",
-   "program_id": 716424
-  },
   {
    "title": "有吉くんの正直さんぽ　#336「ナイトさんぽ」",
    "date": "2026-12-17",
@@ -166,6 +136,26 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQEzD2wAI",
+   "program_id": -1
+  },
+  {
+   "title": "ロンドンハーツ　拡大ＳＰ「太夫フェス26」モナキ本人登場…白すぎて滅！シロ上等🈑",
+   "date": "2026-12-22",
+   "start": "23:15",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQoFiQAM",
+   "program_id": 716424
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#339「蕎麦サミット」",
+   "date": "2026-12-23",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgEzD4gAI",
    "program_id": -1
   }
  ]

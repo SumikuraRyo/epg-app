@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-15T04:51:03+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-16T03:38:47+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQwKmEAM",
    "program_id": 4057
+  },
+  {
+   "title": "さんま御殿‼傑作選！フィギュアスケート祭！坂本花織㊙ピンチ＆浅田姉妹ライバル心🈑",
+   "date": "2026-12-19",
+   "start": "13:30",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQQLvQAM",
+   "program_id": 2790
   },
   {
    "title": "所さん！事件ですよ　選　１枚３５００万円！世界で争奪戦“マンガの原画”🈑",

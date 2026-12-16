@@ -4,50 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-15T04:49:39+09:00",
- "tv_count": 29,
+ "fetched_at": "2026-12-16T03:37:25+09:00",
+ "tv_count": 31,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "【集中放送】ラーメンを食べる。 #10",
-   "date": "2026-12-15",
-   "start": "19:30",
-   "channel": "ＭＯＮＤＯ ＴＶ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgEnrp0AI",
-   "program_id": -1
-  },
-  {
-   "title": "小峠英二のなんて美だ！",
-   "date": "2026-12-16",
-   "start": "00:00",
-   "channel": "TOKYO MX1",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amb1w4t08AM",
-   "program_id": 682228
-  },
-  {
-   "title": "漫画クリスタル【ブラクロの作者来ちゃった】田畠裕基先生が出演！読者必見の超裏話",
-   "date": "2026-12-16",
-   "start": "03:35",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbwQwHrMAM",
-   "program_id": 1010879
-  },
-  {
-   "title": "ウィークリーランキング on YouTube▼EBiDAN、M!LK 他",
-   "date": "2026-12-16",
-   "start": "04:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbwFCw7MAI",
-   "program_id": -1
-  },
   {
    "title": "シネマタイムプラス#154『人生を変えたコント』、舞台『千と千尋の神隠し』",
    "date": "2026-12-16",
@@ -299,14 +259,64 @@
    "program_id": 925690
   },
   {
-   "title": "乃木坂46 柴田柚菜のDreaming time",
-   "date": "2026-12-08",
-   "start": "23:00",
-   "channel": "BAYFM78",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14283887",
-   "program_id": null
+   "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆M！LK塩﨑＆豪華ゲストお祝い！🈑",
+   "date": "2026-12-22",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQQL1gAM",
+   "program_id": 150
+  },
+  {
+   "title": "小峠英二のなんて美だ！",
+   "date": "2026-12-23",
+   "start": "00:00",
+   "channel": "TOKYO MX1",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amdlw4vAwAM",
+   "program_id": 682228
+  },
+  {
+   "title": "フレンチオンアイス　〜聖夜のＬｅｖｅｌ４〜",
+   "date": "2026-12-23",
+   "start": "00:15",
+   "channel": "フジテレビ",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQgfYIAM",
+   "program_id": 1020663
+  },
+  {
+   "title": "漫画クリスタル【漫画がもうおつまみじゃん】美味しさの表現を追求『お酒漫画』特集",
+   "date": "2026-12-23",
+   "start": "03:50",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQwIAAAM",
+   "program_id": 1010879
+  },
+  {
+   "title": "賞金先渡しクイズ　ＳＡＶＥ　ＭＯＮＥＹ　クリスマスＳＰ🈑🈓",
+   "date": "2026-12-23",
+   "start": "22:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQQL3YAM",
+   "program_id": 933457
+  },
+  {
+   "title": "波うららかに、めおと日和　みどころ🈑",
+   "date": "2026-12-23",
+   "start": "22:54",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQgYkIAM",
+   "program_id": -1
   },
   {
    "title": "パンサー向井の#ふらっと",
@@ -506,6 +516,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14355992",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46 柴田柚菜のDreaming time",
+   "date": "2026-12-22",
+   "start": "23:00",
+   "channel": "BAYFM78",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14350100",
    "program_id": null
   }
  ]

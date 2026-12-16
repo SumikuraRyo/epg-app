@@ -4,30 +4,10 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-15T04:49:47+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-16T03:37:33+09:00",
+ "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "太田上田　〜ついに横須賀流星がやってきた〜",
-   "date": "2026-12-15",
-   "start": "22:30",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Ambmw4T34AM",
-   "program_id": 265621
-  },
-  {
-   "title": "上田と女DEEP【プレ更年期】＆「夜の音」🈑風磨×芽育×キテレツ",
-   "date": "2026-12-15",
-   "start": "23:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQQLowAM",
-   "program_id": 984966
-  },
   {
    "title": "上田と女が吠える夜▼厄年女＆令和の婚活!!ストレス発散お焚き上げSP🈑",
    "date": "2026-12-16",
@@ -119,7 +99,7 @@
    "program_id": 265621
   },
   {
-   "title": "「上田と女がDEEPに吠える夜」＆「夜の音」🈑",
+   "title": "上田と女DEEP【キン・キーピング】＆「夜の音」🈑",
    "date": "2026-12-22",
    "start": "23:59",
    "channel": "日テレ1",
@@ -127,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQQQL1sAM",
    "program_id": 984966
+  },
+  {
+   "title": "くりぃむクイズ　ミラクル９　３時間ＳＰ🈑",
+   "date": "2026-12-23",
+   "start": "19:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQoFyYAM",
+   "program_id": 25994
   }
  ]
 }

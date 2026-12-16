@@ -4,40 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-15T04:50:40+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-16T03:38:24+09:00",
+ "tv_count": 6,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "バナナサンド☆大泉洋ハモリ我慢＆祝デビューKEY TO LIT全員集合SP🈖🈑🈓",
-   "date": "2026-12-15",
-   "start": "20:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQYyXwAM",
-   "program_id": 566326
-  },
-  {
-   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！愛知県豊田編」",
-   "date": "2026-12-15",
-   "start": "22:00",
-   "channel": "BS朝日1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgCXL5gAE",
-   "program_id": 680714
-  },
-  {
-   "title": "🈑バナナマン日村が歩く！ウォーキングのひむ太郎　「いと次郎が歩く！愛知県豊田編」",
-   "date": "2026-12-15",
-   "start": "22:00",
-   "channel": "ＢＳ朝日 ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgCXL5gBQ",
-   "program_id": 680685
-  },
   {
    "title": "奇跡体験！アンビリバボー【家族の大決断〜それが神展開を呼んだＳＰ〜】🈑",
    "date": "2026-12-16",

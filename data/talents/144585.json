@@ -4,20 +4,10 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-15T04:50:55+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-16T03:38:40+09:00",
+ "tv_count": 2,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "マツコの知らない世界 年末年始に！絶品いなり寿司＆家族で楽しめるボードゲーム",
-   "date": "2026-12-15",
-   "start": "20:55",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQYyX4AM",
-   "program_id": 24863
-  },
   {
    "title": "週刊さんまとマツコ🈖🈑 植草美幸VSダメ人間 翔工務店の借金＆ギャンブル生活にメスが",
    "date": "2026-12-20",
@@ -29,7 +19,7 @@
    "program_id": 650776
   },
   {
-   "title": "マツコの知らない世界🈖🈑【毎週火曜よる８時５５分！マツコ仰天！驚きの世界】",
+   "title": "マツコの知らない世界 冬のごちそうクリームシチュー明日行けるクリスマスマーケット",
    "date": "2026-12-22",
    "start": "20:55",
    "channel": "TBS1",

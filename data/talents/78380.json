@@ -4,30 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-15T04:50:31+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-16T03:38:16+09:00",
+ "tv_count": 5,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "バナナサンド☆大泉洋ハモリ我慢＆祝デビューKEY TO LIT全員集合SP🈖🈑🈓",
-   "date": "2026-12-15",
-   "start": "20:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQYyXwAM",
-   "program_id": 566326
-  },
-  {
-   "title": "🅊志村座#37-40",
-   "date": "2026-12-16",
-   "start": "01:20",
-   "channel": "ファミリー劇場",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbwEl1KIAI",
-   "program_id": -1
-  },
   {
    "title": "突破ファイル２時間SP🈑来る大地震をどう生き延びる？上川亀梨×突破メンバー総出演",
    "date": "2026-12-17",

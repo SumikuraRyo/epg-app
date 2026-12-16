@@ -4,50 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-15T04:50:18+09:00",
- "tv_count": 18,
+ "fetched_at": "2026-12-16T03:38:04+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥のクセスゴ！　#93「賞レース王者＆名優が濃厚クセネタ連発！」",
-   "date": "2026-12-15",
-   "start": "20:30",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgEzDq8AI",
-   "program_id": -1
-  },
-  {
-   "title": "華大さんと千鳥くん　芦田愛菜＆高橋文哉がスパイ参戦！山内が暴言連発🈑🈓",
-   "date": "2026-12-15",
-   "start": "22:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQgYDQAM",
-   "program_id": 648585
-  },
-  {
-   "title": "いろはに千鳥🅂",
-   "date": "2026-12-15",
-   "start": "23:00",
-   "channel": "テレ玉1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbnQ4H3IAM",
-   "program_id": 161597
-  },
-  {
-   "title": "テレビ千鳥　大悟サンタ２０２６🈑",
-   "date": "2026-12-15",
-   "start": "23:45",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmbgQoDxIAM",
-   "program_id": 452956
-  },
   {
    "title": "ノブゴルフクラシック　#34「歴史に残るデッドヒート!?」",
    "date": "2026-12-17",
