@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-17T15:00:06+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-17T20:27:25+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
   {
@@ -166,6 +166,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwEzD6cAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#334「池上」",
+   "date": "2026-12-25",
+   "start": "10:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAEzD9IAI",
    "program_id": -1
   }
  ]

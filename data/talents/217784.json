@@ -4,8 +4,8 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-17T14:59:23+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-17T20:26:43+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
   {
@@ -46,6 +46,16 @@
    "genre": "映画",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdAFElhMAI",
+   "program_id": -1
+  },
+  {
+   "title": "MTV VMAJ▼音楽授賞式",
+   "date": "2026-12-25",
+   "start": "12:30",
+   "channel": "MTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAFDi8YAI",
    "program_id": -1
   }
  ]

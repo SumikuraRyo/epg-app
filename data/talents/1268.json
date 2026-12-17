@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-17T15:00:21+09:00",
- "tv_count": 18,
+ "fetched_at": "2026-12-17T20:27:39+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
   {
@@ -187,6 +187,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQABLUAM",
    "program_id": 191811
+  },
+  {
+   "title": "所さんのそこんトコロ🈑",
+   "date": "2026-12-25",
+   "start": "18:55",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQwIHAAM",
+   "program_id": 129
   }
  ]
 }

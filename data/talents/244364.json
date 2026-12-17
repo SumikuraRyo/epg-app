@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-17T15:00:44+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-17T20:28:01+09:00",
+ "tv_count": 14,
  "radio_count": 5,
  "programs": [
   {
@@ -137,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQQL5IAM",
    "program_id": 142
+  },
+  {
+   "title": "MTV VMAJ▼音楽授賞式",
+   "date": "2026-12-25",
+   "start": "12:30",
+   "channel": "MTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAFDi8YAI",
+   "program_id": -1
   },
   {
    "title": "オールナイトニッポン",

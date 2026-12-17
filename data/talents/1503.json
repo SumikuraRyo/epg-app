@@ -4,7 +4,7 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-17T14:59:31+09:00",
+ "fetched_at": "2026-12-17T20:26:50+09:00",
  "tv_count": 15,
  "radio_count": 0,
  "programs": [
@@ -132,21 +132,21 @@
    "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
    "date": "2026-12-24",
    "start": "21:00",
-   "channel": "ＢＳ日テレ ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwCNTEABQ",
-   "program_id": 1020976
-  },
-  {
-   "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
-   "date": "2026-12-24",
-   "start": "21:00",
    "channel": "BS日テレ",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwCNTEAAE",
    "program_id": 1021058
+  },
+  {
+   "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
+   "date": "2026-12-24",
+   "start": "21:00",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwCNTEABQ",
+   "program_id": 1020976
   },
   {
    "title": "くりぃむトーク！超体験！？グランプリ🈑",
