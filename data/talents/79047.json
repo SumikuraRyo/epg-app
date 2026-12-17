@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-16T18:48:57+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-17T05:27:39+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥のクセスゴ！　#92　　今夜限りの爆笑コラボ祭",
-   "date": "2026-12-17",
-   "start": "03:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAEzDtAAI",
-   "program_id": -1
-  },
-  {
-   "title": "めざましテレビ【東京今季一寒さ日曜は初雪か／曽野舜太に一問一答】🈓",
-   "date": "2026-12-17",
-   "start": "05:25",
-   "channel": "フジテレビ",
-   "genre": "ニュース／報道",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQgYKgAM",
-   "program_id": 42
-  },
   {
    "title": "いろはに千鳥🈑▽１年目芸人が大集合！",
    "date": "2026-12-17",
@@ -157,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQYyrMAM",
    "program_id": -1
+  },
+  {
+   "title": "いろはに千鳥🈑▽第１回豚しゃぶびしゃがけ選手権",
+   "date": "2026-12-24",
+   "start": "22:00",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amd2w4Az0AM",
+   "program_id": 161597
   }
  ]
 }

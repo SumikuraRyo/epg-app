@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-16T18:49:09+09:00",
- "tv_count": 6,
- "radio_count": 2,
+ "fetched_at": "2026-12-17T05:27:52+09:00",
+ "tv_count": 5,
+ "radio_count": 5,
  "programs": [
-  {
-   "title": "ノンストップ！【深澤辰哉のフカボリ！世界のクリスマス事情▽飯尾Ｘｍａｓサラダ】🈑",
-   "date": "2026-12-17",
-   "start": "09:00",
-   "channel": "フジテレビ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQgYKsAM",
-   "program_id": 33932
-  },
   {
    "title": "突破ファイル２時間SP🈑来る大地震をどう生き延びる？上川亀梨×突破メンバー総出演",
    "date": "2026-12-17",
@@ -76,6 +66,36 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14301441",
+   "program_id": null
+  },
+  {
+   "title": "ナイツ ザ・ラジオショー（13時台）",
+   "date": "2026-12-17",
+   "start": "13:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14327543",
+   "program_id": null
+  },
+  {
+   "title": "ナイツ ザ・ラジオショー（14時台）",
+   "date": "2026-12-17",
+   "start": "14:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14327544",
+   "program_id": null
+  },
+  {
+   "title": "ナイツ ザ・ラジオショー（15時台）",
+   "date": "2026-12-17",
+   "start": "15:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14327545",
    "program_id": null
   },
   {

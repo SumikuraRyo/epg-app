@@ -4,20 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-16T18:48:50+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-17T05:27:31+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#188　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-17",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAEzDtMAI",
-   "program_id": -1
-  },
   {
    "title": "ナゾトレＭＡＸＸＸ★１万人に聞いた！歌詞が響く最強クリスマスソング★ゴマキ熱唱🈑",
    "date": "2026-12-17",
@@ -157,6 +147,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwEzD58AI",
    "program_id": -1
+  },
+  {
+   "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
+   "date": "2026-12-24",
+   "start": "21:00",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwCNTEABQ",
+   "program_id": 1020976
+  },
+  {
+   "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
+   "date": "2026-12-24",
+   "start": "21:00",
+   "channel": "BS日テレ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwCNTEAAE",
+   "program_id": 1021058
   },
   {
    "title": "くりぃむトーク！超体験！？グランプリ🈑",

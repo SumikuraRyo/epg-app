@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-16T18:48:15+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-17T05:26:50+09:00",
+ "tv_count": 8,
  "radio_count": 3,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQIgiYAM",
    "program_id": 459947
+  },
+  {
+   "title": "ゴッドタン【マジギライ1/5　ラランド・ニシダ編】",
+   "date": "2026-12-20",
+   "start": "02:10",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQwH1IAM",
+   "program_id": 2720
   },
   {
    "title": "デカ盛りハンター(2022/6/3 O.A.)",
@@ -67,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQQYyocAM",
    "program_id": 968498
+  },
+  {
+   "title": "クラシックＴＶ　選「魅惑のひんやりサウンド　グリーグ」🈑",
+   "date": "2026-12-24",
+   "start": "21:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwQIBCkAM",
+   "program_id": 537554
   },
   {
    "title": "ラランド・ツキの兎",

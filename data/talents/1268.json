@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-16T18:49:39+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-17T05:28:24+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
   {
@@ -167,6 +167,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQQQL1gAM",
    "program_id": 150
+  },
+  {
+   "title": "はじめてのおつかい　新春！小さな大冒険ＳＰ２０２５",
+   "date": "2026-12-23",
+   "start": "19:00",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgCNAWgBQ",
+   "program_id": 1020822
+  },
+  {
+   "title": "はじめてのおつかい　新春！小さな大冒険ＳＰ２０２５",
+   "date": "2026-12-23",
+   "start": "19:00",
+   "channel": "BS日テレ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgCNAWgAE",
+   "program_id": 1020888
+  },
+  {
+   "title": "所さん！事件ですよ　ニッポンの温泉スペシャル🈑",
+   "date": "2026-12-24",
+   "start": "19:30",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwQABLUAM",
+   "program_id": 191811
   }
  ]
 }

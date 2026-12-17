@@ -4,8 +4,8 @@
  "reading": "コタケセイギカン",
  "group": "",
  "source_url": "https://bangumi.org/talents/373710",
- "fetched_at": "2026-12-16T18:48:06+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-17T05:26:41+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
    "program_id": 964759
+  },
+  {
+   "title": "ゴッドタン【マジギライ1/5　ラランド・ニシダ編】",
+   "date": "2026-12-20",
+   "start": "02:10",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQwH1IAM",
+   "program_id": 2720
   },
   {
    "title": "【独占】Bialystocks▼4thアルバムリリース記念特番",
