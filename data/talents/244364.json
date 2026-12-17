@@ -4,10 +4,20 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-17T05:28:47+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-17T15:00:44+09:00",
+ "tv_count": 13,
  "radio_count": 5,
  "programs": [
+  {
+   "title": "めざましテレビ【東京で日曜雪は？週明け影響も／山田裕貴が生出演！】🈓",
+   "date": "2026-12-18",
+   "start": "05:25",
+   "channel": "フジテレビ",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcQQgYOwAM",
+   "program_id": 42
+  },
   {
    "title": "ラヴィット！小栗旬＆兵頭功海！大橋和也＆せいや参戦★好きな男性アナランキング発表",
    "date": "2026-12-18",
@@ -129,16 +139,6 @@
    "program_id": 142
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-12",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14296553",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-12",
    "start": "01:00",
@@ -146,6 +146,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280770",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-12",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14296553",
    "program_id": null
   },
   {

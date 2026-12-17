@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-17T05:27:52+09:00",
- "tv_count": 5,
- "radio_count": 5,
+ "fetched_at": "2026-12-17T14:59:51+09:00",
+ "tv_count": 4,
+ "radio_count": 7,
  "programs": [
-  {
-   "title": "突破ファイル２時間SP🈑来る大地震をどう生き延びる？上川亀梨×突破メンバー総出演",
-   "date": "2026-12-17",
-   "start": "19:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQQLr8AM",
-   "program_id": 457374
-  },
   {
    "title": "坂上どうぶつ王国▼猫５６匹飼育崩壊‼緊急救出劇▼熊本地震で潰れた家猫２匹捜索網🈑",
    "date": "2026-12-18",
@@ -29,7 +19,7 @@
    "program_id": 474617
   },
   {
-   "title": "サンド＆芦田愛菜の博士ちゃん　傑作選🈑",
+   "title": "サンド＆芦田愛菜の博士ちゃん　傑作選　漢字博士ちゃん　難読名字探し旅！🈑",
    "date": "2026-12-19",
    "start": "11:01",
    "channel": "テレビ朝日",
@@ -39,7 +29,7 @@
    "program_id": 567824
   },
   {
-   "title": "サンド＆芦田愛菜の博士ちゃん　２時間ＳＰ🈑",
+   "title": "サンド＆芦田愛菜の博士ちゃん　２時間ＳＰ　初登場博士が姫路城の謎に挑む！🈑",
    "date": "2026-12-19",
    "start": "18:56",
    "channel": "テレビ朝日",
@@ -106,6 +96,26 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14334401",
+   "program_id": null
+  },
+  {
+   "title": "ラジオでウラ実況!? M-1グランプリ2026",
+   "date": "2026-12-20",
+   "start": "18:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14341537",
+   "program_id": null
+  },
+  {
+   "title": "ラジオでウラ実況!? M-1グランプリ2026 Part2",
+   "date": "2026-12-20",
+   "start": "20:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14341538",
    "program_id": null
   }
  ]

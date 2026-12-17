@@ -4,40 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-17T05:29:03+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-17T15:00:59+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑ダイアンのガチで！ごめんやす #240",
-   "date": "2026-12-17",
-   "start": "20:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAEJo8kAE",
-   "program_id": 718746
-  },
-  {
-   "title": "どえらい大学。挑戦も失敗も全力応援！？立命館大学🈑🈞",
-   "date": "2026-12-17",
-   "start": "22:00",
-   "channel": "NHKEテレ１東京",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQIfhYAM",
-   "program_id": 966857
-  },
-  {
-   "title": "ダイアンのガチで！ごめんやす🅂",
-   "date": "2026-12-17",
-   "start": "23:00",
-   "channel": "テレ玉1",
-   "genre": "",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcHQ4H-AAM",
-   "program_id": 717027
-  },
   {
    "title": "何かオモシロいコトないの？　石原さとみ＆渡部篤郎が究極の味覚ゲーム参戦＜完結編＞",
    "date": "2026-12-18",
@@ -107,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdVw4u3AAM",
    "program_id": 717027
+  },
+  {
+   "title": "華大さんと千鳥くん　年末２時間ＳＰ！りくりゅうペアが結婚後初のバラエティ出演🈑🈓",
+   "date": "2026-12-22",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQgfXQAM",
+   "program_id": 648585
   },
   {
    "title": "深夜のダイアン　傑作選",

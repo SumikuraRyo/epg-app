@@ -4,12 +4,12 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-17T05:27:16+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-17T14:59:16+09:00",
+ "tv_count": 13,
  "radio_count": 2,
  "programs": [
   {
-   "title": "ＤａｙＤａｙ．【MCは武田真一と山里亮太！情報＆エンタメ＆おしゃべり】🈑",
+   "title": "ＤａｙＤａｙ．【週末は都心初雪か？▽食のプロ冬調味料▽箱根駅伝最終回】🈑",
    "date": "2026-12-18",
    "start": "09:00",
    "channel": "日テレ1",
@@ -117,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQQQL1kAM",
    "program_id": 885378
+  },
+  {
+   "title": "一流が目撃！大谷翔平・松井秀喜・本田圭佑最強３世代伝説の試合【ON決戦】舞台裏🈑",
+   "date": "2026-12-23",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQwJqMAM",
+   "program_id": 1020832
   },
   {
    "title": "水曜日のダウンタウンSP🈑",

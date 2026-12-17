@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-17T05:28:09+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-17T15:00:06+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "櫻井・有吉ＴＨＥ夜会🈑木村カエラ＆松村北斗と作るクリスマスパーティー",
-   "date": "2026-12-17",
-   "start": "22:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcAQYycUAM",
-   "program_id": 310990
-  },
   {
    "title": "有吉くんの正直さんぽ　#337「名店グルメ」",
    "date": "2026-12-18",
@@ -69,6 +59,16 @@
    "program_id": 37137
   },
   {
+   "title": "明日は有吉ゼミ＆有吉の壁　合体４時間ＳＰ！🈑",
+   "date": "2026-12-19",
+   "start": "15:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQQLvYAM",
+   "program_id": 1020221
+  },
+  {
    "title": "有吉のお金発見　突撃！カネオくん　缶から新幹線まで！アルミの驚きの世界🈑",
    "date": "2026-12-20",
    "start": "18:05",
@@ -77,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwQAhOsAM",
    "program_id": 512841
+  },
+  {
+   "title": "明日は有吉ゼミ×有吉の壁合体4時間ＳＰ",
+   "date": "2026-12-20",
+   "start": "21:54",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcwQQLyUAM",
+   "program_id": 1020381
   },
   {
    "title": "有吉ぃぃeeeee！【スト６】芸能界No1決定戦！格ゲー猛者たちの熱き死闘が開幕だあ〜🈑",

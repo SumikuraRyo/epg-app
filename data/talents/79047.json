@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-17T05:27:39+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-17T14:59:39+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "いろはに千鳥🈑▽１年目芸人が大集合！",
-   "date": "2026-12-17",
-   "start": "22:00",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcGw4AAkAM",
-   "program_id": 161597
-  },
   {
    "title": "🈑いろはに千鳥 #239 ガチンコ卓球バラエティ 完結編",
    "date": "2026-12-18",
@@ -59,7 +49,7 @@
    "program_id": 223511
   },
   {
-   "title": "千鳥の鬼レンチャン🈑",
+   "title": "千鳥の鬼レンチャン◆栄冠は誰の手に！？鬼レンアワード２０２６🈑",
    "date": "2026-12-20",
    "start": "19:00",
    "channel": "フジテレビ",
@@ -109,7 +99,7 @@
    "program_id": -1
   },
   {
-   "title": "華大さんと千鳥くん🈑🈓",
+   "title": "華大さんと千鳥くん　年末２時間ＳＰ！りくりゅうペアが結婚後初のバラエティ出演🈑🈓",
    "date": "2026-12-22",
    "start": "21:00",
    "channel": "フジテレビ",
