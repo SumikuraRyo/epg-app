@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-18T14:51:19+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-18T20:27:42+09:00",
+ "tv_count": 17,
  "radio_count": 2,
  "programs": [
   {
@@ -167,6 +167,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAEJpgUAE",
    "program_id": 712591
+  },
+  {
+   "title": "かまいたちの知らんけど「お正月同期旅スペシャル」#204",
+   "date": "2026-12-26",
+   "start": "11:30",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQD-eLAAI",
+   "program_id": -1
   },
   {
    "title": "かまいたちのヘイ！タクシー！",
