@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-18T04:52:44+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-18T14:51:15+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑いろはに千鳥 #239 ガチンコ卓球バラエティ 完結編",
-   "date": "2026-12-18",
-   "start": "19:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQEJo_EAE",
-   "program_id": 712901
-  },
   {
    "title": "芸人総選挙２０２６★今夜7時〜3時間！MCくりぃむ有田哲平・千鳥大悟！芸人50名集結🈑",
    "date": "2026-12-19",
@@ -89,7 +79,7 @@
    "program_id": -1
   },
   {
-   "title": "プラチナイト「大悟の芸人領収書」＆ドラマDEEP「十六夜膳房」＃11🈑",
+   "title": "「大悟の芸人領収書」賞レース王者その後SP＆ドラマDEEP「十六夜膳房」＃11🈑",
    "date": "2026-12-21",
    "start": "23:59",
    "channel": "日テレ1",

@@ -4,42 +4,12 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-18T04:52:37+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-18T14:51:08+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
   {
-   "title": "全力！脱力タイムズ　#228　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-18",
-   "start": "17:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQEzERcAI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ　#229　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-18",
-   "start": "17:35",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQEzERgAI",
-   "program_id": -1
-  },
-  {
-   "title": "全力！脱力タイムズ【＆ＴＥＡＭ・ＪＯ＆相席山添▼人間関係でリスクは…⁉】🈑🈖",
-   "date": "2026-12-18",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQQgYP4AM",
-   "program_id": 239387
-  },
-  {
-   "title": "アリタチャンピオン2★くりぃむしちゅー有田が手掛ける新お笑い番組",
+   "title": "アリタチャンピオン2★M-1決勝直前！漫才SP後編",
    "date": "2026-12-19",
    "start": "00:48",
    "channel": "TBS1",

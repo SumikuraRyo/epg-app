@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T04:51:44+09:00",
+ "generated_at": "2026-12-18T14:50:18+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
  "channel_count": 174,
  "channel_by_category": {
@@ -9,7 +9,7 @@
   "other": 0,
   "radio": 13
  },
- "programme_count": 28253,
+ "programme_count": 28556,
  "dates": [
   "2026-12-17",
   "2026-12-18",
@@ -30,7 +30,7 @@
   {
    "feed": "japanterebi",
    "channels": 158,
-   "programmes": 23329
+   "programmes": 22668
   }
  ],
  "radio": {
@@ -120,30 +120,30 @@
   ]
  },
  "genre": {
-  "total": 28253,
-  "with_category": 4459,
-  "category_rate": 15.8,
-  "with_genre": 19247,
-  "genre_rate": 68.1,
+  "total": 28556,
+  "with_category": 4458,
+  "category_rate": 15.6,
+  "with_genre": 19705,
+  "genre_rate": 69.0,
   "by_source": {
-   "feed": 4459,
-   "title": 7697,
-   "channel": 7091
+   "feed": 4458,
+   "title": 7654,
+   "channel": 7593
   },
   "by_bucket": {
-   "ニュース／報道": 2592,
-   "スポーツ": 3358,
-   "ドラマ": 2264,
+   "ニュース／報道": 2582,
+   "スポーツ": 3302,
+   "ドラマ": 2268,
    "映画": 1108,
    "アニメ／特撮": 2120,
    "バラエティ": 760,
-   "音楽": 1322,
-   "ドキュメンタリー／教養": 1542,
-   "情報／ワイドショー": 2934,
+   "音楽": 1306,
+   "ドキュメンタリー／教養": 1531,
+   "情報／ワイドショー": 2911,
    "趣味／教育": 413,
    "劇場／公演": 190,
-   "ショッピング": 644,
-   "その他": 9006
+   "ショッピング": 1214,
+   "その他": 8851
   },
   "by_channel_category": {
    "terrestrial": {
@@ -161,22 +161,22 @@
     "genre_rate": 54.9
    },
    "cs": {
-    "total": 21247,
-    "with_category": 3564,
-    "category_rate": 16.8,
-    "with_genre": 16585,
-    "genre_rate": 78.1
+    "total": 21550,
+    "with_category": 3563,
+    "category_rate": 16.5,
+    "with_genre": 17043,
+    "genre_rate": 79.1
    }
   }
  },
  "cast": {
-  "total": 31272,
-  "with_cast": 3783,
-  "cast_rate": 12.1,
+  "total": 31575,
+  "with_cast": 3785,
+  "cast_rate": 12.0,
   "tv": {
-   "total": 28253,
+   "total": 28556,
    "with_cast": 1470,
-   "cast_rate": 5.2,
+   "cast_rate": 5.1,
    "by_channel_category": {
     "terrestrial": {
      "total": 3493,
@@ -189,16 +189,16 @@
      "cast_rate": 1.0
     },
     "cs": {
-     "total": 21247,
+     "total": 21550,
      "with_cast": 1421,
-     "cast_rate": 6.7
+     "cast_rate": 6.6
     }
    }
   },
   "radio": {
    "total": 3019,
-   "with_cast": 2313,
-   "cast_rate": 76.6
+   "with_cast": 2315,
+   "cast_rate": 76.7
   }
  }
 }

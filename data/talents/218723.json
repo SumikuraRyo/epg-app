@@ -4,20 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-18T04:52:08+09:00",
- "tv_count": 32,
+ "fetched_at": "2026-12-18T14:50:39+09:00",
+ "tv_count": 31,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "ウィークリーランキング on YouTube▼EBiDAN、M!LK 他",
-   "date": "2026-12-18",
-   "start": "19:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQFCw9UAI",
-   "program_id": -1
-  },
   {
    "title": "バズリズム０２▼アーティストが自撮りした超貴重映像を一挙大公開！TＲEＡSＵＲE",
    "date": "2026-12-19",
@@ -109,7 +99,7 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂工事中🈑",
+   "title": "乃木坂工事中【恒例　爆笑Ｂ級ニュース大賞　貴重な動画も初出し！！】🈑",
    "date": "2026-12-21",
    "start": "00:15",
    "channel": "テレ東",
@@ -409,16 +399,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-17",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14324568",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-17",
    "start": "01:00",
@@ -426,6 +406,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280896",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14324568",
    "program_id": null
   },
   {
