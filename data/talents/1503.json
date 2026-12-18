@@ -4,20 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-17T20:26:50+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-18T04:52:37+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#189　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-18",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQEzDu0AI",
-   "program_id": -1
-  },
   {
    "title": "全力！脱力タイムズ　#228　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-18",
@@ -77,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgQYygMAM",
    "program_id": 968498
+  },
+  {
+   "title": "芸人総選挙２０２６★今夜7時〜3時間！MCくりぃむ有田哲平・千鳥大悟！芸人50名集結🈑",
+   "date": "2026-12-19",
+   "start": "15:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygUAM",
+   "program_id": 1021208
   },
   {
    "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
@@ -149,7 +149,7 @@
    "program_id": 1020976
   },
   {
-   "title": "くりぃむトーク！超体験！？グランプリ🈑",
+   "title": "くりぃむトーク！超体験！？グランプリ★浮所嵐大野ラスト公演秘話＆坂下隣に錦織圭🈑",
    "date": "2026-12-24",
    "start": "23:00",
    "channel": "フジテレビ",
@@ -157,6 +157,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQgYocAM",
    "program_id": 1010988
+  },
+  {
+   "title": "全力！脱力タイムズ【アインシュタイン稲田＆影山優佳、すごい方歌ってない⁉】🈑🈖",
+   "date": "2026-12-25",
+   "start": "23:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQgYsoAM",
+   "program_id": 239387
   }
  ]
 }

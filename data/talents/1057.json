@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-17T20:27:54+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-18T04:53:39+09:00",
+ "tv_count": 9,
  "radio_count": 0,
  "programs": [
   {
@@ -79,7 +79,7 @@
    "program_id": 150
   },
   {
-   "title": "ホンマでっか！？ＴＶ🈑",
+   "title": "超ホンマでっか！？ＴＶ◆初紅白モナキで１番好かれる男は誰？好感度診断２時間ＳＰ🈑",
    "date": "2026-12-23",
    "start": "21:00",
    "channel": "フジテレビ",
@@ -87,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdgQgfXcAM",
    "program_id": 1026
+  },
+  {
+   "title": "明石家サンタの史上最大のクリスマスプレゼントショー【生放送で豪華賞品プレゼント】",
+   "date": "2026-12-25",
+   "start": "00:25",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQgYooAM",
+   "program_id": 696007
   }
  ]
 }

@@ -4,19 +4,19 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-17T20:28:08+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-18T04:53:55+09:00",
+ "tv_count": 15,
  "radio_count": 4,
  "programs": [
   {
-   "title": "オードリーのNFL倶楽部 14[再]",
-   "date": "2026-12-18",
-   "start": "09:30",
-   "channel": "日テレジータス",
-   "genre": "スポーツ",
+   "title": "土スタ『１００カメ』特集▽ゲスト　オードリー春日俊彰🈑",
+   "date": "2026-12-19",
+   "start": "14:05",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQEB48cAI",
-   "program_id": -1
+   "event_url": "https://bangumi.org/tv_events/AmcgQAgacAM",
+   "program_id": 771589
   },
   {
    "title": "オードリー春日の知らない街で自腹せんべ【西武池袋線・江古田駅】強烈ママ登場🈡🈑",
@@ -127,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwEB5DoAI",
    "program_id": -1
+  },
+  {
+   "title": "オドぜひ年末ＳＰ２０２６　気づけばもう１５年だよ！同窓会ＳＰ🈑",
+   "date": "2026-12-25",
+   "start": "01:29",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQQL5gAM",
+   "program_id": 519849
+  },
+  {
+   "title": "オードリーのＮＦＬ倶楽部",
+   "date": "2026-12-25",
+   "start": "02:59",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQQLrQAM",
+   "program_id": 22975
   },
   {
    "title": "オードリーのNFL倶楽部 15[再]",

@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-17T20:27:02+09:00",
+ "fetched_at": "2026-12-18T04:52:49+09:00",
  "tv_count": 17,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かまいたちの知らんけど「かまいたち、ダイアン・ユースケ ほか」#184",
-   "date": "2026-12-18",
-   "start": "09:00",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQD-d-EAI",
-   "program_id": -1
-  },
-  {
-   "title": "かまいたちの知らんけど「ダイアン津田軍団バスツアー」#185",
-   "date": "2026-12-18",
-   "start": "10:30",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQD-d-MAI",
-   "program_id": -1
-  },
   {
    "title": "🈑かまいたちの掟 #242",
    "date": "2026-12-18",
@@ -47,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgD-eAAAI",
    "program_id": -1
+  },
+  {
+   "title": "芸人総選挙２０２６★今夜7時〜3時間！MCくりぃむ有田哲平・千鳥大悟！芸人50名集結🈑",
+   "date": "2026-12-19",
+   "start": "15:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmcgQYygUAM",
+   "program_id": 1021208
   },
   {
    "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
@@ -177,6 +167,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAD-eJIAI",
    "program_id": -1
+  },
+  {
+   "title": "🈑かまいたちの掟 #243",
+   "date": "2026-12-25",
+   "start": "22:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAEJpgUAE",
+   "program_id": 712591
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

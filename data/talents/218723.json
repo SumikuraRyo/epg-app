@@ -4,30 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-17T20:26:20+09:00",
- "tv_count": 34,
+ "fetched_at": "2026-12-18T04:52:08+09:00",
+ "tv_count": 32,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "ビルボードジャパンカウントダウン50▼EBiDAN、Ayumu Imazu 他",
-   "date": "2026-12-18",
-   "start": "04:00",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQFCw80AI",
-   "program_id": -1
-  },
-  {
-   "title": "シネマタイムプラス#154『人生を変えたコント』、舞台『千と千尋の神隠し』",
-   "date": "2026-12-18",
-   "start": "08:00",
-   "channel": "ミュージック・エア",
-   "genre": "映画",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcQFElgsAI",
-   "program_id": -1
-  },
   {
    "title": "ウィークリーランキング on YouTube▼EBiDAN、M!LK 他",
    "date": "2026-12-18",
@@ -127,16 +107,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcwFB4PcAI",
    "program_id": -1
-  },
-  {
-   "title": "情熱大陸【志田千陽／バドミントン▽波乱の再出発！コートに立ち続ける２９歳の闘い】",
-   "date": "2026-12-20",
-   "start": "23:30",
-   "channel": "TBS1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQYyj8AM",
-   "program_id": 427
   },
   {
    "title": "乃木坂工事中🈑",
@@ -279,7 +249,7 @@
    "program_id": 1020663
   },
   {
-   "title": "🈡＜木曜劇場＞波うららかに、めおと日和　＃１１🈑🈖",
+   "title": "🈡＜木曜劇場＞波うららかに、めおと日和　この日々に、幸あれ　＃１１🈑🈖",
    "date": "2026-12-24",
    "start": "22:00",
    "channel": "フジテレビ",
@@ -287,6 +257,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQgYoUAM",
    "program_id": 1010987
+  },
+  {
+   "title": "フレンチオンアイス　〜聖夜のＬｅｖｅｌ４〜",
+   "date": "2026-12-25",
+   "start": "00:15",
+   "channel": "フジテレビ",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQgfYgAM",
+   "program_id": 1020663
   },
   {
    "title": "ラーメンを食べる。 #10",
@@ -389,16 +369,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-15",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14323869",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-12-15",
    "start": "00:00",
@@ -406,6 +376,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280851",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-15",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14323869",
    "program_id": null
   },
   {
