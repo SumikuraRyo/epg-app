@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-18T20:28:20+09:00",
- "tv_count": 18,
+ "fetched_at": "2026-12-19T04:45:26+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "そこんトコロ　予習復習スペシャル【12月25日は３時間ＳＰ！過去最高お宝が出た！】🈑",
-   "date": "2026-12-19",
-   "start": "12:15",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQwKmEAM",
-   "program_id": 4057
-  },
   {
    "title": "さんま御殿‼傑作選！フィギュアスケート祭！坂本花織㊙ピンチ＆浅田姉妹ライバル心🈑",
    "date": "2026-12-19",
@@ -187,6 +177,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAQwIHAAM",
    "program_id": 129
+  },
+  {
+   "title": "氣志團万博2025 〜関東爆音パビリオン〜 初日 前編…",
+   "date": "2026-12-26",
+   "start": "12:00",
+   "channel": "WOWOWプラス",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQD8_bsAE",
+   "program_id": 1021392
+  },
+  {
+   "title": "所さん！事件ですよ　選　ブロッコリーで○○が激痛！？世界たんぱく質ウォーズ🈑",
+   "date": "2026-12-26",
+   "start": "18:05",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQQAB8oAM",
+   "program_id": 191811
   }
  ]
 }

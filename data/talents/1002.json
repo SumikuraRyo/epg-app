@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-18T20:28:52+09:00",
- "tv_count": 24,
+ "fetched_at": "2026-12-19T04:45:55+09:00",
+ "tv_count": 25,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "サタプラ🈑試して！あったかインナー★林遣都が動物カフェでメロメロ⁉★冬のヒット曲",
-   "date": "2026-12-19",
-   "start": "07:30",
-   "channel": "TBS1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQYyf0AM",
-   "program_id": 238623
-  },
   {
    "title": "土スタ『１００カメ』特集▽ゲスト　オードリー春日俊彰🈑",
    "date": "2026-12-19",
@@ -247,6 +237,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQAErMAM",
    "program_id": -1
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろSP【静岡県沼津駅】衝撃！9時間超えロケ🈑",
+   "date": "2026-12-26",
+   "start": "22:00",
+   "channel": "ＢＳテレ東４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQCrLbkBQ",
+   "program_id": 966318
+  },
+  {
+   "title": "オードリー春日の知らない街で自腹せんべろSP【静岡県沼津駅】衝撃！9時間超えロケ🈑",
+   "date": "2026-12-26",
+   "start": "22:00",
+   "channel": "ＢＳテレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQCrLbkAE",
+   "program_id": 898418
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",

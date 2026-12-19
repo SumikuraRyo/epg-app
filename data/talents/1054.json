@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-18T20:27:58+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-19T04:45:03+09:00",
+ "tv_count": 8,
  "radio_count": 2,
  "programs": [
   {
@@ -67,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAQQL60AM",
    "program_id": 167882
+  },
+  {
+   "title": "ジョブチューン★スシロー特別ネタ&コンビニ3社・人気スイーツ一斉ジャッジ！🈑🈓",
+   "date": "2026-12-26",
+   "start": "17:21",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQQYyxkAM",
+   "program_id": 18153
   },
   {
    "title": "サクサクヒムヒム　☆推しの降る夜☆SnowMan佐久間×バナナマン日村のWMC🈑",

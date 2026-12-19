@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-18T20:26:49+09:00",
+ "fetched_at": "2026-12-19T04:43:56+09:00",
  "tv_count": 8,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "そこんトコロ　予習復習スペシャル【12月25日は３時間ＳＰ！過去最高お宝が出た！】🈑",
-   "date": "2026-12-19",
-   "start": "12:15",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQwKmEAM",
-   "program_id": 4057
-  },
   {
    "title": "沼にハマってきいてみた　ハマったさん大集合！聖なる夜のコラボパーティー🈑",
    "date": "2026-12-19",
@@ -87,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQIBCkAM",
    "program_id": 537554
+  },
+  {
+   "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP🈑",
+   "date": "2026-12-26",
+   "start": "02:20",
+   "channel": "TBS1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQQYy1kAM",
+   "program_id": 951333
   },
   {
    "title": "ラランド・ツキの兎",

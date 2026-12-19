@@ -4,8 +4,8 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-18T20:28:28+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-19T04:45:33+09:00",
+ "tv_count": 3,
  "radio_count": 0,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAQoGSsAM",
    "program_id": 38
+  },
+  {
+   "title": "🈙ＨＥＲＯ（２００７）🅍🈑",
+   "date": "2026-12-26",
+   "start": "08:45",
+   "channel": "WOWOWシネマ",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQDBJI4AE",
+   "program_id": 365334
   }
  ]
 }

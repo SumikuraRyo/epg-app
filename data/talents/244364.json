@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-18T20:28:44+09:00",
+ "fetched_at": "2026-12-19T04:45:47+09:00",
  "tv_count": 12,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "霜降り明星せいやのスーパーキングTV　★ボル姉さんがねば〜る君に弟子入り！",
-   "date": "2026-12-19",
-   "start": "08:00",
-   "channel": "TOKYO MX1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amclw4ui0AM",
-   "program_id": 984975
-  },
   {
    "title": "ミラモンＧＯＬＤ🈑",
    "date": "2026-12-20",
@@ -129,6 +119,16 @@
    "program_id": 984975
   },
   {
+   "title": "大晦日は新しいカギＳＰ！🈑",
+   "date": "2026-12-26",
+   "start": "10:25",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQQgfZgAM",
+   "program_id": 1021423
+  },
+  {
    "title": "ケンドーコバヤシとハリウッドザコシショウ ザ・ラジオショー（14時台）",
    "date": "2026-12-18",
    "start": "14:00",
@@ -159,16 +159,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-26",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281108",
-   "program_id": null
-  },
-  {
    "title": "霜降り明星のオールナイトニッポン",
    "date": "2026-12-26",
    "start": "01:00",
@@ -176,6 +166,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14362354",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-26",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281108",
    "program_id": null
   }
  ]

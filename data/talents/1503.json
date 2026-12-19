@@ -4,20 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-18T20:27:29+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-19T04:44:35+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#210　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-19",
-   "start": "06:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgEzDwkAI",
-   "program_id": -1
-  },
   {
    "title": "「ウンナンの気分は上々。」２２日火曜よる１０時〜２時間ＳＰ＆京本大我が初参戦！🈑",
    "date": "2026-12-19",
@@ -92,21 +82,21 @@
    "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
    "date": "2026-12-24",
    "start": "21:00",
-   "channel": "ＢＳ日テレ ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwCNTEABQ",
-   "program_id": 1020976
-  },
-  {
-   "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
-   "date": "2026-12-24",
-   "start": "21:00",
    "channel": "BS日テレ",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwCNTEAAE",
    "program_id": 1021058
+  },
+  {
+   "title": "有田・泰造のサウラーな人生▽サウナ・ラーメンを極めた偏愛家の人生に密着",
+   "date": "2026-12-24",
+   "start": "21:00",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwCNTEABQ",
+   "program_id": 1020976
   },
   {
    "title": "くりぃむトーク！超体験！？グランプリ★浮所嵐大野ラスト公演秘話＆坂下隣に錦織圭🈑",
