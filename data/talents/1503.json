@@ -4,40 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-19T04:44:35+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-19T13:59:23+09:00",
+ "tv_count": 10,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "「ウンナンの気分は上々。」２２日火曜よる１０時〜２時間ＳＰ＆京本大我が初参戦！🈑",
-   "date": "2026-12-19",
-   "start": "14:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQYygMAM",
-   "program_id": 968498
-  },
-  {
-   "title": "芸人総選挙２０２６★今夜7時〜3時間！MCくりぃむ有田哲平・千鳥大悟！芸人50名集結🈑",
-   "date": "2026-12-19",
-   "start": "15:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQYygUAM",
-   "program_id": 1021208
-  },
-  {
-   "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
-   "date": "2026-12-19",
-   "start": "18:51",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
-   "program_id": 964759
-  },
   {
    "title": "全力！脱力タイムズ　#190　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-22",

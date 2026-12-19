@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-19T04:43:56+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-19T13:58:46+09:00",
+ "tv_count": 7,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "沼にハマってきいてみた　ハマったさん大集合！聖なる夜のコラボパーティー🈑",
-   "date": "2026-12-19",
-   "start": "20:00",
-   "channel": "NHKEテレ１東京",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQIgiYAM",
-   "program_id": 459947
-  },
   {
    "title": "ゴッドタン【マジギライ1/5　ラランド・ニシダ編】",
    "date": "2026-12-20",
@@ -86,7 +76,7 @@
    "genre": "ドラマ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQYy1kAM",
-   "program_id": 951333
+   "program_id": -1
   },
   {
    "title": "ラランド・ツキの兎",

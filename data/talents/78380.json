@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-19T04:44:55+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-19T13:59:44+09:00",
+ "tv_count": 2,
  "radio_count": 7,
  "programs": [
-  {
-   "title": "サンド＆芦田愛菜の博士ちゃん　２時間ＳＰ　初登場博士が姫路城の謎に挑む！🈑",
-   "date": "2026-12-19",
-   "start": "18:56",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQoEy4AM",
-   "program_id": 547812
-  },
   {
    "title": "かのサンド◆ホテル三日月で爆笑大忘年会！伊達さんの復帰祝い！大宴会＆絶品グルメ🈑",
    "date": "2026-12-20",
@@ -36,7 +26,7 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQYyxQAM",
-   "program_id": 926580
+   "program_id": 1021570
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

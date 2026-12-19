@@ -4,50 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-19T04:44:05+09:00",
- "tv_count": 32,
+ "fetched_at": "2026-12-19T13:58:53+09:00",
+ "tv_count": 28,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season２ #1",
-   "date": "2026-12-19",
-   "start": "15:00",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgEtkHEAI",
-   "program_id": -1
-  },
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season２ #2",
-   "date": "2026-12-19",
-   "start": "15:30",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgEtkHIAI",
-   "program_id": -1
-  },
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season２ #3",
-   "date": "2026-12-19",
-   "start": "16:00",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgEtkHMAI",
-   "program_id": -1
-  },
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season２ #4",
-   "date": "2026-12-19",
-   "start": "16:30",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgEtkHQAI",
-   "program_id": -1
-  },
   {
    "title": "【集中放送】ラーメンを食べる。 #18",
    "date": "2026-12-20",
@@ -399,16 +359,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-17",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280896",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-17",
    "start": "01:00",
@@ -416,6 +366,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14324568",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280896",
    "program_id": null
   },
   {

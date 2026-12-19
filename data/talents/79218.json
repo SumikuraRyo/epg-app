@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-19T04:44:48+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-19T13:59:36+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "芸人総選挙２０２６★今夜7時〜3時間！MCくりぃむ有田哲平・千鳥大悟！芸人50名集結🈑",
-   "date": "2026-12-19",
-   "start": "15:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQYygUAM",
-   "program_id": 1021208
-  },
-  {
-   "title": "芸人総選挙２０２６★MCくりぃむ有田哲平・千鳥大悟！今年日本一面白かった芸人決定",
-   "date": "2026-12-19",
-   "start": "18:51",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQYygwAM",
-   "program_id": 964759
-  },
   {
    "title": "かまいガチ　傑作選【来週水曜夜は「ちょうど５ｋｇ太るねん」三つ巴１時間ＳＰ！】🈑",
    "date": "2026-12-19",

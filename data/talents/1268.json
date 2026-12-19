@@ -4,40 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-19T04:45:26+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-12-19T14:00:14+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "さんま御殿‼傑作選！フィギュアスケート祭！坂本花織㊙ピンチ＆浅田姉妹ライバル心🈑",
-   "date": "2026-12-19",
-   "start": "13:30",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQQLvQAM",
-   "program_id": 2790
-  },
-  {
-   "title": "所さん！事件ですよ　選　１枚３５００万円！世界で争奪戦“マンガの原画”🈑",
-   "date": "2026-12-19",
-   "start": "18:05",
-   "channel": "NHK総合1・東京",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQAgasAM",
-   "program_id": 191811
-  },
-  {
-   "title": "所さんの世田谷ベース　第306回「叩けば何かが生まれるさ。」🈑",
-   "date": "2026-12-19",
-   "start": "22:00",
-   "channel": "BSフジ・181",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgC1O3cAE",
-   "program_id": 15894
-  },
   {
    "title": "新浜レオン コンサートツアー2026 〜New Beginning〜",
    "date": "2026-12-19",
@@ -47,16 +17,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmcgFJ9MUAI",
    "program_id": -1
-  },
-  {
-   "title": "所さんの世田谷ベース　第306回「叩けば何かが生まれるさ。」🈑",
-   "date": "2026-12-19",
-   "start": "22:00",
-   "channel": "ＢＳフジ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgC1O3cBQ",
-   "program_id": 484815
   },
   {
    "title": "所さんの目がテン！🈑所さん＆民生さん＆トータスさん・収穫祭ラストに熱唱！",
