@@ -4,8 +4,8 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-19T13:58:53+09:00",
- "tv_count": 28,
+ "fetched_at": "2026-12-19T19:40:18+09:00",
+ "tv_count": 30,
  "radio_count": 20,
  "programs": [
   {
@@ -289,6 +289,26 @@
    "program_id": -1
   },
   {
+   "title": "Spicy Sessions -THE LIVE- 2026 with 松崎しげる・真山りか&安本彩花",
+   "date": "2026-12-27",
+   "start": "01:00",
+   "channel": "TBSチャンネル1",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoTbQAI",
+   "program_id": -1
+  },
+  {
+   "title": "VIVANT AKASAKA MISSION",
+   "date": "2026-12-27",
+   "start": "21:45",
+   "channel": "TBSチャンネル2",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEpYSQAI",
+   "program_id": -1
+  },
+  {
    "title": "乃木坂46の「の」",
    "date": "2026-12-13",
    "start": "18:00",
@@ -359,16 +379,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-17",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14324568",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-17",
    "start": "01:00",
@@ -376,6 +386,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280896",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14324568",
    "program_id": null
   },
   {
@@ -459,16 +479,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-24",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14357392",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-24",
    "start": "01:00",
@@ -476,6 +486,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281065",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-24",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14357392",
    "program_id": null
   },
   {

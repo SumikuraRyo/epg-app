@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-19T14:00:38+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-19T19:41:59+09:00",
+ "tv_count": 22,
  "radio_count": 5,
  "programs": [
   {
@@ -129,6 +129,106 @@
    "program_id": 1021423
   },
   {
+   "title": "ミラモンＧＯＬＤ🈑",
+   "date": "2026-12-27",
+   "start": "11:15",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQgYzgAM",
+   "program_id": 921819
+  },
+  {
+   "title": "🈟テセウスの船 #1🈑",
+   "date": "2026-12-27",
+   "start": "11:30",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjEAI",
+   "program_id": -1
+  },
+  {
+   "title": "テセウスの船 #2🈑",
+   "date": "2026-12-27",
+   "start": "12:45",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjIAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥のクセがスゴいネタGP　#6　　人気芸人たちが“クセがスゴいネタ”を披露！",
+   "date": "2026-12-27",
+   "start": "13:25",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEzD_0AI",
+   "program_id": -1
+  },
+  {
+   "title": "テセウスの船 #3🈑",
+   "date": "2026-12-27",
+   "start": "13:50",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjMAI",
+   "program_id": -1
+  },
+  {
+   "title": "テセウスの船 #6🈑",
+   "date": "2026-12-27",
+   "start": "16:20",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjYAI",
+   "program_id": -1
+  },
+  {
+   "title": "テセウスの船 #7🈑",
+   "date": "2026-12-27",
+   "start": "17:10",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjcAI",
+   "program_id": -1
+  },
+  {
+   "title": "テセウスの船 #8🈑",
+   "date": "2026-12-27",
+   "start": "18:00",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjgAI",
+   "program_id": -1
+  },
+  {
+   "title": "テセウスの船 #9🈑",
+   "date": "2026-12-27",
+   "start": "18:50",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjkAI",
+   "program_id": -1
+  },
+  {
+   "title": "🈡テセウスの船 #10🈑",
+   "date": "2026-12-27",
+   "start": "19:40",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEoYjoAI",
+   "program_id": -1
+  },
+  {
    "title": "ケンドーコバヤシとハリウッドザコシショウ ザ・ラジオショー（14時台）",
    "date": "2026-12-18",
    "start": "14:00",
@@ -136,16 +236,6 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14389507",
-   "program_id": null
-  },
-  {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-19",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280939",
    "program_id": null
   },
   {
@@ -160,12 +250,12 @@
   },
   {
    "title": "オールナイトニッポン",
-   "date": "2026-12-26",
+   "date": "2026-12-19",
    "start": "01:00",
    "channel": "LuckyFM 茨城放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281108",
+   "event_url": "https://bangumi.org/radio_events/r_14280939",
    "program_id": null
   },
   {
@@ -176,6 +266,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14362354",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-26",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281108",
    "program_id": null
   }
  ]

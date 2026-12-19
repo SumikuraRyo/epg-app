@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-19T13:59:08+09:00",
+ "fetched_at": "2026-12-19T19:40:32+09:00",
  "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ゴッドタン【マジギライ1/5　ラランド・ニシダ編】",
-   "date": "2026-12-20",
-   "start": "02:10",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQwH1IAM",
-   "program_id": 2720
-  },
   {
    "title": "家、ついて行ってイイですか？予習復習スペシャル　最新作は今夜8時50分！🈑",
    "date": "2026-12-20",
@@ -107,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQQL8QAM",
    "program_id": 4368
+  },
+  {
+   "title": "ゴッドタン",
+   "date": "2026-12-27",
+   "start": "01:45",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQwIMkAM",
+   "program_id": 2720
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

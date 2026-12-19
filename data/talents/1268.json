@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-19T14:00:14+09:00",
+ "fetched_at": "2026-12-19T19:41:35+09:00",
  "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "新浜レオン コンサートツアー2026 〜New Beginning〜",
-   "date": "2026-12-19",
-   "start": "22:00",
-   "channel": "歌謡ポップス",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgFJ9MUAI",
-   "program_id": -1
-  },
   {
    "title": "所さんの目がテン！🈑所さん＆民生さん＆トータスさん・収穫祭ラストに熱唱！",
    "date": "2026-12-20",
@@ -157,6 +147,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQAB8oAM",
    "program_id": 191811
+  },
+  {
+   "title": "ポツンと一軒家　３時間ＳＰ🈑",
+   "date": "2026-12-27",
+   "start": "18:04",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQoGzIAM",
+   "program_id": 473063
   }
  ]
 }

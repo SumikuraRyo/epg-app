@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-19T13:59:36+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-19T19:40:59+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かまいガチ　傑作選【来週水曜夜は「ちょうど５ｋｇ太るねん」三つ巴１時間ＳＰ！】🈑",
-   "date": "2026-12-19",
-   "start": "23:00",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcgQoEy8AM",
-   "program_id": 687002
-  },
   {
    "title": "一茂×かまいたちゲンバ▼神田明神&創作フレンチコース！放送１００回記念のゲンバ🈑",
    "date": "2026-12-20",
@@ -146,6 +136,36 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQD-eLAAI",
+   "program_id": -1
+  },
+  {
+   "title": "一茂×かまいたちゲンバ🈑",
+   "date": "2026-12-27",
+   "start": "10:25",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQQL-oAM",
+   "program_id": 897923
+  },
+  {
+   "title": "千鳥のクセがスゴいネタGP　#4　　人気芸人たちが“クセがスゴいネタ”を披露！",
+   "date": "2026-12-27",
+   "start": "12:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEzD_sAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥のクセがスゴいネタGP　#7",
+   "date": "2026-12-27",
+   "start": "14:05",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegEzD_4AI",
    "program_id": -1
   },
   {
