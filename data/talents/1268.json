@@ -4,60 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-20T04:33:46+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-20T14:16:03+09:00",
+ "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ポツンと一軒家　傑作選　瓜二つの亡父から継いだ７種類の古代米とは？🈑",
-   "date": "2026-12-20",
-   "start": "13:55",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQoFCwAM",
-   "program_id": 443809
-  },
-  {
-   "title": "所さん！事件ですよＳＰ　地球からチョコが消える！？　カカオショック🈑🈞",
-   "date": "2026-12-20",
-   "start": "15:05",
-   "channel": "NHK総合1・東京",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQACUgAM",
-   "program_id": 718659
-  },
-  {
-   "title": "八代亜紀、天童よしみ ほか「YouTube再生回数に注目」MV特集２◆歌謡決定版",
-   "date": "2026-12-20",
-   "start": "16:00",
-   "channel": "歌謡ポップス",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwFJ9NUAI",
-   "program_id": -1
-  },
-  {
-   "title": "🈑大改造！！劇的ビフォーアフター　「光を閉ざした家」",
-   "date": "2026-12-20",
-   "start": "16:00",
-   "channel": "BS朝日1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwCXMxcAE",
-   "program_id": 22288
-  },
-  {
-   "title": "🈑大改造！！劇的ビフォーアフター　「光を閉ざした家」",
-   "date": "2026-12-20",
-   "start": "16:00",
-   "channel": "ＢＳ朝日 ４Ｋ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwCXMxcBQ",
-   "program_id": 484324
-  },
   {
    "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆Ｍ！ＬＫ塩﨑＆豪華ゲストお祝い！🈑",
    "date": "2026-12-22",

@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-20T04:33:09+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-20T14:15:23+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "Ｍ－１グランプリ２０２６　最多12663組！22代目の漫才日本一は？賞金は誰の手に🈓🈑",
-   "date": "2026-12-20",
-   "start": "18:30",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQoFDEAM",
-   "program_id": 1020406
-  },
-  {
-   "title": "千鳥の鬼レンチャン◆栄冠は誰の手に！？鬼レンアワード２０２６🈑",
-   "date": "2026-12-20",
-   "start": "19:00",
-   "channel": "フジテレビ",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQgYXgAM",
-   "program_id": 613111
-  },
   {
    "title": "🈑かまいたちの掟 #242",
    "date": "2026-12-21",

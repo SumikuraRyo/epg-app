@@ -4,40 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-20T04:32:26+09:00",
- "tv_count": 32,
+ "fetched_at": "2026-12-20T14:14:40+09:00",
+ "tv_count": 29,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "【集中放送】ラーメンを食べる。 #18",
-   "date": "2026-12-20",
-   "start": "15:00",
-   "channel": "ＭＯＮＤＯ ＴＶ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwEnryoAI",
-   "program_id": -1
-  },
-  {
-   "title": "【MTV独占】乃木坂46 井上和 ボカロライブ特番▼密着＆インタビュー",
-   "date": "2026-12-20",
-   "start": "20:00",
-   "channel": "MTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwFDi0AAI",
-   "program_id": -1
-  },
-  {
-   "title": "乃木坂46 スペシャル",
-   "date": "2026-12-20",
-   "start": "22:00",
-   "channel": "MusicJapan",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwFB4PcAI",
-   "program_id": -1
-  },
   {
    "title": "乃木坂工事中【恒例　爆笑Ｂ級ニュース大賞　貴重な動画も初出し！！】🈑",
    "date": "2026-12-21",
