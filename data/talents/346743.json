@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-20T14:14:31+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-20T19:53:39+09:00",
+ "tv_count": 10,
  "radio_count": 3,
  "programs": [
   {
@@ -77,6 +77,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegQYy10AM",
    "program_id": 951333
+  },
+  {
+   "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP🈑",
+   "date": "2026-12-28",
+   "start": "00:55",
+   "channel": "TBS1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQYy18AM",
+   "program_id": -1
+  },
+  {
+   "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP🈑",
+   "date": "2026-12-28",
+   "start": "04:00",
+   "channel": "TBS1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQYy2EAM",
+   "program_id": -1
+  },
+  {
+   "title": "クラシックＴＶ「魅惑のひんやりサウンド　グリーグ」🈑🈞",
+   "date": "2026-12-28",
+   "start": "14:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQIDaQAM",
+   "program_id": 540380
   },
   {
    "title": "ラランド・ツキの兎",

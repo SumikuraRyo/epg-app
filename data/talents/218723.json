@@ -4,20 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-20T14:14:40+09:00",
- "tv_count": 29,
+ "fetched_at": "2026-12-20T19:53:47+09:00",
+ "tv_count": 30,
  "radio_count": 20,
  "programs": [
-  {
-   "title": "乃木坂工事中【恒例　爆笑Ｂ級ニュース大賞　貴重な動画も初出し！！】🈑",
-   "date": "2026-12-21",
-   "start": "00:15",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAQwH30AM",
-   "program_id": 241078
-  },
   {
    "title": "シネマタイムプラス#154『人生を変えたコント』、舞台『千と千尋の神隠し』",
    "date": "2026-12-21",
@@ -299,14 +289,24 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂46の「の」",
-   "date": "2026-12-13",
-   "start": "18:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14307244",
-   "program_id": null
+   "title": "乃木坂工事中🈑",
+   "date": "2026-12-28",
+   "start": "01:15",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQwIP4AM",
+   "program_id": 241078
+  },
+  {
+   "title": "あなたの推し曲は!? エムオン!リクエストアワー▼櫻坂46、BE:FIRST 他",
+   "date": "2026-12-28",
+   "start": "20:00",
+   "channel": "エムオン!",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewFFmXsAI",
+   "program_id": -1
   },
   {
    "title": "レコメン！ 22時～23時",
@@ -369,16 +369,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-17",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14324568",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-17",
    "start": "01:00",
@@ -386,6 +376,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280896",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14324568",
    "program_id": null
   },
   {
@@ -496,6 +496,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14363215",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46の「の」",
+   "date": "2026-12-27",
+   "start": "18:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14372162",
    "program_id": null
   }
  ]

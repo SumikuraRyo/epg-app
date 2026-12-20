@@ -4,20 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-20T14:15:41+09:00",
+ "fetched_at": "2026-12-20T19:54:46+09:00",
  "tv_count": 5,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "乃木坂工事中【恒例　爆笑Ｂ級ニュース大賞　貴重な動画も初出し！！】🈑",
-   "date": "2026-12-21",
-   "start": "00:15",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAQwH30AM",
-   "program_id": 241078
-  },
   {
    "title": "アドベンチャー・タイム #35(二)",
    "date": "2026-12-21",
@@ -57,6 +47,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQQL9UAM",
    "program_id": 882860
+  },
+  {
+   "title": "乃木坂工事中🈑",
+   "date": "2026-12-28",
+   "start": "01:15",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQwIP4AM",
+   "program_id": 241078
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

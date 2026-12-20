@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-20T14:16:03+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-20T19:55:10+09:00",
+ "tv_count": 12,
  "radio_count": 0,
  "programs": [
   {
@@ -117,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegQoGzIAM",
    "program_id": 473063
+  },
+  {
+   "title": "🈑Shimura X【セレクト】#21-22",
+   "date": "2026-12-28",
+   "start": "10:50",
+   "channel": "ファミリー劇場",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewEl1XEAI",
+   "program_id": -1
   }
  ]
 }

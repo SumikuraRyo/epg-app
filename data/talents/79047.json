@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-20T14:15:19+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-20T19:54:25+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥の相席食堂 #295",
-   "date": "2026-12-21",
-   "start": "01:00",
-   "channel": "スカイA",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAD6d3sAI",
-   "program_id": -1
-  },
-  {
-   "title": "[初]千鳥の相席食堂 #353",
-   "date": "2026-12-21",
-   "start": "02:00",
-   "channel": "スカイA",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAD6d3wAI",
-   "program_id": -1
-  },
   {
    "title": "「大悟の芸人領収書」賞レース王者その後SP＆ドラマDEEP「十六夜膳房」＃11🈑",
    "date": "2026-12-21",
@@ -166,6 +146,36 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegEzD_4AI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥の相席食堂 #353",
+   "date": "2026-12-28",
+   "start": "01:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewD6eEgAI",
+   "program_id": -1
+  },
+  {
+   "title": "[初]千鳥の相席食堂 #354",
+   "date": "2026-12-28",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewD6eEkAI",
+   "program_id": -1
+  },
+  {
+   "title": "華◆FILTER　私と彼の複雑な事情＃２６［字］",
+   "date": "2026-12-28",
+   "start": "05:00",
+   "channel": "LaLaTV",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewE6dyMAI",
    "program_id": -1
   }
  ]
