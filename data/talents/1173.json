@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-19T19:40:32+09:00",
+ "fetched_at": "2026-12-20T04:32:42+09:00",
  "tv_count": 10,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "家、ついて行ってイイですか？予習復習スペシャル　最新作は今夜8時50分！🈑",
-   "date": "2026-12-20",
-   "start": "12:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQwJUcAM",
-   "program_id": 381105
-  },
   {
    "title": "家、ついて行ってイイですか？【涙腺崩壊SP】妻の余命宣告…最期を看取った夫の想い🈑",
    "date": "2026-12-20",
@@ -107,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegQwIMkAM",
    "program_id": 2720
+  },
+  {
+   "title": "家、ついて行ってイイですか？4時間SP★大間でマグロ漁＆路上生活のオンナと老人🈑🈓",
+   "date": "2026-12-27",
+   "start": "18:00",
+   "channel": "テレ東",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQwIPcAM",
+   "program_id": 149804
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

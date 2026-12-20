@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-19T19:42:06+09:00",
+ "fetched_at": "2026-12-20T04:34:19+09:00",
  "tv_count": 24,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "スクール革命！なぜそうなった？身近なモノの「由来」クイズ🈑",
-   "date": "2026-12-20",
-   "start": "11:45",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQQLxcAM",
-   "program_id": 2060
-  },
   {
    "title": "日向坂で会いましょう【帰ってきた！日向坂名言大賞】",
    "date": "2026-12-21",
@@ -207,6 +197,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQCrLbkAE",
    "program_id": 898418
+  },
+  {
+   "title": "ポケモンとどこいく！？【モナキ、なにわ男子が揃って登場！ほんまやで☆】🈑🈓",
+   "date": "2026-12-27",
+   "start": "07:30",
+   "channel": "テレ東",
+   "genre": "アニメ／特撮",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQwIOQAM",
+   "program_id": 716041
   },
   {
    "title": "スクール革命！🈑",

@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-19T19:40:54+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-20T04:33:04+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "いろはに千鳥🈑🅂🈞",
-   "date": "2026-12-20",
-   "start": "13:00",
-   "channel": "テレ玉1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amc3Q4IJoAM",
-   "program_id": 223511
-  },
   {
    "title": "千鳥の鬼レンチャン◆栄冠は誰の手に！？鬼レンアワード２０２６🈑",
    "date": "2026-12-20",
@@ -129,6 +119,16 @@
    "program_id": 999869
   },
   {
+   "title": "すっかり　にちようチャップリン★絶好調ヤッホイ＆都内限定コント！？ザ・マミィ🈑",
+   "date": "2026-12-27",
+   "start": "00:45",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQwIMUAM",
+   "program_id": 921796
+  },
+  {
    "title": "千鳥のクセがスゴいネタGP　#4　　人気芸人たちが“クセがスゴいネタ”を披露！",
    "date": "2026-12-27",
    "start": "12:00",
@@ -147,6 +147,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegEzD_wAI",
    "program_id": -1
+  },
+  {
+   "title": "いろはに千鳥🈑🅂🈞",
+   "date": "2026-12-27",
+   "start": "13:00",
+   "channel": "テレ玉1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmenQ4IlgAM",
+   "program_id": 223511
   },
   {
    "title": "千鳥のクセがスゴいネタGP　#6　　人気芸人たちが“クセがスゴいネタ”を披露！",

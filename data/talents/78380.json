@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-19T19:41:06+09:00",
+ "fetched_at": "2026-12-20T04:33:17+09:00",
  "tv_count": 3,
  "radio_count": 7,
  "programs": [
-  {
-   "title": "かのサンド◆ホテル三日月で爆笑大忘年会！伊達さんの復帰祝い！大宴会＆絶品グルメ🈑",
-   "date": "2026-12-20",
-   "start": "10:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQgYWsAM",
-   "program_id": 924003
-  },
   {
    "title": "大泉サンドの年2会★２７日夜９時から家族のために年末年始大買い出しスペシャル！🈑",
    "date": "2026-12-26",
@@ -36,7 +26,17 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegQoGzEAM",
-   "program_id": -1
+   "program_id": 479157
+  },
+  {
+   "title": "大泉サンドの年2会★家族のために年末年始大買い出し！コストコ＆ビックカメラ🈑🈓",
+   "date": "2026-12-27",
+   "start": "21:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQYy0kAM",
+   "program_id": 926580
   },
   {
    "title": "ナイツ ザ・ラジオショー（13時台）",

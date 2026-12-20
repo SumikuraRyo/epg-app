@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-19T19:40:59+09:00",
+ "fetched_at": "2026-12-20T04:33:09+09:00",
  "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "一茂×かまいたちゲンバ▼神田明神&創作フレンチコース！放送１００回記念のゲンバ🈑",
-   "date": "2026-12-20",
-   "start": "10:25",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmcwQQLxQAM",
-   "program_id": 897923
-  },
   {
    "title": "Ｍ－１グランプリ２０２６　最多12663組！22代目の漫才日本一は？賞金は誰の手に🈓🈑",
    "date": "2026-12-20",
@@ -139,7 +129,7 @@
    "program_id": -1
   },
   {
-   "title": "一茂×かまいたちゲンバ🈑",
+   "title": "一茂×かまいたちゲンバ▼外国人殺到の日本スニーカー＆忍者がもてなすコース料理🈑",
    "date": "2026-12-27",
    "start": "10:25",
    "channel": "日テレ1",
@@ -156,6 +146,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegEzD_sAI",
+   "program_id": -1
+  },
+  {
+   "title": "かまいまち　ＢＵ（仮）🈑",
+   "date": "2026-12-27",
+   "start": "13:40",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQgfY8AM",
    "program_id": -1
   },
   {
