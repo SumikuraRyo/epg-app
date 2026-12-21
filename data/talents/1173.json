@@ -4,10 +4,20 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-21T04:58:50+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-21T17:46:05+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
+  {
+   "title": "２０２６人に聞いた“グッときた”スポーツ名場面ＴＯＰ３０🈑",
+   "date": "2026-12-22",
+   "start": "19:30",
+   "channel": "NHK総合1・東京",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdQQAABMAM",
+   "program_id": 902811
+  },
   {
    "title": "おぎやはぎのハピキャン　〜名産品のブルーベリーを使った絶品パンケーキ〜🈑",
    "date": "2026-12-22",
@@ -67,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQQL8QAM",
    "program_id": 4368
+  },
+  {
+   "title": "手越×孝太郎の今こそ栓を抜く時だ▼酒好きMC再び！完全ノープラン最高のアテ探し旅🈑",
+   "date": "2026-12-26",
+   "start": "14:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQYyxEAM",
+   "program_id": -1
   },
   {
    "title": "ゴッドタン",

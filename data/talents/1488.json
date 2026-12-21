@@ -4,8 +4,8 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-21T04:58:43+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-21T17:45:58+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
   {
@@ -47,6 +47,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQgYocAM",
    "program_id": 1010988
+  },
+  {
+   "title": "太田上田　〜えなりかずきが２年ぶりにやってきた〜",
+   "date": "2026-12-29",
+   "start": "22:30",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfGw4BE8AM",
+   "program_id": 265621
   }
  ]
 }

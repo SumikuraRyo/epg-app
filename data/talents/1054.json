@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-21T04:59:34+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-21T17:46:48+09:00",
+ "tv_count": 7,
  "radio_count": 2,
  "programs": [
   {
@@ -19,7 +19,7 @@
    "program_id": 167882
   },
   {
-   "title": "ジョブチューン★スシロー特別ネタ&コンビニ3社・人気スイーツ一斉ジャッジ！🈑🈓",
+   "title": "ジョブチューン★スシロー年末特別ネタ＆5年ぶり！コンビニスイーツ3社ジャッジ！🈑🈓",
    "date": "2026-12-26",
    "start": "17:21",
    "channel": "TBS1",
@@ -67,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQwITwAM",
    "program_id": 36963
+  },
+  {
+   "title": "バナナサンドＳＰ🈖🈑🈓",
+   "date": "2026-12-29",
+   "start": "18:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQYy6EAM",
+   "program_id": 566326
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

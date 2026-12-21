@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-21T04:59:26+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-21T17:46:40+09:00",
+ "tv_count": 6,
  "radio_count": 7,
  "programs": [
   {
@@ -57,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQoHCEAM",
    "program_id": 438256
+  },
+  {
+   "title": "バナナサンドＳＰ🈖🈑🈓",
+   "date": "2026-12-29",
+   "start": "18:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQYy6EAM",
+   "program_id": 566326
   },
   {
    "title": "ナイツ ザ・ラジオショー（13時台）",

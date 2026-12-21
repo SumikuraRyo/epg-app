@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-21T04:59:56+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-21T17:47:10+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
   {
@@ -117,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegQoGzIAM",
    "program_id": 473063
+  },
+  {
+   "title": "おかべろ",
+   "date": "2026-12-28",
+   "start": "02:50",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQgY08AM",
+   "program_id": 346443
   },
   {
    "title": "🈑Shimura X【セレクト】#21-22",

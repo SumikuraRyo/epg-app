@@ -4,40 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-21T04:58:36+09:00",
- "tv_count": 30,
+ "fetched_at": "2026-12-21T17:45:51+09:00",
+ "tv_count": 26,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "ＣＤＴＶライブ！ライブ！クリスマス 年間ランキングFes.🈑🈓",
-   "date": "2026-12-21",
-   "start": "18:00",
-   "channel": "TBS1",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAQYymEAM",
-   "program_id": 581065
-  },
-  {
-   "title": "【集中放送】ラーメンを食べる。 #18",
-   "date": "2026-12-21",
-   "start": "19:30",
-   "channel": "ＭＯＮＤＯ ＴＶ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAEnr1IAI",
-   "program_id": -1
-  },
-  {
-   "title": "フレンチオンアイス　〜聖夜のＬｅｖｅｌ４〜",
-   "date": "2026-12-22",
-   "start": "00:15",
-   "channel": "フジテレビ",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQgfYAAM",
-   "program_id": 1020663
-  },
   {
    "title": "ウィークリーランキング on YouTube▼EBiDAN、M!LK 他",
    "date": "2026-12-22",
@@ -47,16 +17,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQFCw_UAI",
    "program_id": -1
-  },
-  {
-   "title": "乃木坂スター誕生！SIX　＃75　全員サンタ姿でクリスマスSP！",
-   "date": "2026-12-22",
-   "start": "01:29",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQQL0QAM",
-   "program_id": 925690
   },
   {
    "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆Ｍ！ＬＫ塩﨑＆豪華ゲストお祝い！🈑",
@@ -309,46 +269,6 @@
    "program_id": -1
   },
   {
-   "title": "レコメン！ 22時～23時",
-   "date": "2026-12-14",
-   "start": "22:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14323867",
-   "program_id": null
-  },
-  {
-   "title": "レコメン！ 23時～24時",
-   "date": "2026-12-14",
-   "start": "23:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14323868",
-   "program_id": null
-  },
-  {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-15",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14323869",
-   "program_id": null
-  },
-  {
-   "title": "レコメン！",
-   "date": "2026-12-15",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280851",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46 柴田柚菜のDreaming time",
    "date": "2026-12-15",
    "start": "23:00",
@@ -469,16 +389,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-24",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14357392",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-24",
    "start": "01:00",
@@ -486,6 +396,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281065",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-24",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14357392",
    "program_id": null
   },
   {
@@ -516,6 +436,46 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14372162",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 22時～23時",
+   "date": "2026-12-28",
+   "start": "22:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14390154",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 23時～24時",
+   "date": "2026-12-28",
+   "start": "23:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14390155",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-29",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14390156",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2026-12-29",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14384598",
    "program_id": null
   }
  ]

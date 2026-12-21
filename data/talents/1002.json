@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-21T05:00:26+09:00",
- "tv_count": 26,
+ "fetched_at": "2026-12-21T17:47:41+09:00",
+ "tv_count": 27,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-22",
-   "start": "02:17",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQADkYAM",
-   "program_id": -1
-  },
   {
    "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
    "date": "2026-12-22",
@@ -159,6 +149,16 @@
    "program_id": -1
   },
   {
+   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
+   "date": "2026-12-26",
+   "start": "09:28",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQAIDIAM",
+   "program_id": -1
+  },
+  {
    "title": "オードリー春日の知らない街で自腹せんべろSP【静岡県沼津駅】衝撃！9時間超えロケ🈑",
    "date": "2026-12-26",
    "start": "22:00",
@@ -207,6 +207,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegE83bcAI",
    "program_id": -1
+  },
+  {
+   "title": "有吉ぃぃeeeee！【ファミ通編集者が本気で厳選】お年玉で絶対買うべきゲーム12選🈑",
+   "date": "2026-12-27",
+   "start": "22:15",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQwIPkAM",
+   "program_id": 477624
   },
   {
    "title": "アガサ・クリスティー ゼロ時間へ #2 🈑",
@@ -269,16 +279,6 @@
    "program_id": -1
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-20",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14334410",
-   "program_id": null
-  },
-  {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
    "date": "2026-12-20",
    "start": "01:00",
@@ -286,6 +286,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280959",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-20",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14334410",
    "program_id": null
   },
   {

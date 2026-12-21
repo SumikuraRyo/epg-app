@@ -4,8 +4,8 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-21T04:59:05+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-21T17:46:20+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
   {
@@ -127,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQgfawAM",
    "program_id": 1021879
+  },
+  {
+   "title": "全力！脱力タイムズ　#195　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-29",
+   "start": "05:28",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAEzED8AI",
+   "program_id": -1
   }
  ]
 }

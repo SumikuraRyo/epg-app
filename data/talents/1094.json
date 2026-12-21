@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-21T04:59:41+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-21T17:46:55+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉ゼミ×有吉の壁　合体年末４時間ＳＰ🈑",
-   "date": "2026-12-21",
-   "start": "19:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAQQLz0AM",
-   "program_id": 1020508
-  },
   {
    "title": "有吉くんの正直さんぽ　#338「とんかつサミット」",
    "date": "2026-12-22",
@@ -89,7 +79,7 @@
    "program_id": 313841
   },
   {
-   "title": "有吉ぃぃｅｅｅｅｅ！〜そうだ！今からお前んチでゲームしない？🈑",
+   "title": "有吉ぃぃeeeee！【ファミ通編集者が本気で厳選】お年玉で絶対買うべきゲーム12選🈑",
    "date": "2026-12-27",
    "start": "22:15",
    "channel": "テレ東",
@@ -127,6 +117,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQgfagAM",
    "program_id": 1021884
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#344「石神井公園」",
+   "date": "2026-12-29",
+   "start": "06:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAEzEEAAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#345「奥浅草」",
+   "date": "2026-12-29",
+   "start": "07:15",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAEzEEEAI",
+   "program_id": -1
   }
  ]
 }

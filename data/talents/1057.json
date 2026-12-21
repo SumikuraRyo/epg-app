@@ -4,20 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-21T05:00:11+09:00",
+ "fetched_at": "2026-12-21T17:47:25+09:00",
  "tv_count": 4,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ホンマでっか！？ＴＶ水曜９時は２時間ＳＰモナキはなぜ好かれるのか？緊急診断！🈑",
-   "date": "2026-12-21",
-   "start": "22:54",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAQgYcIAM",
-   "program_id": -1
-  },
   {
    "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆Ｍ！ＬＫ塩﨑＆豪華ゲストお祝い！🈑",
    "date": "2026-12-22",
@@ -47,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAQgYooAM",
    "program_id": 696007
+  },
+  {
+   "title": "古畑任三郎（第２シリーズ）＜デジタルリマスター版＞ #1-#5 ※#4は放送なし",
+   "date": "2026-12-29",
+   "start": "09:45",
+   "channel": "日本映画専門ｃｈ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAEkBoUAI",
+   "program_id": -1
   }
  ]
 }

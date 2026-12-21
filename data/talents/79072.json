@@ -4,20 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-21T05:00:34+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-21T17:47:48+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ダイアンのガチで！ごめんやす▽最高に美味しいチーズを作りませんか？",
-   "date": "2026-12-21",
-   "start": "23:30",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdGw4An8AM",
-   "program_id": 717027
-  },
   {
    "title": "ダイアンのガチで！ごめんやす　★コーヒーの概念が変わります！",
    "date": "2026-12-22",
@@ -130,22 +120,22 @@
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
-   "date": "2026-12-14",
-   "start": "23:30",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14324496",
-   "program_id": null
-  },
-  {
-   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
    "date": "2026-12-21",
    "start": "23:30",
    "channel": "TBSラジオ",
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14347433",
+   "program_id": null
+  },
+  {
+   "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
+   "date": "2026-12-28",
+   "start": "23:30",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14391451",
    "program_id": null
   }
  ]
