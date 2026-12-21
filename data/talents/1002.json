@@ -4,8 +4,8 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-20T19:55:41+09:00",
- "tv_count": 25,
+ "fetched_at": "2026-12-21T05:00:26+09:00",
+ "tv_count": 26,
  "radio_count": 4,
  "programs": [
   {
@@ -259,14 +259,14 @@
    "program_id": -1
   },
   {
-   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-20",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280959",
-   "program_id": null
+   "title": "明日はシンギュラ　▽１２月２９日放送！あの・浮所らがＡＩ大喜利＆おヨネ新企画🈑",
+   "date": "2026-12-28",
+   "start": "22:54",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQgY44AM",
+   "program_id": -1
   },
   {
    "title": "オードリーのオールナイトニッポン",
@@ -280,12 +280,12 @@
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
+   "date": "2026-12-20",
    "start": "01:00",
    "channel": "LuckyFM 茨城放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281128",
+   "event_url": "https://bangumi.org/radio_events/r_14280959",
    "program_id": null
   },
   {
@@ -296,6 +296,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14366269",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-12-27",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281128",
    "program_id": null
   }
  ]

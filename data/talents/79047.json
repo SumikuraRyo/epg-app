@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-20T19:54:25+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-21T04:59:13+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -166,16 +166,6 @@
    "genre": "スポーツ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewD6eEkAI",
-   "program_id": -1
-  },
-  {
-   "title": "華◆FILTER　私と彼の複雑な事情＃２６［字］",
-   "date": "2026-12-28",
-   "start": "05:00",
-   "channel": "LaLaTV",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewE6dyMAI",
    "program_id": -1
   }
  ]

@@ -4,8 +4,19 @@
  "reading": "カキ ハルカ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/343406",
- "fetched_at": "2026-12-20T19:56:05+09:00",
+ "fetched_at": "2026-12-21T05:00:49+09:00",
  "tv_count": 0,
- "radio_count": 0,
- "programs": []
+ "radio_count": 1,
+ "programs": [
+  {
+   "title": "JUNK バナナマンのバナナムーンGOLD",
+   "date": "2026-12-26",
+   "start": "01:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14380533",
+   "program_id": null
+  }
+ ]
 }

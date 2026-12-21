@@ -4,20 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-20T19:54:46+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-21T04:59:34+09:00",
+ "tv_count": 6,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "アドベンチャー・タイム #35(二)",
-   "date": "2026-12-21",
-   "start": "11:00",
-   "channel": "カートゥーン",
-   "genre": "アニメ／特撮",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAFL-M0AI",
-   "program_id": -1
-  },
   {
    "title": "沸騰ワード🈑コストコ矢田＆伝説の家政婦志麻さん 年忘れクリスマス＆お正月料理SP",
    "date": "2026-12-25",
@@ -57,6 +47,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQwIP4AM",
    "program_id": 241078
+  },
+  {
+   "title": "ＹＯＵは何しに日本へ？★今夜５時５５分から特大４時間ＳＰの前に予習復習だ！🈑",
+   "date": "2026-12-28",
+   "start": "05:45",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQwIoIAM",
+   "program_id": 38650
+  },
+  {
+   "title": "ＹＯＵは何しに日本へ？★４時間ＳＰ！収録中にお宝探し＆吹奏楽部のエモ過ぎる夏🈑🈓",
+   "date": "2026-12-28",
+   "start": "17:55",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQwITwAM",
+   "program_id": 36963
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

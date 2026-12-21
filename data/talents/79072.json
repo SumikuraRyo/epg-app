@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-20T19:55:49+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-21T05:00:34+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
   {
@@ -117,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQEJpqcAE",
    "program_id": 718746
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす▽スリングショットの達人に会ってほしい！",
+   "date": "2026-12-28",
+   "start": "23:30",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Ame2w4BCUAM",
+   "program_id": 717027
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

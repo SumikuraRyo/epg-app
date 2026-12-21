@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-20T19:54:30+09:00",
+ "fetched_at": "2026-12-21T04:59:18+09:00",
  "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑かまいたちの掟 #242",
-   "date": "2026-12-21",
-   "start": "12:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAEJpPwAE",
-   "program_id": 712591
-  },
   {
    "title": "華大さんと千鳥くん　年末２時間ＳＰ！りくりゅうペアが結婚後初のバラエティ出演🈑🈓",
    "date": "2026-12-22",
@@ -147,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegEzD_4AI",
    "program_id": -1
+  },
+  {
+   "title": "🈑2026年納め！水田信二の注文の多い料理教室",
+   "date": "2026-12-28",
+   "start": "22:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewEJpwMAE",
+   "program_id": 1021791
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-20T19:54:54+09:00",
+ "fetched_at": "2026-12-21T04:59:41+09:00",
  "tv_count": 12,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#337「名店グルメ」",
-   "date": "2026-12-21",
-   "start": "10:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdAEzEZcAI",
-   "program_id": -1
-  },
   {
    "title": "有吉ゼミ×有吉の壁　合体年末４時間ＳＰ🈑",
    "date": "2026-12-21",
@@ -127,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewEzEDAAI",
    "program_id": -1
+  },
+  {
+   "title": "有吉弘行の超なるほど！ザ・ワールド元日よる９時半★タイムマシーン３号モンゴルへ🈑",
+   "date": "2026-12-28",
+   "start": "09:50",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQgfagAM",
+   "program_id": 1021884
   }
  ]
 }

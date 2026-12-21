@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-20T19:54:39+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-21T04:59:26+09:00",
+ "tv_count": 5,
  "radio_count": 7,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegQYy0kAM",
    "program_id": 926580
+  },
+  {
+   "title": "サンド・石井のそんなところで戦わなくても！★スイーツかけ対決★伊達の本音トーク🈑",
+   "date": "2026-12-28",
+   "start": "10:35",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQgfakAM",
+   "program_id": 1021889
   },
   {
    "title": "帰れマンデー見っけ隊！！　３時間ＳＰ🈑",
