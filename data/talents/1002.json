@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-22T06:18:55+09:00",
- "tv_count": 30,
+ "fetched_at": "2026-12-22T15:45:05+09:00",
+ "tv_count": 35,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-22",
-   "start": "23:49",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQADlUAM",
-   "program_id": -1
-  },
   {
    "title": "あちこちオードリー【秘蔵トークSP】🈑",
    "date": "2026-12-23",
@@ -130,6 +120,16 @@
   },
   {
    "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
+   "date": "2026-12-25",
+   "start": "22:29",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAI6wAM",
+   "program_id": -1
+  },
+  {
+   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
    "date": "2026-12-26",
    "start": "00:33",
    "channel": "NHK総合1・東京",
@@ -159,6 +159,16 @@
    "program_id": -1
   },
   {
+   "title": "テレ東系旅の日〜ローカル路線バス乗り継ぎの旅〜　傑作選🈑",
+   "date": "2026-12-26",
+   "start": "11:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQQwJq0AM",
+   "program_id": 1021426
+  },
+  {
    "title": "オードリー春日の知らない街で自腹せんべろSP【静岡県沼津駅】衝撃！9時間超えロケ🈑",
    "date": "2026-12-26",
    "start": "22:00",
@@ -179,6 +189,26 @@
    "program_id": 898418
   },
   {
+   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
+   "date": "2026-12-27",
+   "start": "02:38",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAI74AM",
+   "program_id": -1
+  },
+  {
+   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
+   "date": "2026-12-27",
+   "start": "04:57",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAIjkAM",
+   "program_id": -1
+  },
+  {
    "title": "ポケモンとどこいく！？【モナキ、なにわ男子が揃って登場！ほんまやで☆】🈑🈓",
    "date": "2026-12-27",
    "start": "07:30",
@@ -187,6 +217,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmegQwIOQAM",
    "program_id": 716041
+  },
+  {
+   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
+   "date": "2026-12-27",
+   "start": "11:37",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAI9MAM",
+   "program_id": -1
   },
   {
    "title": "スクール革命！🈑",
@@ -239,7 +279,7 @@
    "program_id": -1
   },
   {
-   "title": "日向坂で会いましょう",
+   "title": "日向坂で会いましょう【今夜名シーン大賞が決定!!】",
    "date": "2026-12-28",
    "start": "02:20",
    "channel": "テレ東",
@@ -309,14 +349,14 @@
    "program_id": 968265
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-20",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14334410",
-   "program_id": null
+   "title": "[初]オードリーのNFL倶楽部 16",
+   "date": "2026-12-30",
+   "start": "22:30",
+   "channel": "日テレジータス",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEB5LYAI",
+   "program_id": -1
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
@@ -330,12 +370,12 @@
   },
   {
    "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
+   "date": "2026-12-20",
    "start": "01:00",
    "channel": "ニッポン放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14366269",
+   "event_url": "https://bangumi.org/radio_events/r_14334410",
    "program_id": null
   },
   {
@@ -346,6 +386,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281128",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-27",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14366269",
    "program_id": null
   }
  ]

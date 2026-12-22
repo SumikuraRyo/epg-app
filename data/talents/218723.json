@@ -4,40 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-22T06:17:00+09:00",
- "tv_count": 25,
+ "fetched_at": "2026-12-22T15:43:11+09:00",
+ "tv_count": 27,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "祝さんま御殿３０年目突入SP所＆爆笑問題＆手越M！LK塩﨑スター集結で笑い納め🈑",
-   "date": "2026-12-22",
-   "start": "19:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQQL1gAM",
-   "program_id": 150
-  },
-  {
-   "title": "小峠英二のなんて美だ！",
-   "date": "2026-12-23",
-   "start": "00:00",
-   "channel": "TOKYO MX1",
-   "genre": "趣味／教育",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amdlw4vAwAM",
-   "program_id": 682228
-  },
-  {
-   "title": "フレンチオンアイス　〜聖夜のＬｅｖｅｌ４〜",
-   "date": "2026-12-23",
-   "start": "00:15",
-   "channel": "フジテレビ",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgQgfYIAM",
-   "program_id": 1020663
-  },
   {
    "title": "漫画クリスタル【漫画がもうおつまみじゃん】美味しさの表現を追求『お酒漫画』特集",
    "date": "2026-12-23",
@@ -49,7 +19,7 @@
    "program_id": 1010879
   },
   {
-   "title": "賞金先渡しクイズ　ＳＡＶＥ　ＭＯＮＥＹ　クリスマスＳＰ🈑🈓",
+   "title": "1000万円を守り切れ！クイズ　SAVE　MONEY　クリスマスSP🈑🈓",
    "date": "2026-12-23",
    "start": "22:00",
    "channel": "日テレ1",
@@ -239,6 +209,16 @@
    "program_id": -1
   },
   {
+   "title": "記録にも記憶にも残る＜歴代名曲ミリオンヒッツ＞",
+   "date": "2026-12-28",
+   "start": "00:00",
+   "channel": "スペースシャワーTV",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewFCxDYAI",
+   "program_id": -1
+  },
+  {
    "title": "乃木坂工事中🈑",
    "date": "2026-12-28",
    "start": "01:15",
@@ -259,14 +239,44 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂46 柴田柚菜のDreaming time",
-   "date": "2026-12-15",
-   "start": "23:00",
-   "channel": "BAYFM78",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14316153",
-   "program_id": null
+   "title": "乃木坂46 スペシャル",
+   "date": "2026-12-30",
+   "start": "00:00",
+   "channel": "MusicJapan",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQFB4j8AI",
+   "program_id": -1
+  },
+  {
+   "title": "小峠英二のなんて美だ！",
+   "date": "2026-12-30",
+   "start": "00:00",
+   "channel": "TOKYO MX1",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfVw4wKMAM",
+   "program_id": 682228
+  },
+  {
+   "title": "２０２６ＮＨＫ杯フィギュア　総集編🈑",
+   "date": "2026-12-30",
+   "start": "00:56",
+   "channel": "NHK BS",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQBlGIcAE",
+   "program_id": -1
+  },
+  {
+   "title": "VIVANT AKASAKA MISSION 拡大版",
+   "date": "2026-12-30",
+   "start": "22:00",
+   "channel": "TBSチャンネル1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoYhMAI",
+   "program_id": -1
   },
   {
    "title": "乃木坂46 小川彩のbaby baby maybe",
@@ -279,16 +289,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-17",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14324568",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-17",
    "start": "01:00",
@@ -296,6 +296,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280896",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-17",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14324568",
    "program_id": null
   },
   {
@@ -466,6 +476,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14384598",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46 柴田柚菜のDreaming time",
+   "date": "2026-12-29",
+   "start": "23:00",
+   "channel": "BAYFM78",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14381384",
    "program_id": null
   }
  ]

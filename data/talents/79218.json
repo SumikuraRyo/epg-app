@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-22T06:17:45+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-22T15:43:54+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "華大さんと千鳥くん　年末２時間ＳＰ！りくりゅうペアが結婚後初のバラエティ出演🈑🈓",
-   "date": "2026-12-22",
-   "start": "21:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQgfXQAM",
-   "program_id": 648585
-  },
   {
    "title": "全力！脱力タイムズ　#191　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-23",
@@ -131,7 +121,7 @@
   {
    "title": "千鳥のクセがスゴいネタGP　#7",
    "date": "2026-12-27",
-   "start": "14:05",
+   "start": "14:10",
    "channel": "フジテレビONE",
    "genre": "バラエティ",
    "medium": "tv",

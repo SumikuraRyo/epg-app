@@ -4,8 +4,8 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-22T06:18:31+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-22T15:44:41+09:00",
+ "tv_count": 3,
  "radio_count": 0,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQDBJI4AE",
    "program_id": 365334
+  },
+  {
+   "title": "タモリ・山中伸弥の！？２分ＰＲ🈑",
+   "date": "2026-12-27",
+   "start": "22:56",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAI-UAM",
+   "program_id": -1
   }
  ]
 }

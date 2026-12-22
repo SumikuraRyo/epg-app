@@ -4,29 +4,19 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-22T06:17:40+09:00",
+ "fetched_at": "2026-12-22T15:43:49+09:00",
  "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
-   "title": "華大さんと千鳥くん　年末２時間ＳＰ！りくりゅうペアが結婚後初のバラエティ出演🈑🈓",
-   "date": "2026-12-22",
-   "start": "21:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
+   "title": "Ｏｈａ！４▽私的訓練”報告メール”国会で小泉大臣に追及",
+   "date": "2026-12-23",
+   "start": "04:30",
+   "channel": "日テレ1",
+   "genre": "ニュース／報道",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQgfXQAM",
-   "program_id": 648585
-  },
-  {
-   "title": "いろはに千鳥🅂",
-   "date": "2026-12-22",
-   "start": "23:00",
-   "channel": "テレ玉1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdXQ4ISYAM",
-   "program_id": 161597
+   "event_url": "https://bangumi.org/tv_events/AmdgQQL2oAM",
+   "program_id": 671
   },
   {
    "title": "トーキング千鳥★２５日夜９時３０分〜クリスマス大反省会SP！モナキおヨネ㊙素顔が",
@@ -121,7 +111,7 @@
   {
    "title": "千鳥のクセがスゴいネタGP　#7",
    "date": "2026-12-27",
-   "start": "14:05",
+   "start": "14:10",
    "channel": "フジテレビONE",
    "genre": "バラエティ",
    "medium": "tv",
@@ -167,6 +157,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQQMCUAM",
    "program_id": 1022062
+  },
+  {
+   "title": "華◆FILTER　私と彼の複雑な事情＃３０［字］",
+   "date": "2026-12-30",
+   "start": "05:00",
+   "channel": "LaLaTV",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQE6d2AAI",
+   "program_id": -1
   }
  ]
 }

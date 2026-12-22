@@ -4,8 +4,8 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-22T06:17:32+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-22T15:43:41+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
   {
@@ -126,6 +126,26 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAEzED8AI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#196　　新感覚の脱力ニュースバラエティ！",
+   "date": "2026-12-30",
+   "start": "05:28",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEzEFQAI",
+   "program_id": -1
+  },
+  {
+   "title": "ボクの女に手を出すな",
+   "date": "2026-12-30",
+   "start": "13:00",
+   "channel": "東映チャンネル",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQDa4zcAI",
    "program_id": -1
   }
  ]

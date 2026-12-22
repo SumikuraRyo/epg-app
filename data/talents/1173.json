@@ -4,40 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-22T06:17:15+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-22T15:43:26+09:00",
+ "tv_count": 8,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "２０２６人に聞いた“グッときた”スポーツ名場面ＴＯＰ３０🈑",
-   "date": "2026-12-22",
-   "start": "19:30",
-   "channel": "NHK総合1・東京",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQAABMAM",
-   "program_id": 902811
-  },
-  {
-   "title": "おぎやはぎのハピキャン　〜名産品のブルーベリーを使った絶品パンケーキ〜🈑",
-   "date": "2026-12-22",
-   "start": "20:00",
-   "channel": "tvk1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdWA4DpYAM",
-   "program_id": 507856
-  },
-  {
-   "title": "オフ・ザ・ピッチ🈑",
-   "date": "2026-12-22",
-   "start": "22:54",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQQL1kAM",
-   "program_id": 885378
-  },
   {
    "title": "一流が目撃！大谷翔平・松井秀喜・本田圭佑最強３世代伝説の試合【ON決戦】舞台裏🈑",
    "date": "2026-12-23",
@@ -79,7 +49,7 @@
    "program_id": 4368
   },
   {
-   "title": "手越×孝太郎の今こそ栓を抜く時だ▼酒好きMC再び！完全ノープラン最高のアテ探し旅🈑",
+   "title": "手越×孝太郎の今こそ栓を抜く時だ▼名コンビ再び！完全ノープラン最高のアテ探し旅🈑",
    "date": "2026-12-26",
    "start": "14:00",
    "channel": "TBS1",

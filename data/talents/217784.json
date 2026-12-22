@@ -4,10 +4,20 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-22T06:17:25+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-22T15:43:33+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
+  {
+   "title": "めざましテレビ【マイナポータルに不正アクセス／超特急のドーム舞台裏】🈓",
+   "date": "2026-12-23",
+   "start": "05:25",
+   "channel": "フジテレビ",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQgYjAAM",
+   "program_id": 42
+  },
   {
    "title": "MTV VMAJ▼音楽授賞式",
    "date": "2026-12-25",

@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-22T06:18:01+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-22T15:44:10+09:00",
+ "tv_count": 19,
  "radio_count": 2,
  "programs": [
   {
@@ -29,7 +29,7 @@
    "program_id": 18153
   },
   {
-   "title": "サクサクヒムヒム★「むちゃくちゃ売れたい」横山裕と２０２７年【パワースポット】🈑",
+   "title": "サクサクヒムヒム【開運ＳＰ】行きたくなる！2027年の最強パワースポット大公開🈑",
    "date": "2026-12-26",
    "start": "23:30",
    "channel": "日テレ1",
@@ -97,6 +97,106 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQYy6EAM",
    "program_id": 566326
+  },
+  {
+   "title": "🈟流星の絆 #1🈑",
+   "date": "2026-12-30",
+   "start": "10:00",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTfYAI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #2🈑",
+   "date": "2026-12-30",
+   "start": "11:05",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTfcAI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #3🈑",
+   "date": "2026-12-30",
+   "start": "11:55",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTfgAI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #4🈑",
+   "date": "2026-12-30",
+   "start": "12:45",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTfkAI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #5🈑",
+   "date": "2026-12-30",
+   "start": "13:35",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTfoAI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #6🈑",
+   "date": "2026-12-30",
+   "start": "14:25",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTfsAI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #7🈑",
+   "date": "2026-12-30",
+   "start": "15:15",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTfwAI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #8🈑",
+   "date": "2026-12-30",
+   "start": "16:05",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTf0AI",
+   "program_id": -1
+  },
+  {
+   "title": "流星の絆 #9🈑",
+   "date": "2026-12-30",
+   "start": "16:55",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTf4AI",
+   "program_id": -1
+  },
+  {
+   "title": "🈡流星の絆 #10🈑",
+   "date": "2026-12-30",
+   "start": "17:45",
+   "channel": "TBSチャンネル1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEoTf8AI",
+   "program_id": -1
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

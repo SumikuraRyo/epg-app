@@ -4,8 +4,8 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-22T06:19:11+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-22T15:45:20+09:00",
+ "tv_count": 9,
  "radio_count": 4,
  "programs": [
   {
@@ -19,23 +19,13 @@
    "program_id": 1009698
   },
   {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "title": "ラヴィット！ザ・ジャスト開幕！最強アスリートVS東大京大！総勢20人が100万円挑戦",
    "date": "2026-12-23",
    "start": "08:00",
    "channel": "TBS1",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdgQYypwAM",
-   "program_id": 646577
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-24",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQYysAAM",
    "program_id": 646577
   },
   {

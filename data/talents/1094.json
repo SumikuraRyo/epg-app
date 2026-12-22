@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-22T06:18:09+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-22T15:44:18+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ロンドンハーツ　拡大ＳＰ「太夫フェス26」モナキ本人登場…白すぎて滅！シロ上等🈑",
-   "date": "2026-12-22",
-   "start": "23:15",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQQoFiQAM",
-   "program_id": 716424
-  },
   {
    "title": "有吉くんの正直さんぽ　#339「蕎麦サミット」",
    "date": "2026-12-23",
@@ -109,6 +99,16 @@
    "program_id": 1021884
   },
   {
+   "title": "ロンドンハーツ　2時間SP　芸人スポーツテスト年末決戦…売れっ子20名ガチバトル‼🈑",
+   "date": "2026-12-28",
+   "start": "22:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQoHB8AM",
+   "program_id": 716424
+  },
+  {
    "title": "有吉くんの正直さんぽ　#344「石神井公園」",
    "date": "2026-12-29",
    "start": "06:00",
@@ -147,6 +147,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQAEN8AM",
    "program_id": 512841
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#346「中野」",
+   "date": "2026-12-30",
+   "start": "06:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEzEFoAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#347「谷中」",
+   "date": "2026-12-30",
+   "start": "07:15",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQEzEFsAI",
+   "program_id": -1
   }
  ]
 }
