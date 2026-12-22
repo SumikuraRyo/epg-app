@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-21T17:46:55+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-22T06:18:09+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#338「とんかつサミット」",
-   "date": "2026-12-22",
-   "start": "10:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdQEzD2wAI",
-   "program_id": -1
-  },
   {
    "title": "ロンドンハーツ　拡大ＳＰ「太夫フェス26」モナキ本人登場…白すぎて滅！シロ上等🈑",
    "date": "2026-12-22",
@@ -137,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAEzEEEAI",
    "program_id": -1
+  },
+  {
+   "title": "有吉のお金発見　突撃！カネオくん　生放送カネオくん！紅白歌合戦予習ＳＰ🈑",
+   "date": "2026-12-29",
+   "start": "17:00",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAEN4AM",
+   "program_id": 512841
+  },
+  {
+   "title": "有吉のお金発見　突撃！カネオくん　生放送カネオくん！紅白歌合戦予習ＳＰ🈑",
+   "date": "2026-12-29",
+   "start": "18:05",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAEN8AM",
+   "program_id": 512841
   }
  ]
 }

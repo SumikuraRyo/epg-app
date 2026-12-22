@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-21T17:47:33+09:00",
- "tv_count": 21,
+ "fetched_at": "2026-12-22T06:18:47+09:00",
+ "tv_count": 22,
  "radio_count": 5,
  "programs": [
   {
@@ -219,6 +219,16 @@
    "program_id": 1021888
   },
   {
+   "title": "Ｘ秒後の新世界🈑ほろ酔いで帰宅すると自宅で他人が生活！疑うのは自分？相手？大検証",
+   "date": "2026-12-29",
+   "start": "22:30",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQQMC4AM",
+   "program_id": 908810
+  },
+  {
    "title": "ケンドーコバヤシとハリウッドザコシショウ ザ・ラジオショー（14時台）",
    "date": "2026-12-18",
    "start": "14:00",
@@ -249,16 +259,6 @@
    "program_id": null
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-26",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14362354",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-26",
    "start": "01:00",
@@ -266,6 +266,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281108",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-26",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14362354",
    "program_id": null
   }
  ]

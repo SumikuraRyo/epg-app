@@ -4,12 +4,12 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-21T17:47:10+09:00",
+ "fetched_at": "2026-12-22T06:18:23+09:00",
  "tv_count": 13,
  "radio_count": 0,
  "programs": [
   {
-   "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆Ｍ！ＬＫ塩﨑＆豪華ゲストお祝い！🈑",
+   "title": "祝さんま御殿３０年目突入SP所＆爆笑問題＆手越M！LK塩﨑スター集結で笑い納め🈑",
    "date": "2026-12-22",
    "start": "19:00",
    "channel": "日テレ1",
@@ -22,21 +22,21 @@
    "title": "はじめてのおつかい　新春！小さな大冒険ＳＰ２０２５",
    "date": "2026-12-23",
    "start": "19:00",
-   "channel": "ＢＳ日テレ ４Ｋ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgCNAWgBQ",
-   "program_id": 1020822
-  },
-  {
-   "title": "はじめてのおつかい　新春！小さな大冒険ＳＰ２０２５",
-   "date": "2026-12-23",
-   "start": "19:00",
    "channel": "BS日テレ",
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdgCNAWgAE",
    "program_id": 1020888
+  },
+  {
+   "title": "はじめてのおつかい　新春！小さな大冒険ＳＰ２０２５",
+   "date": "2026-12-23",
+   "start": "19:00",
+   "channel": "ＢＳ日テレ ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgCNAWgBQ",
+   "program_id": 1020822
   },
   {
    "title": "所さん！事件ですよ　ニッポンの温泉スペシャル🈑",
@@ -119,16 +119,6 @@
    "program_id": 473063
   },
   {
-   "title": "おかべろ",
-   "date": "2026-12-28",
-   "start": "02:50",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewQgY08AM",
-   "program_id": 346443
-  },
-  {
    "title": "🈑Shimura X【セレクト】#21-22",
    "date": "2026-12-28",
    "start": "10:50",
@@ -137,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewEl1XEAI",
    "program_id": -1
+  },
+  {
+   "title": "笑ってコラえて！岐阜＆福井のうまいもんづくし道の駅伝！所ジョージが絶景ダーツ旅🈑",
+   "date": "2026-12-29",
+   "start": "06:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQQMCAAM",
+   "program_id": 174
   }
  ]
 }

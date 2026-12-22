@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-21T17:45:42+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-22T06:16:52+09:00",
+ "tv_count": 10,
  "radio_count": 3,
  "programs": [
   {
@@ -17,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdQQYyocAM",
    "program_id": 968498
+  },
+  {
+   "title": "あちこちオードリー【秘蔵トークSP】🈑",
+   "date": "2026-12-23",
+   "start": "00:30",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdgQwH_cAM",
+   "program_id": 534918
   },
   {
    "title": "クラシックＴＶ　選「魅惑のひんやりサウンド　グリーグ」🈑",
@@ -46,7 +56,7 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQYyxEAM",
-   "program_id": -1
+   "program_id": 993474
   },
   {
    "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP🈑",

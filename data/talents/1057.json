@@ -4,12 +4,12 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-21T17:47:25+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-22T06:18:39+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
   {
-   "title": "さんま御殿３０年目突入SP所＆爆笑問題＆手越＆Ｍ！ＬＫ塩﨑＆豪華ゲストお祝い！🈑",
+   "title": "祝さんま御殿３０年目突入SP所＆爆笑問題＆手越M！LK塩﨑スター集結で笑い納め🈑",
    "date": "2026-12-22",
    "start": "19:00",
    "channel": "日テレ1",
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAQgYooAM",
    "program_id": 696007
+  },
+  {
+   "title": "さんタク　ブームアップ（仮）🈑",
+   "date": "2026-12-29",
+   "start": "08:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQgfcYAM",
+   "program_id": -1
   },
   {
    "title": "古畑任三郎（第２シリーズ）＜デジタルリマスター版＞ #1-#5 ※#4は放送なし",

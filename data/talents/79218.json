@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-21T17:46:32+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-22T06:17:45+09:00",
+ "tv_count": 17,
  "radio_count": 2,
  "programs": [
   {
@@ -149,6 +149,16 @@
    "program_id": 872392
   },
   {
+   "title": "＜ＦＮＳソフト工場＞世界のありえな違法クイズ",
+   "date": "2026-12-29",
+   "start": "04:30",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQgfcQAM",
+   "program_id": 1004881
+  },
+  {
    "title": "かまいまち　ＢＵ（仮）🈑",
    "date": "2026-12-29",
    "start": "10:50",
@@ -157,6 +167,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQgfckAM",
    "program_id": -1
+  },
+  {
+   "title": "なんで勉強しなくちゃいけないの？🈑",
+   "date": "2026-12-29",
+   "start": "12:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQwKCsAM",
+   "program_id": 981738
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

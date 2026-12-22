@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-21T17:46:27+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-22T06:17:40+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -147,6 +147,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewD6eEkAI",
    "program_id": -1
+  },
+  {
+   "title": "テレビ千鳥　傑作選　千鳥二人ロケＳＰ",
+   "date": "2026-12-29",
+   "start": "01:55",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQoHCQAM",
+   "program_id": 580928
+  },
+  {
+   "title": "ドッキリ大晦日　千鳥＆直美の泥棒だらけの美術館　見どころＳＰ🈑",
+   "date": "2026-12-29",
+   "start": "11:25",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQQMCUAM",
+   "program_id": 1022062
   }
  ]
 }
