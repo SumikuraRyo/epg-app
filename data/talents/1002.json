@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-23T15:41:47+09:00",
- "tv_count": 36,
+ "fetched_at": "2026-12-23T21:12:51+09:00",
+ "tv_count": 34,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "パパベガス🈑世界一無慈悲な“家族カジノ”パパの信頼度が試される⁉",
-   "date": "2026-12-23",
-   "start": "23:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgQQL3kAM",
-   "program_id": 977418
-  },
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-24",
-   "start": "01:03",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQAGaIAM",
-   "program_id": -1
-  },
   {
    "title": "[初]オードリーのNFL倶楽部 15",
    "date": "2026-12-24",
@@ -369,16 +349,6 @@
    "program_id": -1
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-20",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14334410",
-   "program_id": null
-  },
-  {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
    "date": "2026-12-20",
    "start": "01:00",
@@ -386,6 +356,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280959",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-20",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14334410",
    "program_id": null
   },
   {
@@ -399,16 +379,6 @@
    "program_id": null
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14366269",
-   "program_id": null
-  },
-  {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
    "date": "2026-12-27",
    "start": "01:00",
@@ -416,6 +386,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281128",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-27",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14366269",
    "program_id": null
   }
  ]

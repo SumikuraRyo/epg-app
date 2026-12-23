@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-23T15:40:33+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-23T21:11:40+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "トーキング千鳥★２５日夜９時３０分〜クリスマス大反省会SP！モナキおヨネ㊙素顔が",
-   "date": "2026-12-24",
-   "start": "00:56",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQYyrMAM",
-   "program_id": 1021148
-  },
   {
    "title": "いろはに千鳥🈑▽第１回豚しゃぶびしゃがけ選手権",
    "date": "2026-12-24",
@@ -149,7 +139,7 @@
    "program_id": 1022062
   },
   {
-   "title": "千鳥かまいたちゴールデンアワー　北関東クイズＳＰ🈑",
+   "title": "千鳥かまいたちゴールデンアワー【北関東クイズＳＰ】年末に爆笑名場面をお届け！🈑",
    "date": "2026-12-30",
    "start": "09:50",
    "channel": "日テレ1",
