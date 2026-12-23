@@ -4,8 +4,8 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-22T21:21:06+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-23T05:38:33+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfGw4BE8AM",
    "program_id": 265621
+  },
+  {
+   "title": "上田晋也のサンデーＱ　年末ＳＰ　２０２６年徹底総括＆２０２７年大予測！🈑",
+   "date": "2026-12-30",
+   "start": "16:00",
+   "channel": "TBS1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQYzbcAM",
+   "program_id": 984560
   }
  ]
 }

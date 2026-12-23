@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-22T21:21:37+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-23T05:39:02+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -149,14 +149,24 @@
    "program_id": 1022062
   },
   {
-   "title": "華◆FILTER　私と彼の複雑な事情＃３０［字］",
+   "title": "千鳥かまいたちゴールデンアワー　北関東クイズＳＰ🈑",
    "date": "2026-12-30",
-   "start": "05:00",
-   "channel": "LaLaTV",
-   "genre": "ドラマ",
+   "start": "09:50",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQE6d2AAI",
-   "program_id": -1
+   "event_url": "https://bangumi.org/tv_events/AmfQQQMD8AM",
+   "program_id": 916452
+  },
+  {
+   "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
+   "date": "2026-12-30",
+   "start": "17:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
+   "program_id": 419
   }
  ]
 }

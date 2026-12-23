@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-22T21:22:07+09:00",
+ "fetched_at": "2026-12-23T05:39:31+09:00",
  "tv_count": 16,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#339「蕎麦サミット」",
-   "date": "2026-12-23",
-   "start": "10:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgEzD4gAI",
-   "program_id": -1
-  },
   {
    "title": "有吉くんの正直さんぽ　#340「蔵前」",
    "date": "2026-12-24",
@@ -167,6 +157,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQEzEFsAI",
    "program_id": -1
+  },
+  {
+   "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
+   "date": "2026-12-30",
+   "start": "17:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
+   "program_id": 419
   }
  ]
 }

@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-22T21:22:38+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-23T05:40:02+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
   {
@@ -57,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQQMC0AM",
    "program_id": 861046
+  },
+  {
+   "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
+   "date": "2026-12-30",
+   "start": "17:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
+   "program_id": 419
   }
  ]
 }

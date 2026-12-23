@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-22T21:21:42+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-23T05:39:07+09:00",
+ "tv_count": 17,
  "radio_count": 2,
  "programs": [
   {
@@ -157,6 +157,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQwKCsAM",
    "program_id": 981738
+  },
+  {
+   "title": "千鳥かまいたちゴールデンアワー　北関東クイズＳＰ🈑",
+   "date": "2026-12-30",
+   "start": "09:50",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQQMD8AM",
+   "program_id": 916452
+  },
+  {
+   "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
+   "date": "2026-12-30",
+   "start": "17:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
+   "program_id": 419
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

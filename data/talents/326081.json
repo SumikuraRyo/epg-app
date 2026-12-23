@@ -4,10 +4,20 @@
  "reading": "クボ シオリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/326081",
- "fetched_at": "2026-12-22T21:23:25+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-23T05:40:46+09:00",
+ "tv_count": 3,
  "radio_count": 0,
  "programs": [
+  {
+   "title": "南田南弁護士は天才肌　＃１０🈞",
+   "date": "2026-12-27",
+   "start": "02:30",
+   "channel": "フジテレビ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQgYwsAM",
+   "program_id": 1012743
+  },
   {
    "title": "南田南弁護士は天才肌　最終回直前！これまでの物語を振り返り！南、最後の裁判へ！🈑",
    "date": "2026-12-28",

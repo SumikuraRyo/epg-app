@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-22T21:23:02+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-23T05:40:24+09:00",
+ "tv_count": 8,
  "radio_count": 2,
  "programs": [
   {
@@ -77,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/Ame2w4BCUAM",
    "program_id": 717027
+  },
+  {
+   "title": "リブート年末一挙大放送DAY１🈑",
+   "date": "2026-12-30",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQYzLYAM",
+   "program_id": 970941
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
