@@ -4,8 +4,8 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-23T05:40:32+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-23T15:42:02+09:00",
+ "tv_count": 6,
  "radio_count": 5,
  "programs": [
   {
@@ -17,16 +17,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQQL48AM",
    "program_id": 12068
-  },
-  {
-   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
-   "date": "2026-12-25",
-   "start": "08:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQYyuQAM",
-   "program_id": 646577
   },
   {
    "title": "🈑OmOセレクション Y-tube大賞 Friday #34",
@@ -80,26 +70,6 @@
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",
-   "date": "2026-12-16",
-   "start": "20:00",
-   "channel": "TOKYO FM",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14321302",
-   "program_id": null
-  },
-  {
-   "title": "スタンド・バイ・見取り図",
-   "date": "2026-12-17",
-   "start": "00:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14336907",
-   "program_id": null
-  },
-  {
-   "title": "喋るズ「リリー・嶋佐のソプラノC」",
    "date": "2026-12-23",
    "start": "20:00",
    "channel": "TOKYO FM",
@@ -126,6 +96,26 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14415280",
+   "program_id": null
+  },
+  {
+   "title": "喋るズ「リリー・嶋佐のソプラノC」",
+   "date": "2026-12-30",
+   "start": "20:00",
+   "channel": "TOKYO FM",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14387259",
+   "program_id": null
+  },
+  {
+   "title": "スタンド・バイ・見取り図",
+   "date": "2026-12-31",
+   "start": "00:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14404428",
    "program_id": null
   }
  ]

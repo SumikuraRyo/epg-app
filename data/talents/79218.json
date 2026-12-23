@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-23T05:39:07+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-23T15:40:39+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑かまいたちの掟 #242",
-   "date": "2026-12-23",
-   "start": "17:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgEJpbMAE",
-   "program_id": 712591
-  },
-  {
-   "title": "かまいガチ　ちょうど５ｋｇ太るねん　１時間ＳＰ　焼き肉ＶＳ寿司ＶＳ中華で爆食！🈑",
-   "date": "2026-12-23",
-   "start": "23:15",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgQoFycAM",
-   "program_id": 594970
-  },
   {
    "title": "川島・山内のマンガ沼★「マンガ沼大賞２０２６」後編",
    "date": "2026-12-25",
@@ -99,7 +79,7 @@
    "program_id": -1
   },
   {
-   "title": "かまいまち　ＢＵ（仮）🈑",
+   "title": "来年も「かまいまち」🈑",
    "date": "2026-12-27",
    "start": "13:40",
    "channel": "フジテレビ",
@@ -139,7 +119,7 @@
    "program_id": 1004881
   },
   {
-   "title": "かまいまち　ＢＵ（仮）🈑",
+   "title": "１月７日は「かまいまち」🈑",
    "date": "2026-12-29",
    "start": "10:50",
    "channel": "フジテレビ",

@@ -4,9 +4,9 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-23T05:39:15+09:00",
- "tv_count": 7,
- "radio_count": 7,
+ "fetched_at": "2026-12-23T15:40:46+09:00",
+ "tv_count": 8,
+ "radio_count": 8,
  "programs": [
   {
    "title": "大泉サンドの年2会★２７日夜９時から家族のために年末年始大買い出しスペシャル！🈑",
@@ -79,6 +79,16 @@
    "program_id": 984796
   },
   {
+   "title": "警視庁・捜査一課長season1 #11[終]",
+   "date": "2026-12-31",
+   "start": "18:00",
+   "channel": "テレ朝チャンネル2",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgEr1HEAI",
+   "program_id": -1
+  },
+  {
    "title": "ナイツ ザ・ラジオショー（13時台）",
    "date": "2026-12-17",
    "start": "13:00",
@@ -136,6 +146,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14341538",
+   "program_id": null
+  },
+  {
+   "title": "第52回 ラジオ・チャリティ・ミュージックソン（12時～14時）",
+   "date": "2026-12-24",
+   "start": "12:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14358868",
    "program_id": null
   },
   {

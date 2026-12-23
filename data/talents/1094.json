@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-23T05:39:31+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-23T15:41:02+09:00",
+ "tv_count": 19,
  "radio_count": 0,
  "programs": [
   {
@@ -167,6 +167,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
    "program_id": 419
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#348「新春SP」",
+   "date": "2026-12-31",
+   "start": "06:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgEzEH8AI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#349「糀谷」",
+   "date": "2026-12-31",
+   "start": "06:50",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgEzEyQAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#350「西永福　浜田山」",
+   "date": "2026-12-31",
+   "start": "08:05",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgEzEyUAI",
+   "program_id": -1
   }
  ]
 }

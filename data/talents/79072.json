@@ -4,30 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-23T05:40:24+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-23T15:41:55+09:00",
+ "tv_count": 7,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "水曜日のダウンタウンSP🈑",
-   "date": "2026-12-23",
-   "start": "22:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgQYyq0AM",
-   "program_id": 170437
-  },
-  {
-   "title": "ダイアンのガチで！ごめんやす",
-   "date": "2026-12-24",
-   "start": "00:00",
-   "channel": "tvk1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amd2A4Dt4AM",
-   "program_id": 717027
-  },
   {
    "title": "トーキング千鳥★２５日夜９時３０分〜クリスマス大反省会SP！モナキおヨネ㊙素顔が",
    "date": "2026-12-24",
@@ -87,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQYzLYAM",
    "program_id": 970941
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす",
+   "date": "2026-12-31",
+   "start": "00:00",
+   "channel": "tvk1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfmA4EcEAM",
+   "program_id": 717027
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

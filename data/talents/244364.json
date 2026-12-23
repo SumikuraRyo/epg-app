@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-23T05:40:09+09:00",
- "tv_count": 24,
+ "fetched_at": "2026-12-23T15:41:40+09:00",
+ "tv_count": 25,
  "radio_count": 5,
  "programs": [
   {
@@ -17,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmdwQQL30AM",
    "program_id": 950276
+  },
+  {
+   "title": "めざましテレビ【５人ケガなぜ脱線／芳根京子＆本田響矢が生出演】🈓",
+   "date": "2026-12-24",
+   "start": "05:25",
+   "channel": "フジテレビ",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmdwQgYnQAM",
+   "program_id": 42
   },
   {
    "title": "ぐるナイゴチ最終戦クビは最大３人‼倉科・白石・増田がクビ⁉コスプレ紅白歌合戦🈑🈓",
@@ -219,7 +229,7 @@
    "program_id": 908810
   },
   {
-   "title": "令和に足りないテレビ🈡",
+   "title": "令和に足りないテレビ　第10話【令和に足りないアレコレ年末１時間ＳＰ】せいや東野🈡",
    "date": "2026-12-30",
    "start": "00:10",
    "channel": "TBS1",
@@ -259,16 +269,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-19",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14280939",
-   "program_id": null
-  },
-  {
    "title": "霜降り明星のオールナイトニッポン",
    "date": "2026-12-19",
    "start": "01:00",
@@ -276,6 +276,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14329978",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-19",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14280939",
    "program_id": null
   },
   {

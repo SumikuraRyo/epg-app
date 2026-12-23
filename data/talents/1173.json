@@ -4,30 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-23T05:38:41+09:00",
- "tv_count": 8,
- "radio_count": 2,
+ "fetched_at": "2026-12-23T15:40:11+09:00",
+ "tv_count": 7,
+ "radio_count": 3,
  "programs": [
-  {
-   "title": "一流が目撃！大谷翔平・松井秀喜・本田圭佑最強３世代伝説の試合【ON決戦】舞台裏🈑",
-   "date": "2026-12-23",
-   "start": "18:25",
-   "channel": "テレ東",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgQwJqMAM",
-   "program_id": 1020832
-  },
-  {
-   "title": "水曜日のダウンタウンSP🈑",
-   "date": "2026-12-23",
-   "start": "22:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdgQYyq0AM",
-   "program_id": 170437
-  },
   {
    "title": "ＤａｙＤａｙ．【MCは武田真一と山里亮太！情報＆エンタメ＆おしゃべり】🈑",
    "date": "2026-12-25",
@@ -89,6 +69,16 @@
    "program_id": 2720
   },
   {
+   "title": "有吉くんの正直さんぽ　#349「糀谷」",
+   "date": "2026-12-31",
+   "start": "06:50",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgEzEyQAI",
+   "program_id": -1
+  },
+  {
    "title": "JUNK おぎやはぎのメガネびいき",
    "date": "2026-12-18",
    "start": "01:00",
@@ -96,6 +86,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14336940",
+   "program_id": null
+  },
+  {
+   "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",
+   "date": "2026-12-24",
+   "start": "18:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14358871",
    "program_id": null
   },
   {

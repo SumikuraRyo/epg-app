@@ -4,12 +4,12 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-23T05:39:23+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-12-23T15:40:54+09:00",
+ "tv_count": 20,
  "radio_count": 2,
  "programs": [
   {
-   "title": "沸騰ワード🈑伝説の家政婦志麻さんコストコ矢田アレンジ料理祭‼岡田准一吉沢亮感動‼",
+   "title": "沸騰ワード 伝説の家政婦志麻さんコストコ矢田アレンジ料理祭‼岡田准一吉沢亮感動🈑",
    "date": "2026-12-25",
    "start": "19:00",
    "channel": "日テレ1",
@@ -17,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAQQL60AM",
    "program_id": 167882
+  },
+  {
+   "title": "まだまだ沸騰ワード🈑取り憑かれた矢田亜希子 冬の新作を鬼視察",
+   "date": "2026-12-25",
+   "start": "20:54",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQQL64AM",
+   "program_id": 606006
   },
   {
    "title": "ジョブチューン★スシロー年末特別ネタ＆5年ぶり！コンビニスイーツ3社ジャッジ！🈑🈓",
