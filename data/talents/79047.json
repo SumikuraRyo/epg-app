@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-24T05:41:43+09:00",
+ "fetched_at": "2026-12-24T15:36:17+09:00",
  "tv_count": 17,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "いろはに千鳥🈑▽第１回豚しゃぶびしゃがけ選手権",
-   "date": "2026-12-24",
-   "start": "22:00",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amd2w4Az0AM",
-   "program_id": 161597
-  },
   {
    "title": "🈑いろはに千鳥 #240 絶品ラーメン企画！",
    "date": "2026-12-25",
@@ -177,6 +167,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/Amfmw4BKUAM",
    "program_id": 161597
+  },
+  {
+   "title": "【完全版】東京大衆歌謡楽団 東京公演 〜春の音色〜2026.3.1セシオン杉並",
+   "date": "2027-01-01",
+   "start": "02:30",
+   "channel": "GAORA SPORTS",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwD-eUQAI",
+   "program_id": -1
   }
  ]
 }

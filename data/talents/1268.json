@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-24T05:42:26+09:00",
+ "fetched_at": "2026-12-24T15:37:02+09:00",
  "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "所さん！事件ですよ　ニッポンの温泉スペシャル🈑",
-   "date": "2026-12-24",
-   "start": "19:30",
-   "channel": "NHK総合1・東京",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQABLUAM",
-   "program_id": 191811
-  },
   {
    "title": "所さんのそこんトコロ【開かずの金庫からお宝ドバドバ史上最高額！クリスマス3HSP】🈑",
    "date": "2026-12-25",
@@ -117,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgQoHx4AM",
    "program_id": 443809
+  },
+  {
+   "title": "下落合焼とりムービー",
+   "date": "2027-01-01",
+   "start": "19:30",
+   "channel": "東映チャンネル",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwDa42YAI",
+   "program_id": -1
   }
  ]
 }

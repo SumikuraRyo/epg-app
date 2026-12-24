@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-24T05:40:56+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-24T15:35:31+09:00",
+ "tv_count": 13,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "クラシックＴＶ　選「魅惑のひんやりサウンド　グリーグ」🈑",
-   "date": "2026-12-24",
-   "start": "21:00",
-   "channel": "NHKEテレ１東京",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQIBCkAM",
-   "program_id": 537554
-  },
   {
    "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP🈑",
    "date": "2026-12-26",
@@ -99,6 +89,16 @@
    "program_id": 716424
   },
   {
+   "title": "大晦日の夕方5時から「オールスター体育祭」★バスケ八村塁＆サッカーW杯代表参戦！🈑",
+   "date": "2026-12-29",
+   "start": "14:00",
+   "channel": "TBS1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQYy5sAM",
+   "program_id": 1022094
+  },
+  {
    "title": "小峠地蔵とお狐風磨【年末ＳＰ】菊池風磨と同じアラサー高学歴の美女三人衆参上の巻",
    "date": "2026-12-30",
    "start": "01:00",
@@ -117,6 +117,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgQgffYAM",
    "program_id": 1022649
+  },
+  {
+   "title": "このあと開幕！大晦日オールスター体育祭★八村塁！W杯日本代表！柳楽優弥がガチ対決",
+   "date": "2026-12-31",
+   "start": "16:30",
+   "channel": "TBS1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQYy_cAM",
+   "program_id": 1022868
+  },
+  {
+   "title": "大晦日オールスター体育祭★バスケ八村塁＆サッカーW杯代表電撃参戦！柳楽優弥が対決",
+   "date": "2026-12-31",
+   "start": "17:00",
+   "channel": "TBS1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQYy_wAM",
+   "program_id": 903746
   },
   {
    "title": "イースト駅前クリニック presents 川島明のねごと",

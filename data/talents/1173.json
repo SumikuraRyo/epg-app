@@ -4,22 +4,12 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-24T05:41:20+09:00",
- "tv_count": 7,
- "radio_count": 3,
+ "fetched_at": "2026-12-24T15:35:54+09:00",
+ "tv_count": 6,
+ "radio_count": 2,
  "programs": [
   {
-   "title": "ＤａｙＤａｙ．【MCは武田真一と山里亮太！情報＆エンタメ＆おしゃべり】🈑",
-   "date": "2026-12-25",
-   "start": "09:00",
-   "channel": "日テレ1",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQQL6QAM",
-   "program_id": 786693
-  },
-  {
-   "title": "天才！！カンパニー🈑",
+   "title": "天才！！カンパニー🈑お口、クチュクチュ。モンダミンがやさしい使用感でお口ケア！",
    "date": "2026-12-26",
    "start": "11:25",
    "channel": "日テレ1",
@@ -77,16 +67,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgEzEyQAI",
    "program_id": -1
-  },
-  {
-   "title": "JUNK おぎやはぎのメガネびいき",
-   "date": "2026-12-18",
-   "start": "01:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14336940",
-   "program_id": null
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",

@@ -4,8 +4,8 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-24T05:42:33+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-24T15:37:10+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
   {
@@ -46,6 +46,26 @@
    "genre": "情報／ワイドショー",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQAJu8AM",
+   "program_id": -1
+  },
+  {
+   "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",
+   "date": "2026-12-31",
+   "start": "02:50",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQAKpYAM",
+   "program_id": -1
+  },
+  {
+   "title": "下落合焼とりムービー",
+   "date": "2027-01-01",
+   "start": "19:30",
+   "channel": "東映チャンネル",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwDa42YAI",
    "program_id": -1
   }
  ]

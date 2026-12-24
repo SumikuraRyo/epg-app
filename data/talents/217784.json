@@ -4,7 +4,7 @@
  "reading": "イノウエ ナギ",
  "group": "乃木坂46",
  "source_url": "https://bangumi.org/talents/217784",
- "fetched_at": "2026-12-24T05:41:28+09:00",
+ "fetched_at": "2026-12-24T15:36:01+09:00",
  "tv_count": 3,
  "radio_count": 0,
  "programs": [
@@ -19,16 +19,6 @@
    "program_id": -1
   },
   {
-   "title": "🆞大河ドラマ「豊臣兄弟！」総集編　第５章🈖🈑🆧",
-   "date": "2026-12-29",
-   "start": "15:25",
-   "channel": "ＮＨＫ ＢＳＰ４Ｋ",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewBlD3MBQ",
-   "program_id": 1022009
-  },
-  {
    "title": "大河ドラマ「豊臣兄弟！」総集編　第５章🈖🈑",
    "date": "2026-12-29",
    "start": "15:25",
@@ -37,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQADqUAM",
    "program_id": 1022059
+  },
+  {
+   "title": "🆞大河ドラマ「豊臣兄弟！」総集編　第５章🈖🈑🆧",
+   "date": "2026-12-29",
+   "start": "15:25",
+   "channel": "ＮＨＫ ＢＳＰ４Ｋ",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewBlD3MBQ",
+   "program_id": 1022009
   }
  ]
 }

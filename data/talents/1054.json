@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-24T05:42:03+09:00",
- "tv_count": 20,
+ "fetched_at": "2026-12-24T15:36:39+09:00",
+ "tv_count": 22,
  "radio_count": 2,
  "programs": [
   {
@@ -89,7 +89,7 @@
    "program_id": 277470
   },
   {
-   "title": "大晦日の夕方5時から「オールスター体育祭」🈑",
+   "title": "大晦日の夕方5時から「オールスター体育祭」★バスケ八村塁＆サッカーW杯代表参戦！🈑",
    "date": "2026-12-29",
    "start": "14:00",
    "channel": "TBS1",
@@ -207,6 +207,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQEoTf8AI",
    "program_id": -1
+  },
+  {
+   "title": "このあと開幕！大晦日オールスター体育祭★八村塁！W杯日本代表！柳楽優弥がガチ対決",
+   "date": "2026-12-31",
+   "start": "16:30",
+   "channel": "TBS1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQYy_cAM",
+   "program_id": 1022868
+  },
+  {
+   "title": "大晦日オールスター体育祭★バスケ八村塁＆サッカーW杯代表電撃参戦！柳楽優弥が対決",
+   "date": "2026-12-31",
+   "start": "17:00",
+   "channel": "TBS1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQYy_wAM",
+   "program_id": 903746
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

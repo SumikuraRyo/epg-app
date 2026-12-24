@@ -4,20 +4,10 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-24T05:41:12+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-24T15:35:46+09:00",
+ "tv_count": 2,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "くりぃむトーク！超体験！？グランプリ★浮所嵐大野ラスト公演秘話＆坂下隣に錦織圭🈑",
-   "date": "2026-12-24",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQgYocAM",
-   "program_id": 1010988
-  },
   {
    "title": "太田上田　〜えなりかずきが２年ぶりにやってきた〜",
    "date": "2026-12-29",
@@ -29,7 +19,7 @@
    "program_id": 265621
   },
   {
-   "title": "上田晋也のサンデーＱ　年末ＳＰ　２０２６年徹底総括＆２０２７年大予測！🈑",
+   "title": "上田晋也のサンデーＱ年末ＳＰ！2026年徹底総括＆2027年大予測🈑円安・AI・睡眠・美容",
    "date": "2026-12-30",
    "start": "16:00",
    "channel": "TBS1",

@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-24T05:42:56+09:00",
- "tv_count": 34,
+ "fetched_at": "2026-12-24T15:37:34+09:00",
+ "tv_count": 33,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "[初]オードリーのNFL倶楽部 15",
-   "date": "2026-12-24",
-   "start": "22:30",
-   "channel": "日テレジータス",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwEB5DoAI",
-   "program_id": -1
-  },
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-24",
-   "start": "23:48",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQADmAAM",
-   "program_id": -1
-  },
   {
    "title": "オドぜひ年末ＳＰ２０２６　気づけばもう１５年だよ！同窓会ＳＰ🈑",
    "date": "2026-12-25",
@@ -337,6 +317,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgEzEH8AI",
    "program_id": -1
+  },
+  {
+   "title": "第７７回ＮＨＫ紅白歌合戦　司会は芦田愛菜・堺雅人・二宮和也🈕🈑🈒",
+   "date": "2026-12-31",
+   "start": "19:20",
+   "channel": "NHK総合1・東京",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQAEfUAM",
+   "program_id": 698110
   },
   {
    "title": "オードリーのNFL倶楽部 16[再]",

@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-24T05:42:48+09:00",
- "tv_count": 27,
+ "fetched_at": "2026-12-24T15:37:26+09:00",
+ "tv_count": 26,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "ぐるナイゴチ最終戦クビは最大３人‼倉科・白石・増田がクビ⁉コスプレ紅白歌合戦🈑🈓",
-   "date": "2026-12-24",
-   "start": "18:30",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQQL5IAM",
-   "program_id": 142
-  },
   {
    "title": "MTV VMAJ▼音楽授賞式",
    "date": "2026-12-25",
@@ -289,16 +279,6 @@
    "program_id": null
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-19",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14329978",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-19",
    "start": "01:00",
@@ -306,6 +286,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280939",
+   "program_id": null
+  },
+  {
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-19",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14329978",
    "program_id": null
   },
   {

@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-24T05:42:40+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-24T15:37:18+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
   {
@@ -17,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeAQgYooAM",
    "program_id": 696007
+  },
+  {
+   "title": "めざましテレビ【ＮｉｚｉＵ生歌唱／キラビトスゴ技ＳＰ／わんこ大賞】🈓",
+   "date": "2026-12-25",
+   "start": "05:25",
+   "channel": "フジテレビ",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeAQgYrgAM",
+   "program_id": 42
   },
   {
    "title": "１月３日はさんタクゴールデンＳＰ🈑",
@@ -39,7 +49,7 @@
    "program_id": -1
   },
   {
-   "title": "県民スター栄誉賞🈑超豪華地元の顔が集結！堺雅人・綾瀬はるか・八村塁・吉村府知事",
+   "title": "県民スター栄誉賞🈑超豪華地元の顔が集結！堺雅人・綾瀬はるか・八村塁・さんま",
    "date": "2026-12-29",
    "start": "18:00",
    "channel": "日テレ1",
