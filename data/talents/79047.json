@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-23T21:11:40+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-24T05:41:43+09:00",
+ "tv_count": 17,
  "radio_count": 0,
  "programs": [
   {
@@ -157,6 +157,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
    "program_id": 419
+  },
+  {
+   "title": "千鳥＆直美の泥棒だらけの美術館🈑橋本環奈＆一ノ瀬ワタル・広瀬すず＆横山裕が大奮闘",
+   "date": "2026-12-31",
+   "start": "18:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQQMGEAM",
+   "program_id": 1022637
+  },
+  {
+   "title": "いろはに千鳥🈑▽番組１０年目に突入！千鳥の二人に必要なもの",
+   "date": "2026-12-31",
+   "start": "22:00",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amfmw4BKUAM",
+   "program_id": 161597
   }
  ]
 }

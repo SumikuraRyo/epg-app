@@ -4,8 +4,8 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-23T21:12:15+09:00",
- "tv_count": 1,
+ "fetched_at": "2026-12-24T05:42:18+09:00",
+ "tv_count": 2,
  "radio_count": 0,
  "programs": [
   {
@@ -17,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQoHSEAM",
    "program_id": 213
+  },
+  {
+   "title": "月曜から夜ふかし　株主優待の桐谷さん&全国のご当地問題　大晦日に一斉調査SP🈑",
+   "date": "2026-12-31",
+   "start": "16:30",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQQMGAAM",
+   "program_id": 34573
   }
  ]
 }

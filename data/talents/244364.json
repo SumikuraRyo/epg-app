@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-23T21:12:45+09:00",
- "tv_count": 24,
+ "fetched_at": "2026-12-24T05:42:48+09:00",
+ "tv_count": 27,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "めざましテレビ【５人ケガなぜ脱線／芳根京子＆本田響矢が生出演】🈓",
-   "date": "2026-12-24",
-   "start": "05:25",
-   "channel": "フジテレビ",
-   "genre": "ニュース／報道",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmdwQgYnQAM",
-   "program_id": 42
-  },
   {
    "title": "ぐるナイゴチ最終戦クビは最大３人‼倉科・白石・増田がクビ⁉コスプレ紅白歌合戦🈑🈓",
    "date": "2026-12-24",
@@ -247,6 +237,46 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
    "program_id": 419
+  },
+  {
+   "title": "ＴＨＥ　スリル▼劇団ひとり主演！スリリングな映画が進む中ミッションゲームが始まる",
+   "date": "2026-12-31",
+   "start": "00:10",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQgffYAM",
+   "program_id": 1022649
+  },
+  {
+   "title": "大晦日新しいカギ直前ＳＰ！杉咲花・亀梨和也・間宮祥太朗！豪華ゲストとかくれんぼ🈑",
+   "date": "2026-12-31",
+   "start": "08:50",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQgfgsAM",
+   "program_id": 1022645
+  },
+  {
+   "title": "新しいカギ　超大晦日かくれんぼＳＰ！杉咲花・亀梨和也・間宮祥太朗隠れきれるか🈑🈓",
+   "date": "2026-12-31",
+   "start": "18:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQgfhEAM",
+   "program_id": 629888
+  },
+  {
+   "title": "ツッコミスター年またぎ【粗品が本気で向き合うツッコミ芸人Ｎｏ．１決定戦】🈑🈓",
+   "date": "2026-12-31",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQgfhIAM",
+   "program_id": 1009313
   },
   {
    "title": "ケンドーコバヤシとハリウッドザコシショウ ザ・ラジオショー（14時台）",

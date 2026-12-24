@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-23T21:10:55+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-24T05:40:56+09:00",
+ "tv_count": 11,
  "radio_count": 3,
  "programs": [
   {
@@ -97,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQoHB8AM",
    "program_id": 716424
+  },
+  {
+   "title": "小峠地蔵とお狐風磨【年末ＳＰ】菊池風磨と同じアラサー高学歴の美女三人衆参上の巻",
+   "date": "2026-12-30",
+   "start": "01:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQwJmkAM",
+   "program_id": 979362
+  },
+  {
+   "title": "ＴＨＥ　スリル▼劇団ひとり主演！スリリングな映画が進む中ミッションゲームが始まる",
+   "date": "2026-12-31",
+   "start": "00:10",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQgffYAM",
+   "program_id": 1022649
   },
   {
    "title": "イースト駅前クリニック presents 川島明のねごと",

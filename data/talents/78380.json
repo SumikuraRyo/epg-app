@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-23T21:11:52+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-24T05:41:55+09:00",
+ "tv_count": 9,
  "radio_count": 8,
  "programs": [
   {
@@ -59,7 +59,7 @@
    "program_id": 438256
   },
   {
-   "title": "バナナサンドＳＰ🈖🈑🈓",
+   "title": "バナナサンド☆輝く！ハモリ我慢大賞２０２６！年間つられ王者は誰だ３時間SP🈖🈑🈓",
    "date": "2026-12-29",
    "start": "18:00",
    "channel": "TBS1",
@@ -77,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQoHSoAM",
    "program_id": 984796
+  },
+  {
+   "title": "突破ファイル傑作選🈑",
+   "date": "2026-12-31",
+   "start": "11:55",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQQMFwAM",
+   "program_id": 519508
   },
   {
    "title": "警視庁・捜査一課長season1 #11[終]",

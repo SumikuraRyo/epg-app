@@ -4,8 +4,8 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-23T21:12:38+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-24T05:42:40+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
   {
@@ -19,7 +19,7 @@
    "program_id": 696007
   },
   {
-   "title": "さんタク　ブームアップ（仮）🈑",
+   "title": "１月３日はさんタクゴールデンＳＰ🈑",
    "date": "2026-12-29",
    "start": "08:00",
    "channel": "フジテレビ",
@@ -57,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
    "program_id": 419
+  },
+  {
+   "title": "１月２日夕方！さんまのまんま　豪華スター勢揃いの秋ＳＰお届け▼錦織圭▼坂口＆笠松",
+   "date": "2026-12-31",
+   "start": "04:55",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQgfggAM",
+   "program_id": 698558
   }
  ]
 }

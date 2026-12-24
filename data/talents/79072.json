@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-23T21:12:59+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-24T05:43:03+09:00",
+ "tv_count": 8,
  "radio_count": 2,
  "programs": [
   {
@@ -49,7 +49,7 @@
    "program_id": 717027
   },
   {
-   "title": "リブート年末一挙大放送DAY１🈑",
+   "title": "リブート年末一挙大放送DAY１🈖🈑",
    "date": "2026-12-30",
    "start": "08:00",
    "channel": "TBS1",
@@ -67,6 +67,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfmA4EcEAM",
    "program_id": 717027
+  },
+  {
+   "title": "ゴイゴイ THE ワール怒大賞 2026〜世界で聞いた！今年一番怒った話〜🈖🈑",
+   "date": "2026-12-31",
+   "start": "15:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQYy_QAM",
+   "program_id": 1022784
+  },
+  {
+   "title": "ぐるナイ年越しおもしろ荘！橋本環奈＆ＵＴＡ＆ダイアン津田が笑い納め＆新年初笑い🈑",
+   "date": "2026-12-31",
+   "start": "23:45",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfgQQMGMAM",
+   "program_id": 142
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
