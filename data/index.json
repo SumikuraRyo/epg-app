@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-25T05:29:46+09:00",
+ "generated_at": "2026-12-25T15:36:25+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
- "channel_count": 175,
+ "channel_count": 174,
  "channel_by_category": {
   "terrestrial": 14,
   "bs": 20,
-  "cs": 141,
+  "cs": 140,
   "other": 0,
   "radio": 13
  },
- "programme_count": 27298,
+ "programme_count": 27009,
  "dates": [
   "2026-12-24",
   "2026-12-25",
@@ -30,24 +30,24 @@
   {
    "feed": "japanterebi",
    "channels": 158,
-   "programmes": 22831
+   "programmes": 22103
   }
  ],
  "radio": {
   "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
-  "programme_count": 2960,
+  "programme_count": 2648,
   "by_channel": {
    "TBSラジオ": 209,
-   "文化放送": 304,
+   "文化放送": 233,
    "ニッポン放送": 213,
-   "interfm": 340,
-   "TOKYO FM": 311,
+   "interfm": 247,
+   "TOKYO FM": 253,
    "ラジオ日本": 337,
    "bayfm": 189,
-   "NACK5": 214,
+   "NACK5": 158,
    "FMヨコハマ": 201,
    "IBS茨城放送": 193,
-   "J-WAVE": 145,
+   "J-WAVE": 111,
    "ラジオNIKKEI": 226,
    "ラジオNIKKEI第2": 78
   },
@@ -56,11 +56,6 @@
     "feed": "radiko:TBS",
     "channel": "TBSラジオ",
     "programmes": 369
-   },
-   {
-    "feed": "radiko:QRR",
-    "channel": "文化放送",
-    "programmes": 516
    },
    {
     "feed": "radiko:LFR",
@@ -83,29 +78,9 @@
     "programmes": 123
    },
    {
-    "feed": "radiko:INT",
-    "channel": "interfm",
-    "programmes": 584
-   },
-   {
-    "feed": "radiko:FMT",
-    "channel": "TOKYO FM",
-    "programmes": 550
-   },
-   {
-    "feed": "radiko:FMJ",
-    "channel": "J-WAVE",
-    "programmes": 251
-   },
-   {
     "feed": "radiko:YFM",
     "channel": "FMヨコハマ",
     "programmes": 338
-   },
-   {
-    "feed": "radiko:NACK5",
-    "channel": "NACK5",
-    "programmes": 361
    },
    {
     "feed": "radiko:IBS",
@@ -115,30 +90,30 @@
   ]
  },
  "genre": {
-  "total": 27298,
-  "with_category": 4435,
-  "category_rate": 16.2,
-  "with_genre": 18562,
-  "genre_rate": 68.0,
+  "total": 27009,
+  "with_category": 4436,
+  "category_rate": 16.4,
+  "with_genre": 18420,
+  "genre_rate": 68.2,
   "by_source": {
-   "feed": 4435,
-   "title": 6568,
-   "channel": 7559
+   "feed": 4436,
+   "title": 6547,
+   "channel": 7437
   },
   "by_bucket": {
-   "ニュース／報道": 2501,
-   "スポーツ": 3289,
+   "ニュース／報道": 2478,
+   "スポーツ": 3261,
    "ドラマ": 1964,
-   "映画": 1087,
+   "映画": 1084,
    "アニメ／特撮": 1662,
    "バラエティ": 676,
-   "音楽": 1289,
-   "ドキュメンタリー／教養": 1625,
-   "情報／ワイドショー": 2724,
+   "音楽": 1268,
+   "ドキュメンタリー／教養": 1614,
+   "情報／ワイドショー": 2713,
    "趣味／教育": 416,
-   "劇場／公演": 230,
-   "ショッピング": 1099,
-   "その他": 8736
+   "劇場／公演": 228,
+   "ショッピング": 1056,
+   "その他": 8589
   },
   "by_channel_category": {
    "terrestrial": {
@@ -149,29 +124,29 @@
     "genre_rate": 20.5
    },
    "bs": {
-    "total": 3281,
+    "total": 3283,
     "with_category": 769,
     "category_rate": 23.4,
     "with_genre": 1716,
     "genre_rate": 52.3
    },
    "cs": {
-    "total": 20742,
-    "with_category": 3532,
-    "category_rate": 17.0,
-    "with_genre": 16176,
-    "genre_rate": 78.0
+    "total": 20451,
+    "with_category": 3533,
+    "category_rate": 17.3,
+    "with_genre": 16034,
+    "genre_rate": 78.4
    }
   }
  },
  "cast": {
-  "total": 30258,
-  "with_cast": 3463,
-  "cast_rate": 11.4,
+  "total": 29657,
+  "with_cast": 2406,
+  "cast_rate": 8.1,
   "tv": {
-   "total": 27298,
+   "total": 27009,
    "with_cast": 1401,
-   "cast_rate": 5.1,
+   "cast_rate": 5.2,
    "by_channel_category": {
     "terrestrial": {
      "total": 3275,
@@ -179,21 +154,21 @@
      "cast_rate": 0.5
     },
     "bs": {
-     "total": 3281,
+     "total": 3283,
      "with_cast": 27,
      "cast_rate": 0.8
     },
     "cs": {
-     "total": 20742,
+     "total": 20451,
      "with_cast": 1356,
-     "cast_rate": 6.5
+     "cast_rate": 6.6
     }
    }
   },
   "radio": {
-   "total": 2960,
-   "with_cast": 2062,
-   "cast_rate": 69.7
+   "total": 2648,
+   "with_cast": 1005,
+   "cast_rate": 38.0
   }
  }
 }

@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-25T05:30:49+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-25T15:37:24+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑いろはに千鳥 #240 絶品ラーメン企画！",
-   "date": "2026-12-25",
-   "start": "19:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEJpgEAE",
-   "program_id": 712901
-  },
-  {
-   "title": "トーキング千鳥★クリスマスなのに大反省会ＳＰ！モナキ・おヨネの㊙生態に千鳥爆笑！",
-   "date": "2026-12-25",
-   "start": "21:30",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQYyvUAM",
-   "program_id": 999869
-  },
   {
    "title": "すっかり　にちようチャップリン★絶好調ヤッホイ＆都内限定コント！？ザ・マミィ🈑",
    "date": "2026-12-27",
@@ -149,7 +129,7 @@
    "program_id": 419
   },
   {
-   "title": "千鳥＆直美の泥棒だらけの美術館🈑橋本環奈＆一ノ瀬ワタル・広瀬すず＆横山裕が大奮闘",
+   "title": "ドッキリ大晦日 千鳥＆直美の泥棒だらけの美術館🈑橋本環奈＆一ノ瀬ワタル＆広瀬すず",
    "date": "2026-12-31",
    "start": "18:00",
    "channel": "日テレ1",

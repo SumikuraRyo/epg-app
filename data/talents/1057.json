@@ -4,12 +4,22 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-25T05:31:52+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-25T15:38:23+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
   {
-   "title": "１月３日はさんタクゴールデンＳＰ🈑",
+   "title": "めざましどようび　道の駅お得野菜／フィギュア川﨑桜推しポイント🈑🈓",
+   "date": "2026-12-26",
+   "start": "06:00",
+   "channel": "フジテレビ",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQQgYvUAM",
+   "program_id": 41
+  },
+  {
+   "title": "１月３日はさんタクゴールデンＳＰ◆目黒蓮・杉咲花・森保監督ら豪華ゲストが参戦！🈑",
    "date": "2026-12-29",
    "start": "08:00",
    "channel": "フジテレビ",

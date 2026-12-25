@@ -4,8 +4,8 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-25T05:31:20+09:00",
- "tv_count": 18,
+ "fetched_at": "2026-12-25T15:37:53+09:00",
+ "tv_count": 20,
  "radio_count": 0,
  "programs": [
   {
@@ -187,6 +187,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwQgfk4AM",
    "program_id": 967915
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#330「中目黒・祐天寺」",
+   "date": "2027-01-02",
+   "start": "06:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAEzEMoAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#331「九段下」",
+   "date": "2027-01-02",
+   "start": "07:15",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAEzEMsAI",
+   "program_id": -1
   }
  ]
 }

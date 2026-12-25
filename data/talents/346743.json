@@ -4,9 +4,9 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-25T05:30:01+09:00",
- "tv_count": 15,
- "radio_count": 3,
+ "fetched_at": "2026-12-25T15:36:39+09:00",
+ "tv_count": 16,
+ "radio_count": 4,
  "programs": [
   {
    "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP🈑",
@@ -99,6 +99,16 @@
    "program_id": 1022094
   },
   {
+   "title": "あちこちオードリー年末SP【私の最高＆最悪オブザイヤー】🈑",
+   "date": "2026-12-29",
+   "start": "22:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQwIYMAM",
+   "program_id": 534918
+  },
+  {
    "title": "小峠地蔵とお狐風磨【年末ＳＰ】菊池風磨と同じアラサー高学歴の美女三人衆参上の巻",
    "date": "2026-12-30",
    "start": "01:00",
@@ -186,6 +196,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14399603",
+   "program_id": null
+  },
+  {
+   "title": "TBSラジオ 元日特番『サーヤ、福田、加納の100億年RADIO』",
+   "date": "2027-01-01",
+   "start": "16:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14410859",
    "program_id": null
   }
  ]

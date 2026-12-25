@@ -4,70 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-25T05:30:10+09:00",
- "tv_count": 28,
+ "fetched_at": "2026-12-25T15:36:47+09:00",
+ "tv_count": 26,
  "radio_count": 22,
  "programs": [
-  {
-   "title": "MTV VMAJ▼音楽授賞式",
-   "date": "2026-12-25",
-   "start": "12:30",
-   "channel": "MTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAFDi8YAI",
-   "program_id": -1
-  },
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season２ #5",
-   "date": "2026-12-25",
-   "start": "15:00",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEtkRoAI",
-   "program_id": -1
-  },
-  {
-   "title": "【終】伊藤かりんのアナログゲーム同好会season２ #6",
-   "date": "2026-12-25",
-   "start": "15:30",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEtkRsAI",
-   "program_id": -1
-  },
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season３ #1",
-   "date": "2026-12-25",
-   "start": "16:00",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEtkRwAI",
-   "program_id": -1
-  },
-  {
-   "title": "伊藤かりんのアナログゲーム同好会season３ #2",
-   "date": "2026-12-25",
-   "start": "16:30",
-   "channel": "メ〜テレNEXT",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEtkR0AI",
-   "program_id": -1
-  },
-  {
-   "title": "ミュージックステーション　ＳＵＰＥＲ　ＬＩＶＥ　豪華60組！重大発表も‼🈓🈑",
-   "date": "2026-12-25",
-   "start": "16:30",
-   "channel": "テレビ朝日",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQoGSsAM",
-   "program_id": 38
-  },
   {
    "title": "とっておきのクリスマスプレゼント！　「ＧＩＦＴ」ダイジェスト🈑",
    "date": "2026-12-26",
@@ -77,6 +17,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQQoGS4AM",
    "program_id": 1021502
+  },
+  {
+   "title": "めざましどようび　道の駅お得野菜／フィギュア川﨑桜推しポイント🈑🈓",
+   "date": "2026-12-26",
+   "start": "06:00",
+   "channel": "フジテレビ",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmeQQgYvUAM",
+   "program_id": 41
   },
   {
    "title": "ラーメンを食べる。 #10",
@@ -149,7 +99,7 @@
    "program_id": -1
   },
   {
-   "title": "乃木坂工事中🈑",
+   "title": "乃木坂工事中【決定！爆笑Ｂ級ニュース大賞　秘蔵動画が続々登場！】🈑",
    "date": "2026-12-28",
    "start": "01:15",
    "channel": "テレ東",
@@ -167,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewFFmXsAI",
    "program_id": -1
+  },
+  {
+   "title": "Ｖｅｎｕｅ１０１　紅白ＳＰＥＣＩＡＬ🈑🈞",
+   "date": "2026-12-29",
+   "start": "23:38",
+   "channel": "NHK総合1・東京",
+   "genre": "音楽",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQAGl4AM",
+   "program_id": 721263
   },
   {
    "title": "乃木坂46 スペシャル",
@@ -289,14 +249,24 @@
    "program_id": -1
   },
   {
-   "title": "ベルク presents 乃木坂46の乃木坂に相談だ！",
-   "date": "2026-12-18",
-   "start": "20:30",
-   "channel": "TOKYO FM",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14331145",
-   "program_id": null
+   "title": "VIVANT AKASAKA MISSION 拡大版",
+   "date": "2027-01-02",
+   "start": "02:20",
+   "channel": "TBSチャンネル1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAEoYhQAI",
+   "program_id": -1
+  },
+  {
+   "title": "乃木坂お試し中 #70",
+   "date": "2027-01-02",
+   "start": "10:30",
+   "channel": "TBSチャンネル1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAEoYRgAI",
+   "program_id": -1
   },
   {
    "title": "乃木坂46の「の」",
@@ -369,16 +339,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-24",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281065",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-24",
    "start": "01:00",
@@ -386,6 +346,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14357392",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-24",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281065",
    "program_id": null
   },
   {
@@ -449,16 +419,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-29",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14390156",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-12-29",
    "start": "00:00",
@@ -466,6 +426,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14384598",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-29",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14390156",
    "program_id": null
   },
   {
@@ -489,6 +459,16 @@
    "program_id": null
   },
   {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-31",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14384646",
+   "program_id": null
+  },
+  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-31",
    "start": "01:00",
@@ -499,13 +479,13 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-31",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
+   "title": "ベルク presents 乃木坂46の乃木坂に相談だ！",
+   "date": "2027-01-01",
+   "start": "20:30",
+   "channel": "TOKYO FM",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14384646",
+   "event_url": "https://bangumi.org/radio_events/r_14396924",
    "program_id": null
   }
  ]

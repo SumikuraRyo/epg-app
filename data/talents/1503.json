@@ -4,22 +4,12 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-25T05:30:41+09:00",
+ "fetched_at": "2026-12-25T15:37:17+09:00",
  "tv_count": 9,
  "radio_count": 0,
  "programs": [
   {
-   "title": "全力！脱力タイムズ【アインシュタイン稲田＆影山優佳、すごい方歌ってない⁉】🈑🈖",
-   "date": "2026-12-25",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQgYsoAM",
-   "program_id": 239387
-  },
-  {
-   "title": "アリタチャンピオン2★くりぃむしちゅー有田が手掛ける新お笑い番組",
+   "title": "アリタチャンピオン2★番組初の女性芸人バトル！",
    "date": "2026-12-26",
    "start": "00:58",
    "channel": "TBS1",
@@ -37,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmeQEzD-MAI",
    "program_id": -1
+  },
+  {
+   "title": "シューイチ🈑🈓ラーメンマニアが厳選！くりぃむ有田が選ぶ今年の1杯▼箱根駅伝注目校",
+   "date": "2026-12-27",
+   "start": "07:30",
+   "channel": "日テレ1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmegQQL-kAM",
+   "program_id": 12560
   },
   {
    "title": "全力！脱力タイムズ　#194　　新感覚の脱力ニュースバラエティ！",

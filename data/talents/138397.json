@@ -4,20 +4,10 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-25T05:31:44+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-25T15:38:15+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ミュージックステーション　ＳＵＰＥＲ　ＬＩＶＥ　豪華60組！重大発表も‼🈓🈑",
-   "date": "2026-12-25",
-   "start": "16:30",
-   "channel": "テレビ朝日",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQoGSsAM",
-   "program_id": 38
-  },
   {
    "title": "🈙ＨＥＲＯ（２００７）🅍🈑",
    "date": "2026-12-26",
@@ -29,7 +19,7 @@
    "program_id": 365334
   },
   {
-   "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑🈞",
+   "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",
    "date": "2026-12-27",
    "start": "22:56",
    "channel": "NHK総合1・東京",
@@ -49,6 +39,16 @@
    "program_id": -1
   },
   {
+   "title": "徹子の部屋　タモリ🈑",
+   "date": "2026-12-28",
+   "start": "13:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmewQoHAMAM",
+   "program_id": 213
+  },
+  {
    "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",
    "date": "2026-12-31",
    "start": "02:50",
@@ -66,6 +66,16 @@
    "genre": "映画",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwDa42YAI",
+   "program_id": -1
+  },
+  {
+   "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",
+   "date": "2027-01-02",
+   "start": "09:52",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQAKucAM",
    "program_id": -1
   }
  ]

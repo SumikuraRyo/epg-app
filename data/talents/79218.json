@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-25T05:30:55+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-25T15:37:29+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑かまいたちの掟 #243",
-   "date": "2026-12-25",
-   "start": "22:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEJpgUAE",
-   "program_id": 712591
-  },
   {
    "title": "かまいたちの知らんけど「お正月同期旅スペシャル」#204",
    "date": "2026-12-26",
@@ -129,7 +119,7 @@
    "program_id": 419
   },
   {
-   "title": "一茂×かまいたちゲンバ▼来年の運気上昇パワースポット&極上グルメ！開運のゲンバ🈑",
+   "title": "一茂×かまいたちゲンバ▼来年の運気上昇パワースポットめぐり&開運グルメのゲンバ🈑",
    "date": "2026-12-31",
    "start": "08:30",
    "channel": "日テレ1",

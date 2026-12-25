@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-25T05:32:09+09:00",
- "tv_count": 30,
+ "fetched_at": "2026-12-25T15:38:38+09:00",
+ "tv_count": 28,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-25",
-   "start": "22:29",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQAI6wAM",
-   "program_id": -1
-  },
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-26",
-   "start": "00:33",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQQAGbYAM",
-   "program_id": -1
-  },
   {
    "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
    "date": "2026-12-26",
@@ -219,7 +199,7 @@
    "program_id": 560513
   },
   {
-   "title": "あちこちオードリー　スペシャル🈑",
+   "title": "あちこちオードリー年末SP【私の最高＆最悪オブザイヤー】🈑",
    "date": "2026-12-29",
    "start": "22:00",
    "channel": "テレ東",
