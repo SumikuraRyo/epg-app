@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-24T21:13:41+09:00",
- "tv_count": 22,
+ "fetched_at": "2026-12-25T05:31:11+09:00",
+ "tv_count": 25,
  "radio_count": 2,
  "programs": [
   {
@@ -227,6 +227,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgQYy_wAM",
    "program_id": 903746
+  },
+  {
+   "title": "バナナマンの早起きせっかくグルメ元旦SP★初詣スポット＆正月オリジナルゲーム挑戦🈑",
+   "date": "2027-01-01",
+   "start": "05:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQYzKUAM",
+   "program_id": 648254
+  },
+  {
+   "title": "おしょうバズＴＶ　２０２７　vs石原良純！東京写真対決で吉村崇に最強刺客登場ＳＰ🈑",
+   "date": "2027-01-01",
+   "start": "12:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQoYSoAM",
+   "program_id": 629428
+  },
+  {
+   "title": "バナナサンド元日SP★M!LK全員集合＆Adoハモリ我慢＆豪華俳優が対抗戦🈖🈑🈓",
+   "date": "2027-01-01",
+   "start": "17:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQYzCYAM",
+   "program_id": 566326
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

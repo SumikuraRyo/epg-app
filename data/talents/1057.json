@@ -4,20 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-24T21:14:19+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-25T05:31:52+09:00",
+ "tv_count": 5,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "めざましテレビ【ＮｉｚｉＵ生歌唱／キラビトスゴ技ＳＰ／わんこ大賞】🈓",
-   "date": "2026-12-25",
-   "start": "05:25",
-   "channel": "フジテレビ",
-   "genre": "ニュース／報道",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQgYrgAM",
-   "program_id": 42
-  },
   {
    "title": "１月３日はさんタクゴールデンＳＰ🈑",
    "date": "2026-12-29",
@@ -26,7 +16,7 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQgfcYAM",
-   "program_id": -1
+   "program_id": 1022944
   },
   {
    "title": "古畑任三郎（第２シリーズ）＜デジタルリマスター版＞ #1-#5 ※#4は放送なし",

@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-24T21:13:20+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-25T05:30:49+09:00",
+ "tv_count": 16,
  "radio_count": 0,
  "programs": [
   {
@@ -167,16 +167,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/Amfmw4BKUAM",
    "program_id": 161597
-  },
-  {
-   "title": "【完全版】東京大衆歌謡楽団 東京公演 〜春の音色〜2026.3.1セシオン杉並",
-   "date": "2027-01-01",
-   "start": "02:30",
-   "channel": "GAORA SPORTS",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwD-eUQAI",
-   "program_id": -1
   }
  ]
 }

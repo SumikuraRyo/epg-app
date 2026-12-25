@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-24T21:12:31+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-25T05:30:01+09:00",
+ "tv_count": 15,
  "radio_count": 3,
  "programs": [
   {
@@ -137,6 +137,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgQYy_wAM",
    "program_id": 903746
+  },
+  {
+   "title": "フットンダ王決定戦２０２７【Ｍ－１王者参戦！王者・真空川北は初の４回優勝か】🈓",
+   "date": "2027-01-01",
+   "start": "01:59",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQQMGQAM",
+   "program_id": 698322
+  },
+  {
+   "title": "新春！爆笑ヒットパレード２０２７〜祝！放送６０回〜新年初笑いを生放送でお届け！🈑",
+   "date": "2027-01-01",
+   "start": "07:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQgfkgAM",
+   "program_id": 6037
   },
   {
    "title": "イースト駅前クリニック presents 川島明のねごと",

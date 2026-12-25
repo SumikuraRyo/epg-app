@@ -4,20 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-24T21:12:41+09:00",
- "tv_count": 29,
+ "fetched_at": "2026-12-25T05:30:10+09:00",
+ "tv_count": 28,
  "radio_count": 22,
  "programs": [
-  {
-   "title": "ラーメンを食べる。 #10",
-   "date": "2026-12-25",
-   "start": "11:00",
-   "channel": "ＭＯＮＤＯ ＴＶ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEnr7wAI",
-   "program_id": -1
-  },
   {
    "title": "MTV VMAJ▼音楽授賞式",
    "date": "2026-12-25",
@@ -339,16 +329,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-22",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14355992",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-12-22",
    "start": "00:00",
@@ -356,6 +336,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281020",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-22",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14355992",
    "program_id": null
   },
   {
@@ -379,16 +369,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-24",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14357392",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-24",
    "start": "01:00",
@@ -396,6 +376,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281065",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-24",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14357392",
    "program_id": null
   },
   {
@@ -459,16 +449,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！",
-   "date": "2026-12-29",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14384598",
-   "program_id": null
-  },
-  {
    "title": "レコメン！ 24時～25時",
    "date": "2026-12-29",
    "start": "00:00",
@@ -476,6 +456,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14390156",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2026-12-29",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14384598",
    "program_id": null
   },
   {
@@ -499,16 +489,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-31",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14384646",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-31",
    "start": "01:00",
@@ -516,6 +496,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14391431",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-31",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14384646",
    "program_id": null
   }
  ]

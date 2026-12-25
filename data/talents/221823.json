@@ -4,8 +4,8 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-24T21:14:52+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-25T05:32:25+09:00",
+ "tv_count": 7,
  "radio_count": 5,
  "programs": [
   {
@@ -57,6 +57,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmewQYy3gAM",
    "program_id": 2624
+  },
+  {
+   "title": "🈑岡村隆史の花の駐在さん 東京へ行く",
+   "date": "2027-01-01",
+   "start": "14:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwEJp80AE",
+   "program_id": 1022914
+  },
+  {
+   "title": "ドリーム東西ネタ合戦★元日14年連続！M-1＆コント王者が集結★田中樹＆森七菜🈑",
+   "date": "2027-01-01",
+   "start": "21:15",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQYzCwAM",
+   "program_id": 492390
   },
   {
    "title": "喋るズ「リリー・嶋佐のソプラノC」",

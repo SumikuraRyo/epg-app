@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-24T21:14:28+09:00",
- "tv_count": 26,
+ "fetched_at": "2026-12-25T05:32:00+09:00",
+ "tv_count": 27,
  "radio_count": 5,
  "programs": [
   {
@@ -267,6 +267,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgQgfhIAM",
    "program_id": 1009313
+  },
+  {
+   "title": "正月映画大百科２０２７",
+   "date": "2027-01-01",
+   "start": "13:15",
+   "channel": "tvk1",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amf2A4EgUAM",
+   "program_id": 694583
   },
   {
    "title": "ケンドーコバヤシとハリウッドザコシショウ ザ・ラジオショー（14時台）",

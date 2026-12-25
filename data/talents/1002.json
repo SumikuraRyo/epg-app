@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-24T21:14:36+09:00",
- "tv_count": 31,
+ "fetched_at": "2026-12-25T05:32:09+09:00",
+ "tv_count": 30,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "オードリーのNFL倶楽部 15[再]",
-   "date": "2026-12-25",
-   "start": "09:30",
-   "channel": "日テレジータス",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAEB5EUAI",
-   "program_id": -1
-  },
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-25",
-   "start": "12:21",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAQAGa4AM",
-   "program_id": -1
-  },
   {
    "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
    "date": "2026-12-25",
@@ -319,14 +299,14 @@
    "program_id": -1
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-20",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14334410",
-   "program_id": null
+   "title": "爆買い☆スター恩返し　ミセス藤澤＆チョコプラ長田が故郷で元日から爆買いＳＰ🈑",
+   "date": "2027-01-01",
+   "start": "14:50",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQgfksAM",
+   "program_id": 563536
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
@@ -336,6 +316,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280959",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-20",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14334410",
    "program_id": null
   },
   {
@@ -349,16 +339,6 @@
    "program_id": null
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14366269",
-   "program_id": null
-  },
-  {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
    "date": "2026-12-27",
    "start": "01:00",
@@ -366,6 +346,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14281128",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-27",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14366269",
    "program_id": null
   }
  ]

@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-24T21:13:34+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-25T05:31:03+09:00",
+ "tv_count": 12,
  "radio_count": 5,
  "programs": [
   {
@@ -97,6 +97,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgEr1HEAI",
    "program_id": -1
+  },
+  {
+   "title": "かのサンド増刊号◆新春！葛飾柴又で国仲涼子と帝釈天参道グルメ堪能！絶品うなぎも！",
+   "date": "2027-01-01",
+   "start": "05:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQgfkYAM",
+   "program_id": 924003
+  },
+  {
+   "title": "上沼×サンドの最幸運グランプリ２０２７🈑🈓",
+   "date": "2027-01-01",
+   "start": "14:20",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQQMGgAM",
+   "program_id": 968259
+  },
+  {
+   "title": "バナナサンド元日SP★M!LK全員集合＆Adoハモリ我慢＆豪華俳優が対抗戦🈖🈑🈓",
+   "date": "2027-01-01",
+   "start": "17:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQYzCYAM",
+   "program_id": 566326
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

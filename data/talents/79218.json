@@ -4,30 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-24T21:13:26+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-25T05:30:55+09:00",
+ "tv_count": 17,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かまいたちの知らんけど「かまいたち、ブラックマヨネーズ小杉、ダイアン津田」#186",
-   "date": "2026-12-25",
-   "start": "09:00",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAD-eJAAI",
-   "program_id": -1
-  },
-  {
-   "title": "かまいたちの知らんけど「かまいたち、バッテリィズ、令和ロマン松井ケムリ」#187",
-   "date": "2026-12-25",
-   "start": "10:30",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeAD-eJIAI",
-   "program_id": -1
-  },
   {
    "title": "🈑かまいたちの掟 #243",
    "date": "2026-12-25",
@@ -159,6 +139,26 @@
    "program_id": 897923
   },
   {
+   "title": "🈑OmOセレクション Y-tube大賞 Thursday #39",
+   "date": "2027-01-01",
+   "start": "03:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwEJp7wAE",
+   "program_id": 1009698
+  },
+  {
+   "title": "新春！爆笑ヒットパレード２０２７〜祝！放送６０回〜新年初笑いを生放送でお届け！🈑",
+   "date": "2027-01-01",
+   "start": "07:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQgfkgAM",
+   "program_id": 6037
+  },
+  {
    "title": "かまいたちの知らんけど「かまいたち、ダイアン津田、銀シャリ」#188",
    "date": "2027-01-01",
    "start": "09:00",
@@ -167,6 +167,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwD-eU8AI",
    "program_id": -1
+  },
+  {
+   "title": "新春！爆笑ヒットパレード２０２７〜祝！放送６０回〜新年初笑いを生放送でお届け！🈑",
+   "date": "2027-01-01",
+   "start": "13:50",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQgfkoAM",
+   "program_id": 6037
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

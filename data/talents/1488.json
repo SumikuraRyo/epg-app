@@ -4,8 +4,8 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-24T21:12:49+09:00",
- "tv_count": 2,
+ "fetched_at": "2026-12-25T05:30:18+09:00",
+ "tv_count": 3,
  "radio_count": 0,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQYzbcAM",
    "program_id": 984560
+  },
+  {
+   "title": "上田と女が吠える夜SP元旦▼笑う女に福来る！運気爆上げ全国開運ツアー🈑",
+   "date": "2027-01-01",
+   "start": "08:55",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfwQQMGYAM",
+   "program_id": 681914
   }
  ]
 }
