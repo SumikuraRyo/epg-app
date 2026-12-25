@@ -4,30 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-25T15:37:17+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-25T21:14:13+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "アリタチャンピオン2★番組初の女性芸人バトル！",
-   "date": "2026-12-26",
-   "start": "00:58",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQQYyv0AM",
-   "program_id": 1011240
-  },
-  {
-   "title": "全力！脱力タイムズ　#193　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-26",
-   "start": "05:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQEzD-MAI",
-   "program_id": -1
-  },
   {
    "title": "シューイチ🈑🈓ラーメンマニアが厳選！くりぃむ有田が選ぶ今年の1杯▼箱根駅伝注目校",
    "date": "2026-12-27",
