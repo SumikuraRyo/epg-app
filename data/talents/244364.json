@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-26T05:28:27+09:00",
- "tv_count": 24,
+ "fetched_at": "2026-12-26T14:50:47+09:00",
+ "tv_count": 25,
  "radio_count": 4,
  "programs": [
   {
@@ -187,6 +187,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
    "program_id": 419
+  },
+  {
+   "title": "クイズ☆正解は一年後 2026",
+   "date": "2026-12-30",
+   "start": "23:40",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQYzJsAM",
+   "program_id": 147461
   },
   {
    "title": "ＴＨＥ　スリル▼劇団ひとり主演！スリリングな映画が進む中ミッションゲームが始まる",

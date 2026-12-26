@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:26:18+09:00",
+ "generated_at": "2026-12-26T14:48:40+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
  "channel_count": 175,
  "channel_by_category": {
@@ -9,7 +9,7 @@
   "other": 0,
   "radio": 13
  },
- "programme_count": 26745,
+ "programme_count": 26365,
  "dates": [
   "2026-12-25",
   "2026-12-26",
@@ -30,28 +30,73 @@
   {
    "feed": "japanterebi",
    "channels": 158,
-   "programmes": 22665
+   "programmes": 21409
   }
  ],
  "radio": {
   "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
-  "programme_count": 2438,
+  "programme_count": 3001,
   "by_channel": {
-   "TBSラジオ": 131,
-   "文化放送": 232,
-   "ニッポン放送": 170,
-   "interfm": 257,
-   "TOKYO FM": 233,
-   "J-WAVE": 112,
-   "ラジオ日本": 251,
+   "TBSラジオ": 212,
+   "文化放送": 299,
+   "ニッポン放送": 218,
+   "interfm": 330,
+   "TOKYO FM": 322,
+   "J-WAVE": 147,
+   "ラジオ日本": 336,
    "bayfm": 249,
    "NACK5": 204,
    "FMヨコハマ": 199,
    "IBS茨城放送": 192,
-   "ラジオNIKKEI": 156,
-   "ラジオNIKKEI第2": 52
+   "ラジオNIKKEI": 220,
+   "ラジオNIKKEI第2": 73
   },
   "feeds": [
+   {
+    "feed": "radiko:TBS",
+    "channel": "TBSラジオ",
+    "programmes": 370
+   },
+   {
+    "feed": "radiko:QRR",
+    "channel": "文化放送",
+    "programmes": 513
+   },
+   {
+    "feed": "radiko:LFR",
+    "channel": "ニッポン放送",
+    "programmes": 359
+   },
+   {
+    "feed": "radiko:JORF",
+    "channel": "ラジオ日本",
+    "programmes": 583
+   },
+   {
+    "feed": "radiko:RN1",
+    "channel": "ラジオNIKKEI",
+    "programmes": 374
+   },
+   {
+    "feed": "radiko:RN2",
+    "channel": "ラジオNIKKEI第2",
+    "programmes": 121
+   },
+   {
+    "feed": "radiko:INT",
+    "channel": "interfm",
+    "programmes": 584
+   },
+   {
+    "feed": "radiko:FMT",
+    "channel": "TOKYO FM",
+    "programmes": 550
+   },
+   {
+    "feed": "radiko:FMJ",
+    "channel": "J-WAVE",
+    "programmes": 249
+   },
    {
     "feed": "radiko:YFM",
     "channel": "FMヨコハマ",
@@ -75,30 +120,30 @@
   ]
  },
  "genre": {
-  "total": 26745,
-  "with_category": 4300,
-  "category_rate": 16.1,
-  "with_genre": 18030,
-  "genre_rate": 67.4,
+  "total": 26365,
+  "with_category": 4305,
+  "category_rate": 16.3,
+  "with_genre": 17786,
+  "genre_rate": 67.5,
   "by_source": {
-   "feed": 4300,
-   "title": 6056,
-   "channel": 7674
+   "feed": 4305,
+   "title": 5948,
+   "channel": 7533
   },
   "by_bucket": {
-   "ニュース／報道": 2496,
-   "スポーツ": 3365,
-   "ドラマ": 1580,
-   "映画": 1107,
+   "ニュース／報道": 2473,
+   "スポーツ": 3286,
+   "ドラマ": 1576,
+   "映画": 1106,
    "アニメ／特撮": 1570,
    "バラエティ": 638,
-   "音楽": 1273,
-   "ドキュメンタリー／教養": 1649,
-   "情報／ワイドショー": 2744,
+   "音楽": 1239,
+   "ドキュメンタリー／教養": 1628,
+   "情報／ワイドショー": 2717,
    "趣味／教育": 416,
    "劇場／公演": 225,
-   "ショッピング": 967,
-   "その他": 8715
+   "ショッピング": 912,
+   "その他": 8579
   },
   "by_channel_category": {
    "terrestrial": {
@@ -116,20 +161,20 @@
     "genre_rate": 50.5
    },
    "cs": {
-    "total": 20493,
-    "with_category": 3415,
-    "category_rate": 16.7,
-    "with_genre": 15745,
-    "genre_rate": 76.8
+    "total": 20113,
+    "with_category": 3420,
+    "category_rate": 17.0,
+    "with_genre": 15501,
+    "genre_rate": 77.1
    }
   }
  },
  "cast": {
-  "total": 29183,
-  "with_cast": 2171,
-  "cast_rate": 7.4,
+  "total": 29366,
+  "with_cast": 3652,
+  "cast_rate": 12.4,
   "tv": {
-   "total": 26745,
+   "total": 26365,
    "with_cast": 1378,
    "cast_rate": 5.2,
    "by_channel_category": {
@@ -144,16 +189,16 @@
      "cast_rate": 0.9
     },
     "cs": {
-     "total": 20493,
+     "total": 20113,
      "with_cast": 1336,
-     "cast_rate": 6.5
+     "cast_rate": 6.6
     }
    }
   },
   "radio": {
-   "total": 2438,
-   "with_cast": 793,
-   "cast_rate": 32.5
+   "total": 3001,
+   "with_cast": 2274,
+   "cast_rate": 75.8
   }
  }
 }

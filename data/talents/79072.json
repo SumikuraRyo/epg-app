@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-26T05:28:43+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-26T14:51:02+09:00",
+ "tv_count": 8,
  "radio_count": 2,
  "programs": [
   {
@@ -27,6 +27,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfQQYzLYAM",
    "program_id": 970941
+  },
+  {
+   "title": "クイズ☆正解は一年後 2026",
+   "date": "2026-12-30",
+   "start": "23:40",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQYzJsAM",
+   "program_id": 147461
   },
   {
    "title": "ダイアンのガチで！ごめんやす",

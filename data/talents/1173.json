@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-26T05:26:58+09:00",
+ "fetched_at": "2026-12-26T14:49:18+09:00",
  "tv_count": 6,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "手越×孝太郎の今こそ栓を抜く時だ▼名コンビ再び！完全ノープラン最高のアテ探し旅🈑",
-   "date": "2026-12-26",
-   "start": "14:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewQYyxEAM",
-   "program_id": 993474
-  },
   {
    "title": "ゴッドタン【愛のある説教ＳＰ】",
    "date": "2026-12-27",
@@ -47,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfAQwIX8AM",
    "program_id": 2720
+  },
+  {
+   "title": "クイズ☆正解は一年後 2026",
+   "date": "2026-12-30",
+   "start": "23:40",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfQQYzJsAM",
+   "program_id": 147461
   },
   {
    "title": "有吉くんの正直さんぽ　#349「糀谷」",
