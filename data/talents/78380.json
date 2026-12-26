@@ -4,7 +4,7 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-26T14:49:53+09:00",
+ "fetched_at": "2026-12-26T20:01:08+09:00",
  "tv_count": 14,
  "radio_count": 5,
  "programs": [
@@ -149,16 +149,6 @@
    "program_id": 6066
   },
   {
-   "title": "サンドウィッチマン ザ・ラジオショー サタデー",
-   "date": "2026-12-19",
-   "start": "13:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14334401",
-   "program_id": null
-  },
-  {
    "title": "ラジオでウラ実況!? M-1グランプリ2026",
    "date": "2026-12-20",
    "start": "18:00",
@@ -196,6 +186,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14366253",
+   "program_id": null
+  },
+  {
+   "title": "サンドウィッチマン ザ・ラジオショー サタデー",
+   "date": "2027-01-02",
+   "start": "13:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14400473",
    "program_id": null
   }
  ]
