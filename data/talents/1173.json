@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-25T21:13:58+09:00",
+ "fetched_at": "2026-12-26T05:26:58+09:00",
  "tv_count": 6,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "天才！！カンパニー🈑お口、クチュクチュ。モンダミンがやさしい使用感でお口ケア！",
-   "date": "2026-12-26",
-   "start": "11:25",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQQQL8QAM",
-   "program_id": 4368
-  },
   {
    "title": "手越×孝太郎の今こそ栓を抜く時だ▼名コンビ再び！完全ノープラン最高のアテ探し旅🈑",
    "date": "2026-12-26",
@@ -67,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgEzEyQAI",
    "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ新春ＳＰ　ｉｎ富山【氷見・高岡の絶品冬グルメを満喫！】🈑",
+   "date": "2027-01-02",
+   "start": "09:30",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQgfmgAM",
+   "program_id": 37137
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",

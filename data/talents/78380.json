@@ -4,8 +4,8 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-25T21:14:34+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-26T05:27:32+09:00",
+ "tv_count": 15,
  "radio_count": 5,
  "programs": [
   {
@@ -127,6 +127,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwQYzCYAM",
    "program_id": 566326
+  },
+  {
+   "title": "新春！朝まで帰れま１０　大人気ファミレス＆牛丼チェーンに今旬芸能人が挑戦ＳＰ🈑",
+   "date": "2027-01-02",
+   "start": "01:25",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQoYTEAM",
+   "program_id": 311157
+  },
+  {
+   "title": "サンド＆芦田愛菜の博士ちゃん　傑作選　サンド＆中尾明慶スイス４００kmの旅🈑",
+   "date": "2027-01-02",
+   "start": "10:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQoYjMAM",
+   "program_id": 567824
+  },
+  {
+   "title": "新春！お笑い名人寄席🈑",
+   "date": "2027-01-02",
+   "start": "15:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQwKEgAM",
+   "program_id": 6066
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

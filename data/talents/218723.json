@@ -4,30 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-25T21:13:43+09:00",
- "tv_count": 25,
+ "fetched_at": "2026-12-26T05:26:41+09:00",
+ "tv_count": 23,
  "radio_count": 22,
  "programs": [
-  {
-   "title": "めざましどようび　道の駅お得野菜／フィギュア川﨑桜推しポイント🈑🈓",
-   "date": "2026-12-26",
-   "start": "06:00",
-   "channel": "フジテレビ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQQgYvUAM",
-   "program_id": 41
-  },
-  {
-   "title": "ラーメンを食べる。 #10",
-   "date": "2026-12-26",
-   "start": "08:30",
-   "channel": "ＭＯＮＤＯ ＴＶ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQEnr9QAI",
-   "program_id": -1
-  },
   {
    "title": "Spicy Sessions -THE LIVE- 2026 with K・家入レオ",
    "date": "2026-12-26",
@@ -289,16 +269,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！",
-   "date": "2026-12-22",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281020",
-   "program_id": null
-  },
-  {
    "title": "レコメン！ 24時～25時",
    "date": "2026-12-22",
    "start": "00:00",
@@ -306,6 +276,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14355992",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2026-12-22",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281020",
    "program_id": null
   },
   {

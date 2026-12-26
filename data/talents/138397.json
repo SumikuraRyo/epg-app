@@ -4,20 +4,10 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-25T21:15:12+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-26T05:28:11+09:00",
+ "tv_count": 9,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈙ＨＥＲＯ（２００７）🅍🈑",
-   "date": "2026-12-26",
-   "start": "08:45",
-   "channel": "WOWOWシネマ",
-   "genre": "映画",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQDBJI4AE",
-   "program_id": 365334
-  },
   {
    "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",
    "date": "2026-12-27",
@@ -67,6 +57,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwDa42YAI",
    "program_id": -1
+  },
+  {
+   "title": "ブラタモリ　皇居・江戸城本丸跡▼徳川幕府が築いた天下泰平の秘密に迫る！🈖🈑🈞",
+   "date": "2027-01-02",
+   "start": "07:20",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQAFWEAM",
+   "program_id": 16908
+  },
+  {
+   "title": "ブラタモリ　皇居東御苑▼皇居のおかげで江戸城は守られた！？その秘密に迫る🈖🈑🈞",
+   "date": "2027-01-02",
+   "start": "07:57",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQAFWMAM",
+   "program_id": 16908
+  },
+  {
+   "title": "知的探求フロンティア　タモリ・山中伸弥の！？　宇宙とは何か🈖🈑🈞",
+   "date": "2027-01-02",
+   "start": "08:34",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQAFWUAM",
+   "program_id": 945342
   },
   {
    "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",

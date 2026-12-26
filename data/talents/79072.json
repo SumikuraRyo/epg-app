@@ -4,20 +4,10 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-25T21:15:43+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-26T05:28:43+09:00",
+ "tv_count": 7,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑ダイアンのガチで！ごめんやす #241",
-   "date": "2026-12-26",
-   "start": "09:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQEJpqcAE",
-   "program_id": 718746
-  },
   {
    "title": "ダイアンのガチで！ごめんやす▽スリングショットの達人に会ってほしい！",
    "date": "2026-12-28",
@@ -67,6 +57,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgQQMGMAM",
    "program_id": 142
+  },
+  {
+   "title": "さんまのまんま　４３年目突入！大新年会ＳＰ　岡田仲野が熱唱▼津田イコラブ杉咲花🈑",
+   "date": "2027-01-02",
+   "start": "15:40",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQgfm0AM",
+   "program_id": 3089
+  },
+  {
+   "title": "【津田がマジック見破ったら1000万円】日本最強マジシャン5人VSダイアン津田🈑",
+   "date": "2027-01-02",
+   "start": "22:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQwJ7cAM",
+   "program_id": 1023215
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

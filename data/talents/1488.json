@@ -4,8 +4,8 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-25T21:13:50+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-26T05:26:50+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwQQMGYAM",
    "program_id": 681914
+  },
+  {
+   "title": "大追跡グローバルヒストリー　アルゼンチン　鉄道にかけた謎の日本人🈖🈑🈞",
+   "date": "2027-01-02",
+   "start": "17:15",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQAFXUAM",
+   "program_id": 905050
   }
  ]
 }

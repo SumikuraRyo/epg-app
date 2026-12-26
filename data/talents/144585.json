@@ -4,8 +4,8 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-25T21:14:56+09:00",
- "tv_count": 3,
+ "fetched_at": "2026-12-26T05:27:56+09:00",
+ "tv_count": 4,
  "radio_count": 0,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwQQMGsAM",
    "program_id": 34573
+  },
+  {
+   "title": "徹子の部屋SP　51周年も頑張ります！感謝を込めて珠玉のトークをお届け　前編🈑",
+   "date": "2027-01-02",
+   "start": "06:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQoYi8AM",
+   "program_id": 213
   }
  ]
 }

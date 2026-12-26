@@ -4,20 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-25T21:15:19+09:00",
+ "fetched_at": "2026-12-26T05:28:18+09:00",
  "tv_count": 6,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "めざましどようび　道の駅お得野菜／フィギュア川﨑桜推しポイント🈑🈓",
-   "date": "2026-12-26",
-   "start": "06:00",
-   "channel": "フジテレビ",
-   "genre": "情報／ワイドショー",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQQgYvUAM",
-   "program_id": 41
-  },
   {
    "title": "１月３日はさんタクゴールデンＳＰ◆目黒蓮・杉咲花・森保監督ら豪華ゲストが参戦！🈑",
    "date": "2026-12-29",
@@ -67,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfgQgfggAM",
    "program_id": 698558
+  },
+  {
+   "title": "さんまのまんま　４３年目突入！大新年会ＳＰ　岡田仲野が熱唱▼津田イコラブ杉咲花🈑",
+   "date": "2027-01-02",
+   "start": "15:40",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQgfm0AM",
+   "program_id": 3089
   }
  ]
 }

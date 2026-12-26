@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-25T21:14:26+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-26T05:27:25+09:00",
+ "tv_count": 17,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かまいたちの知らんけど「お正月同期旅スペシャル」#204",
-   "date": "2026-12-26",
-   "start": "11:30",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQD-eLAAI",
-   "program_id": -1
-  },
   {
    "title": "一茂×かまいたちゲンバ▼外国人殺到の日本スニーカー＆忍者がもてなすコース料理🈑",
    "date": "2026-12-27",
@@ -167,6 +157,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwQgfkoAM",
    "program_id": 6037
+  },
+  {
+   "title": "ＧＲＡＮＤ３【芸人最強オリジナルトリオ決定戦】新ネタ＆大喜利で競う新たな大会",
+   "date": "2027-01-02",
+   "start": "00:10",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQYzDUAM",
+   "program_id": 1003497
+  },
+  {
+   "title": "🈑OmOセレクション Y-tube大賞 Friday #39",
+   "date": "2027-01-02",
+   "start": "03:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAEJp9kAE",
+   "program_id": 1009698
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-25T21:13:35+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-26T05:26:33+09:00",
+ "tv_count": 16,
  "radio_count": 4,
  "programs": [
   {
@@ -157,6 +157,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwQgfkgAM",
    "program_id": 6037
+  },
+  {
+   "title": "それＳｎｏｗ　Ｍａｎにやらせて下さい★新春フレンドパーク４時間SP🈑🈓",
+   "date": "2027-01-02",
+   "start": "17:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQYzFcAM",
+   "program_id": 579653
   },
   {
    "title": "イースト駅前クリニック presents 川島明のねごと",

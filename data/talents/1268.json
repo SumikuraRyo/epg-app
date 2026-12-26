@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-25T21:15:04+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-26T05:28:04+09:00",
+ "tv_count": 14,
  "radio_count": 0,
  "programs": [
   {
@@ -89,6 +89,16 @@
    "program_id": 174
   },
   {
+   "title": "県民スター栄誉賞🈑超豪華地元の顔が集結！堺雅人・綾瀬はるか・八村塁・さんま",
+   "date": "2026-12-29",
+   "start": "18:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmfAQQMC0AM",
+   "program_id": 861046
+  },
+  {
    "title": "ポツンと一軒家　傑作選🈑",
    "date": "2026-12-31",
    "start": "09:00",
@@ -117,6 +127,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwDa42YAI",
    "program_id": -1
+  },
+  {
+   "title": "所さんの世田谷ベース　第308回「電波ごっこはいらない」🈑",
+   "date": "2027-01-02",
+   "start": "22:00",
+   "channel": "ＢＳフジ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAC1QM8BQ",
+   "program_id": 484815
+  },
+  {
+   "title": "所さんの世田谷ベース　第308回「電波ごっこはいらない」🈑",
+   "date": "2027-01-02",
+   "start": "22:00",
+   "channel": "BSフジ・181",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAC1QM8AE",
+   "program_id": 15894
   }
  ]
 }

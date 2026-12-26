@@ -4,8 +4,8 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-25T21:14:41+09:00",
- "tv_count": 23,
+ "fetched_at": "2026-12-26T05:27:40+09:00",
+ "tv_count": 24,
  "radio_count": 2,
  "programs": [
   {
@@ -237,6 +237,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmfwQYzCYAM",
    "program_id": 566326
+  },
+  {
+   "title": "バナナマンの早起きせっかくグルメ★特別編「THE TIME,」コラボ太鼓判SP🈑",
+   "date": "2027-01-02",
+   "start": "05:40",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQYzKYAM",
+   "program_id": 648254
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

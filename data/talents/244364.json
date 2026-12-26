@@ -4,30 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-25T21:15:28+09:00",
- "tv_count": 25,
+ "fetched_at": "2026-12-26T05:28:27+09:00",
+ "tv_count": 24,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "霜降り明星せいやのスーパーキングTV　★スタジオでモルック大会！",
-   "date": "2026-12-26",
-   "start": "08:00",
-   "channel": "TOKYO MX1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeVw4vs0AM",
-   "program_id": 984975
-  },
-  {
-   "title": "大晦日は新しいカギＳＰ！杉咲花・亀梨和也・間宮祥太朗！豪華ゲスト全力かくれんぼ🈑",
-   "date": "2026-12-26",
-   "start": "10:25",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQQgfZgAM",
-   "program_id": 1021423
-  },
   {
    "title": "読売日本交響楽団　粗品と絶品クラシック　第九拡大ＳＰ！年の瀬に響く歓喜の歌🅍",
    "date": "2026-12-27",
@@ -259,14 +239,14 @@
    "program_id": 694583
   },
   {
-   "title": "霜降り明星のオールナイトニッポン",
-   "date": "2026-12-26",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14362354",
-   "program_id": null
+   "title": "霜降り明星せいやのスーパーキングTVお正月を探そう　30分拡大SP　★せいやの新春芸",
+   "date": "2027-01-02",
+   "start": "07:30",
+   "channel": "TOKYO MX1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgFw4wxsAM",
+   "program_id": 984975
   },
   {
    "title": "オールナイトニッポン",
@@ -279,13 +259,13 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2027-01-02",
+   "title": "霜降り明星のオールナイトニッポン",
+   "date": "2026-12-26",
    "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
+   "channel": "ニッポン放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14384689",
+   "event_url": "https://bangumi.org/radio_events/r_14362354",
    "program_id": null
   },
   {
@@ -296,6 +276,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14398313",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2027-01-02",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14384689",
    "program_id": null
   }
  ]

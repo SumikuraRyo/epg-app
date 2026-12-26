@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-25T21:15:35+09:00",
+ "fetched_at": "2026-12-26T05:28:35+09:00",
  "tv_count": 27,
  "radio_count": 5,
  "programs": [
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-26",
-   "start": "09:28",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewQAIDIAM",
-   "program_id": -1
-  },
-  {
-   "title": "テレ東系旅の日〜ローカル路線バス乗り継ぎの旅〜　傑作選🈑",
-   "date": "2026-12-26",
-   "start": "11:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmeQQwJq0AM",
-   "program_id": 1021426
-  },
   {
    "title": "オードリー春日の知らない街で自腹せんべろSP【静岡県沼津駅】衝撃！9時間超えロケ🈑",
    "date": "2026-12-26",
@@ -279,14 +259,24 @@
    "program_id": 563536
   },
   {
-   "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-20",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14334410",
-   "program_id": null
+   "title": "ＧＲＡＮＤ３【芸人最強オリジナルトリオ決定戦】新ネタ＆大喜利で競う新たな大会",
+   "date": "2027-01-02",
+   "start": "00:10",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQYzDUAM",
+   "program_id": 1003497
+  },
+  {
+   "title": "いくらかわかる金？9日（土）3時間SP★春日デカ盛りグルメに鈴木亮平大興奮！🈑",
+   "date": "2027-01-02",
+   "start": "14:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAQYzFAAM",
+   "program_id": 1023186
   },
   {
    "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
@@ -296,6 +286,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14280959",
+   "program_id": null
+  },
+  {
+   "title": "オードリーのオールナイトニッポン",
+   "date": "2026-12-20",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14334410",
    "program_id": null
   },
   {
