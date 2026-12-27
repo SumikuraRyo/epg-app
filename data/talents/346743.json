@@ -4,9 +4,9 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-27T05:13:55+09:00",
+ "fetched_at": "2026-12-27T15:14:15+09:00",
  "tv_count": 13,
- "radio_count": 4,
+ "radio_count": 3,
  "programs": [
   {
    "title": "ドラマ「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP🈑",
@@ -137,16 +137,6 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgAQYzFcAM",
    "program_id": 579653
-  },
-  {
-   "title": "イースト駅前クリニック presents 川島明のねごと",
-   "date": "2026-12-20",
-   "start": "19:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14347357",
-   "program_id": null
   },
   {
    "title": "ラランド・ツキの兎",

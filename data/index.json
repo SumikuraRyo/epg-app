@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:13:40+09:00",
+ "generated_at": "2026-12-27T15:14:01+09:00",
  "timezone": "Asia/Tokyo (all feeds corrected to JST: epgpw +1h, japanterebi +9h, radiko +0h)",
  "channel_count": 175,
  "channel_by_category": {
@@ -9,7 +9,7 @@
   "other": 0,
   "radio": 13
  },
- "programme_count": 26299,
+ "programme_count": 26095,
  "dates": [
   "2026-12-26",
   "2026-12-27",
@@ -30,63 +30,28 @@
   {
    "feed": "japanterebi",
    "channels": 158,
-   "programmes": 22429
+   "programmes": 21711
   }
  ],
  "radio": {
   "source": "radiko weekly program XML (https://radiko.jp/v3/program/station/weekly/<station>.xml)",
-  "programme_count": 2871,
+  "programme_count": 2476,
   "by_channel": {
-   "TBSラジオ": 222,
-   "文化放送": 303,
-   "ニッポン放送": 221,
-   "interfm": 330,
-   "TOKYO FM": 340,
+   "TBSラジオ": 123,
+   "文化放送": 224,
+   "ニッポン放送": 173,
+   "interfm": 256,
+   "TOKYO FM": 217,
    "J-WAVE": 150,
    "ラジオ日本": 256,
-   "bayfm": 183,
+   "bayfm": 250,
    "NACK5": 210,
    "FMヨコハマ": 204,
    "IBS茨城放送": 191,
-   "ラジオNIKKEI": 198,
-   "ラジオNIKKEI第2": 63
+   "ラジオNIKKEI": 171,
+   "ラジオNIKKEI第2": 51
   },
   "feeds": [
-   {
-    "feed": "radiko:TBS",
-    "channel": "TBSラジオ",
-    "programmes": 370
-   },
-   {
-    "feed": "radiko:QRR",
-    "channel": "文化放送",
-    "programmes": 512
-   },
-   {
-    "feed": "radiko:LFR",
-    "channel": "ニッポン放送",
-    "programmes": 366
-   },
-   {
-    "feed": "radiko:RN1",
-    "channel": "ラジオNIKKEI",
-    "programmes": 370
-   },
-   {
-    "feed": "radiko:RN2",
-    "channel": "ラジオNIKKEI第2",
-    "programmes": 119
-   },
-   {
-    "feed": "radiko:INT",
-    "channel": "interfm",
-    "programmes": 584
-   },
-   {
-    "feed": "radiko:FMT",
-    "channel": "TOKYO FM",
-    "programmes": 549
-   },
    {
     "feed": "radiko:FMJ",
     "channel": "J-WAVE",
@@ -96,6 +61,11 @@
     "feed": "radiko:YFM",
     "channel": "FMヨコハマ",
     "programmes": 338
+   },
+   {
+    "feed": "radiko:BAYFM78",
+    "channel": "bayfm",
+    "programmes": 424
    },
    {
     "feed": "radiko:NACK5",
@@ -110,30 +80,30 @@
   ]
  },
  "genre": {
-  "total": 26299,
-  "with_category": 4325,
-  "category_rate": 16.4,
-  "with_genre": 18224,
-  "genre_rate": 69.3,
+  "total": 26095,
+  "with_category": 4327,
+  "category_rate": 16.6,
+  "with_genre": 18111,
+  "genre_rate": 69.4,
   "by_source": {
-   "feed": 4325,
-   "title": 6309,
-   "channel": 7590
+   "feed": 4327,
+   "title": 6269,
+   "channel": 7515
   },
   "by_bucket": {
-   "ニュース／報道": 2519,
-   "スポーツ": 3332,
+   "ニュース／報道": 2517,
+   "スポーツ": 3289,
    "ドラマ": 1856,
    "映画": 1087,
    "アニメ／特撮": 1649,
-   "バラエティ": 672,
-   "音楽": 1255,
-   "ドキュメンタリー／教養": 1632,
-   "情報／ワイドショー": 2615,
+   "バラエティ": 673,
+   "音楽": 1243,
+   "ドキュメンタリー／教養": 1625,
+   "情報／ワイドショー": 2602,
    "趣味／教育": 421,
    "劇場／公演": 223,
-   "ショッピング": 963,
-   "その他": 8075
+   "ショッピング": 926,
+   "その他": 7984
   },
   "by_channel_category": {
    "terrestrial": {
@@ -151,20 +121,20 @@
     "genre_rate": 52.6
    },
    "cs": {
-    "total": 20329,
-    "with_category": 3437,
-    "category_rate": 16.9,
-    "with_genre": 15939,
-    "genre_rate": 78.4
+    "total": 20125,
+    "with_category": 3439,
+    "category_rate": 17.1,
+    "with_genre": 15826,
+    "genre_rate": 78.6
    }
   }
  },
  "cast": {
-  "total": 29170,
-  "with_cast": 3301,
-  "cast_rate": 11.3,
+  "total": 28571,
+  "with_cast": 2347,
+  "cast_rate": 8.2,
   "tv": {
-   "total": 26299,
+   "total": 26095,
    "with_cast": 1420,
    "cast_rate": 5.4,
    "by_channel_category": {
@@ -179,16 +149,16 @@
      "cast_rate": 0.8
     },
     "cs": {
-     "total": 20329,
+     "total": 20125,
      "with_cast": 1383,
-     "cast_rate": 6.8
+     "cast_rate": 6.9
     }
    }
   },
   "radio": {
-   "total": 2871,
-   "with_cast": 1881,
-   "cast_rate": 65.5
+   "total": 2476,
+   "with_cast": 927,
+   "cast_rate": 37.4
   }
  }
 }
