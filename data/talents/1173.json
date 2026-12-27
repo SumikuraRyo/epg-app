@@ -4,8 +4,8 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-26T20:00:32+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-27T05:14:17+09:00",
+ "tv_count": 6,
  "radio_count": 2,
  "programs": [
   {
@@ -57,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgAQgfmgAM",
    "program_id": 37137
+  },
+  {
+   "title": "あしたが変わるトリセツショー　さらば正月不調！“からだ大回復”🈖🈑🈞",
+   "date": "2027-01-03",
+   "start": "10:40",
+   "channel": "NHK総合1・東京",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQQAGowAM",
+   "program_id": 717487
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",

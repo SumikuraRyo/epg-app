@@ -4,40 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-26T20:02:10+09:00",
- "tv_count": 24,
+ "fetched_at": "2026-12-27T05:15:56+09:00",
+ "tv_count": 23,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "ポケモンとどこいく！？【モナキ、なにわ男子が揃って登場！ほんまやで☆】🈑🈓",
-   "date": "2026-12-27",
-   "start": "07:30",
-   "channel": "テレ東",
-   "genre": "アニメ／特撮",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmegQwIOQAM",
-   "program_id": 716041
-  },
-  {
-   "title": "２７日１９時半〜１００カメ「高速道路」放送！見どころを１分で紹介！",
-   "date": "2026-12-27",
-   "start": "11:37",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQAI9MAM",
-   "program_id": -1
-  },
-  {
-   "title": "スクール革命！年末恒例！お鍋の会▼背徳鍋＆極上シメをかけダーツ争奪🈑",
-   "date": "2026-12-27",
-   "start": "11:45",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmegQQL-0AM",
-   "program_id": 2060
-  },
   {
    "title": "アガサ・クリスティー ゼロ時間へ #1 🈑",
    "date": "2026-12-27",
@@ -237,6 +207,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgAQYzFAAM",
    "program_id": 1023186
+  },
+  {
+   "title": "しくじり先生　俺みたいになるな‼　　新春特別授業　宇宙飛行士・野口聡一先生🈑",
+   "date": "2027-01-03",
+   "start": "00:10",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQQoYikAM",
+   "program_id": 134219
+  },
+  {
+   "title": "ソレダメ！　予習復習スペシャル🈑",
+   "date": "2027-01-03",
+   "start": "05:45",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQQwKEwAM",
+   "program_id": 240239
   },
   {
    "title": "[無料]有吉くんの正直さんぽ　#332「両国」",

@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-26T20:01:39+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-27T05:15:26+09:00",
+ "tv_count": 15,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "所さんの目がテン！🈑いきものの森で国の天然記念物ヤマネの撮影に成功⁉",
-   "date": "2026-12-27",
-   "start": "07:00",
-   "channel": "日テレ1",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmegQQL-gAM",
-   "program_id": 865
-  },
   {
    "title": "🈑大改造！！劇的ビフォーアフター　2本立てスペシャル",
    "date": "2026-12-27",
@@ -112,6 +102,16 @@
    "title": "所さんの世田谷ベース　第308回「電波ごっこはいらない」🈑",
    "date": "2027-01-02",
    "start": "22:00",
+   "channel": "BSフジ・181",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgAC1QM8AE",
+   "program_id": 15894
+  },
+  {
+   "title": "所さんの世田谷ベース　第308回「電波ごっこはいらない」🈑",
+   "date": "2027-01-02",
+   "start": "22:00",
    "channel": "ＢＳフジ４Ｋ",
    "genre": "バラエティ",
    "medium": "tv",
@@ -119,14 +119,44 @@
    "program_id": 484815
   },
   {
-   "title": "所さんの世田谷ベース　第308回「電波ごっこはいらない」🈑",
-   "date": "2027-01-02",
-   "start": "22:00",
-   "channel": "BSフジ・181",
+   "title": "所でナンじゃこりゃ!?【明日は鬼滅の刃の世界＆令和の軍艦島に潜入して徹底解明SP】🈑",
+   "date": "2027-01-03",
+   "start": "12:00",
+   "channel": "テレ東",
    "genre": "バラエティ",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgAC1QM8AE",
-   "program_id": 15894
+   "event_url": "https://bangumi.org/tv_events/AmgQQwKFEAM",
+   "program_id": 154667
+  },
+  {
+   "title": "笑コラ新春めでたい初笑いSP🈑箱根駅伝の後はダーツの旅in北海道羊の町＆出雲大社",
+   "date": "2027-01-03",
+   "start": "15:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQQQMJMAM",
+   "program_id": 174
+  },
+  {
+   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「雨も土も降る家」",
+   "date": "2027-01-03",
+   "start": "16:00",
+   "channel": "BS朝日1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQCXNd4AE",
+   "program_id": 22288
+  },
+  {
+   "title": "🈑大改造！！劇的ビフォーアフター スペシャル　「雨も土も降る家」",
+   "date": "2027-01-03",
+   "start": "16:00",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQCXNd4BQ",
+   "program_id": 486101
   }
  ]
 }

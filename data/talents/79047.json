@@ -4,50 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-26T20:00:54+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-27T05:14:40+09:00",
+ "tv_count": 10,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥のクセがスゴいネタGP　#4　　人気芸人たちが“クセがスゴいネタ”を披露！",
-   "date": "2026-12-27",
-   "start": "12:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmegEzD_sAI",
-   "program_id": -1
-  },
-  {
-   "title": "千鳥のクセがスゴいネタGP　#5　　人気芸人たちが“クセがスゴいネタ”を披露！",
-   "date": "2026-12-27",
-   "start": "12:40",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmegEzD_wAI",
-   "program_id": -1
-  },
-  {
-   "title": "いろはに千鳥🈑🅂🈞",
-   "date": "2026-12-27",
-   "start": "13:00",
-   "channel": "テレ玉1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmenQ4IlgAM",
-   "program_id": 223511
-  },
-  {
-   "title": "千鳥のクセがスゴいネタGP　#6　　人気芸人たちが“クセがスゴいネタ”を披露！",
-   "date": "2026-12-27",
-   "start": "13:25",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmegEzD_0AI",
-   "program_id": -1
-  },
   {
    "title": "千鳥のクセがスゴいネタGP　#7",
    "date": "2026-12-27",
@@ -137,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/Amfmw4BKUAM",
    "program_id": 161597
+  },
+  {
+   "title": "いろはに千鳥🈑🅂🈞",
+   "date": "2027-01-03",
+   "start": "13:00",
+   "channel": "テレ玉1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgXQ4I9IAM",
+   "program_id": 223511
   }
  ]
 }

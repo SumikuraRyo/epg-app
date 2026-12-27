@@ -4,8 +4,8 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-26T20:01:31+09:00",
- "tv_count": 4,
+ "fetched_at": "2026-12-27T05:15:18+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
   {
@@ -47,6 +47,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgAQoYi8AM",
    "program_id": 213
+  },
+  {
+   "title": "マツコの知らない世界 2027年持つべき！最強お守り＆日本で独自に進化！コーンスープ",
+   "date": "2027-01-03",
+   "start": "10:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQQYzHcAM",
+   "program_id": 24863
+  },
+  {
+   "title": "マツコの知らない世界 新春SP カレーVSラーメン国民食対決！コスパ最強行列店/ゴジラ",
+   "date": "2027-01-03",
+   "start": "21:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQQYzI4AM",
+   "program_id": 24863
   }
  ]
 }

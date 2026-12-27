@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-26T20:02:18+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-27T05:16:04+09:00",
+ "tv_count": 10,
  "radio_count": 2,
  "programs": [
   {
@@ -87,6 +87,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgAQwJ7cAM",
    "program_id": 1023215
+  },
+  {
+   "title": "くりぃむナンタラ　ダイアン津田を知ろう＆次の審査員は俺だ－１ＧＰ　名作大放出ＳＰ",
+   "date": "2027-01-03",
+   "start": "01:40",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgQQoYjIAM",
+   "program_id": 678611
+  },
+  {
+   "title": "映画キミとアイドルプリキュア♪ お待たせ！キミに届けるキラッキライブ！",
+   "date": "2027-01-03",
+   "start": "10:00",
+   "channel": "TOKYO MX1",
+   "genre": "映画",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgVw4w70AM",
+   "program_id": 1023371
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",
