@@ -4,8 +4,8 @@
  "reading": "タモリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/138397",
- "fetched_at": "2026-12-27T15:15:51+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-27T20:32:18+09:00",
+ "tv_count": 12,
  "radio_count": 0,
  "programs": [
   {
@@ -106,6 +106,26 @@
    "genre": "情報／ワイドショー",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmggQALRAAM",
+   "program_id": -1
+  },
+  {
+   "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",
+   "date": "2027-01-04",
+   "start": "11:41",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQAJjQAM",
+   "program_id": -1
+  },
+  {
+   "title": "タモリ・山中伸弥の！？「もし巨大隕石が衝突したら」見どころをご紹介！🈑",
+   "date": "2027-01-04",
+   "start": "14:57",
+   "channel": "NHK総合1・東京",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQAKLgAM",
    "program_id": -1
   }
  ]
