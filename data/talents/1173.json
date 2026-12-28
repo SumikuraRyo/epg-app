@@ -4,8 +4,8 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-28T05:44:55+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-28T18:51:15+09:00",
+ "tv_count": 6,
  "radio_count": 2,
  "programs": [
   {
@@ -57,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgQQAGowAM",
    "program_id": 717487
+  },
+  {
+   "title": "おぎやはぎのハピキャン　〜クライミングで映え写真？カヌーで絶景スポットへ〜🈑",
+   "date": "2027-01-05",
+   "start": "19:55",
+   "channel": "tvk1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amg2A4EvEAM",
+   "program_id": -1
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",

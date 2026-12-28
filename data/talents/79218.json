@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-28T05:45:23+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-28T18:51:41+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑2026年納め！水田信二の注文の多い料理教室",
-   "date": "2026-12-28",
-   "start": "22:00",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewEJpwMAE",
-   "program_id": 872392
-  },
   {
    "title": "＜ＦＮＳソフト工場＞世界のありえな違法クイズ",
    "date": "2026-12-29",
@@ -170,22 +160,22 @@
   },
   {
    "title": "かまいたちのヘイ！タクシー！",
-   "date": "2026-12-21",
-   "start": "23:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14347432",
-   "program_id": null
-  },
-  {
-   "title": "かまいたちのヘイ！タクシー！",
    "date": "2026-12-28",
    "start": "23:00",
    "channel": "TBSラジオ",
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14391450",
+   "program_id": null
+  },
+  {
+   "title": "かまいたちのヘイ！タクシー！",
+   "date": "2027-01-04",
+   "start": "23:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14415842",
    "program_id": null
   }
  ]
