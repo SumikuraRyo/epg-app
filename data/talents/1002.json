@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-27T20:32:41+09:00",
+ "fetched_at": "2026-12-28T05:46:34+09:00",
  "tv_count": 19,
  "radio_count": 4,
  "programs": [
-  {
-   "title": "アンタッチャブルの早速行ってみた　#8",
-   "date": "2026-12-28",
-   "start": "09:15",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewEzEDMAI",
-   "program_id": -1
-  },
   {
    "title": "ティファニーで朝食を 🈑",
    "date": "2026-12-28",
@@ -187,6 +177,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgQEzEP4AI",
    "program_id": -1
+  },
+  {
+   "title": "有吉クイズ　傑作選",
+   "date": "2027-01-04",
+   "start": "00:10",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQoYzMAM",
+   "program_id": 688231
   },
   {
    "title": "スノーピアサー シーズン2 第4話",

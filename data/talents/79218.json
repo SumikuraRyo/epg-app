@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-27T20:31:30+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-28T05:45:23+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
   {
@@ -139,6 +139,16 @@
    "program_id": 1009698
   },
   {
+   "title": "おまかせ話食〜濱太郎〜かまいたち濱家＆間宮＆ストーンズ森本の冠料理番組🈑",
+   "date": "2027-01-04",
+   "start": "00:45",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQQMJsAM",
+   "program_id": 1009434
+  },
+  {
    "title": "🈑かまいたちの掟 #243",
    "date": "2027-01-04",
    "start": "12:30",
@@ -147,6 +157,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmggEJqLYAE",
    "program_id": 712591
+  },
+  {
+   "title": "ＹＯＵは何しに日本へ？＆スーツケースにつめ込んで！合体SP🈑",
+   "date": "2027-01-04",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQwKaIAM",
+   "program_id": 923070
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

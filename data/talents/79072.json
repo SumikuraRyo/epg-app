@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2026-12-27T20:32:49+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-28T05:46:41+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
   {
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgVw4w70AM",
    "program_id": 1023371
+  },
+  {
+   "title": "ダイアンのガチで！ごめんやす　＃２４３",
+   "date": "2027-01-04",
+   "start": "23:30",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amgmw4BWkAM",
+   "program_id": 717027
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

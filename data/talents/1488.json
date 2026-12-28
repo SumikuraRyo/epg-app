@@ -4,8 +4,8 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2026-12-27T20:30:55+09:00",
- "tv_count": 5,
+ "fetched_at": "2026-12-28T05:44:47+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
   {
@@ -57,6 +57,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgQQoYjIAM",
    "program_id": 678611
+  },
+  {
+   "title": "大追跡グローバルヒストリー　ドイツ　スター誕生！謎のサーカス芸人🈖🈑",
+   "date": "2027-01-04",
+   "start": "19:57",
+   "channel": "NHK総合1・東京",
+   "genre": "ドキュメンタリー／教養",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQAGzYAM",
+   "program_id": 872037
   }
  ]
 }

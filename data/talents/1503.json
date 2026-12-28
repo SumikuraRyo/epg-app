@@ -4,30 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-27T20:31:17+09:00",
- "tv_count": 8,
+ "fetched_at": "2026-12-28T05:45:10+09:00",
+ "tv_count": 6,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "全力！脱力タイムズ　#194　　新感覚の脱力ニュースバラエティ！",
-   "date": "2026-12-28",
-   "start": "05:28",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewEzEA8AI",
-   "program_id": -1
-  },
-  {
-   "title": "有田哲平のシビれる出題▼話芸×芸能人の好きな物を融合した新感覚トーク＆クイズ！🈑",
-   "date": "2026-12-28",
-   "start": "12:50",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewQgfawAM",
-   "program_id": 1021879
-  },
   {
    "title": "全力！脱力タイムズ　#195　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-29",

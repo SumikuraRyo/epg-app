@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-27T20:30:39+09:00",
+ "fetched_at": "2026-12-28T05:44:31+09:00",
  "tv_count": 11,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "クラシックＴＶ「魅惑のひんやりサウンド　グリーグ」🈑🈞",
-   "date": "2026-12-28",
-   "start": "14:00",
-   "channel": "NHKEテレ１東京",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewQIDaQAM",
-   "program_id": 540380
-  },
   {
    "title": "ロンドンハーツ　2時間SP　芸人スポーツテスト年末決戦…売れっ子20名ガチバトル‼🈑",
    "date": "2026-12-28",
@@ -117,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgAQYzFcAM",
    "program_id": 579653
+  },
+  {
+   "title": "THE 的中王 2027　★占い師頂上決戦！",
+   "date": "2027-01-04",
+   "start": "01:35",
+   "channel": "TOKYO MX1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amglw4w7UAM",
+   "program_id": 698827
   },
   {
    "title": "ラランド・ツキの兎",

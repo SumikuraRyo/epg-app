@@ -4,8 +4,8 @@
  "reading": "マツコ デラックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/144585",
- "fetched_at": "2026-12-27T20:32:02+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-28T05:45:54+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
   {
@@ -67,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgQQYzI4AM",
    "program_id": 24863
+  },
+  {
+   "title": "🈢５時に夢中！　★新年初回からマツコ＆若林と常識破りの生放送▼ＡＤひとり旅🈓",
+   "date": "2027-01-04",
+   "start": "17:00",
+   "channel": "TOKYO MX1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/Amglw4w88AM",
+   "program_id": 185644
   }
  ]
 }

@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-27T20:31:38+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-28T05:45:31+09:00",
+ "tv_count": 13,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "サンド・石井のそんなところで戦わなくても！★スイーツかけ対決★伊達の本音トーク🈑",
-   "date": "2026-12-28",
-   "start": "10:35",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewQgfakAM",
-   "program_id": 1021889
-  },
   {
    "title": "帰れマンデー見っけ隊！！　３時間SP 大泉洋＆ムロツヨシ＆坂本冬美＆一路真輝 参戦🈑",
    "date": "2026-12-28",
@@ -119,7 +109,7 @@
    "program_id": 567824
   },
   {
-   "title": "新春！お笑い名人寄席🈑",
+   "title": "新春！お笑い名人寄席【サンド軍VSナイツ軍】爆笑ネタ対決！浅草から初笑いをお届け🈑",
    "date": "2027-01-02",
    "start": "15:00",
    "channel": "テレ東",

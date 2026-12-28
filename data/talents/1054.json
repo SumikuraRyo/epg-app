@@ -4,20 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-27T20:31:46+09:00",
+ "fetched_at": "2026-12-28T05:45:39+09:00",
  "tv_count": 23,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ＹＯＵは何しに日本へ？★今夜５時５５分から特大４時間ＳＰの前に予習復習だ！🈑",
-   "date": "2026-12-28",
-   "start": "05:45",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewQwIoIAM",
-   "program_id": 38650
-  },
   {
    "title": "ＹＯＵは何しに日本へ？★４時間ＳＰ！収録中にお宝探し＆吹奏楽部のエモ過ぎる夏🈑🈓",
    "date": "2026-12-28",
@@ -237,6 +227,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgQQYzIgAM",
    "program_id": 183116
+  },
+  {
+   "title": "ＹＯＵは何しに日本へ？＆スーツケースにつめ込んで！合体SP🈑",
+   "date": "2027-01-04",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQwKaIAM",
+   "program_id": 923070
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

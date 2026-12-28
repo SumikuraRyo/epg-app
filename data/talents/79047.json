@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-27T20:31:25+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-28T05:45:18+09:00",
+ "tv_count": 11,
  "radio_count": 0,
  "programs": [
   {
@@ -97,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmggD6eRQAI",
    "program_id": -1
+  },
+  {
+   "title": "大悟の芸人領収書ＳＰ🈑新春【僕らのお小遣い戦争】奥様へお小遣いアップガチ交渉⁉",
+   "date": "2027-01-04",
+   "start": "22:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQQMLEAM",
+   "program_id": 803766
+  },
+  {
+   "title": "「大悟の芸人領収書」おデブ芸人食費＆「やっとお前が地獄に行くとこ見れるね」＃1🈑",
+   "date": "2027-01-04",
+   "start": "23:59",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQQMLMAM",
+   "program_id": 1023544
   }
  ]
 }

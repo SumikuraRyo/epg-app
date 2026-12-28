@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-27T20:32:10+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-28T05:46:02+09:00",
+ "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "🈑Shimura X【セレクト】#21-22",
-   "date": "2026-12-28",
-   "start": "10:50",
-   "channel": "ファミリー劇場",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmewEl1XEAI",
-   "program_id": -1
-  },
   {
    "title": "笑ってコラえて！岐阜＆福井のうまいもんづくし道の駅伝！所ジョージが絶景ダーツ旅🈑",
    "date": "2026-12-29",
@@ -89,7 +79,7 @@
    "program_id": 484815
   },
   {
-   "title": "所でナンじゃこりゃ!?【明日は鬼滅の刃の世界＆令和の軍艦島に潜入して徹底解明SP】🈑",
+   "title": "所でナンじゃこりゃ!?【来週は鬼滅の刃の世界＆令和の軍艦島に潜入＆徹底解明】🈑",
    "date": "2027-01-03",
    "start": "12:00",
    "channel": "テレ東",
