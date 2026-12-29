@@ -4,20 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-29T06:45:30+09:00",
+ "fetched_at": "2026-12-29T16:22:47+09:00",
  "tv_count": 6,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "世界で一番怖い答え★有田哲平の最恐クイズ最新作が地上波初登場！映像に潜む恐怖…",
-   "date": "2026-12-30",
-   "start": "00:10",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQgY9EAM",
-   "program_id": 537097
-  },
   {
    "title": "全力！脱力タイムズ　#196　　新感覚の脱力ニュースバラエティ！",
    "date": "2026-12-30",
@@ -66,6 +56,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgwEzE2UAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#203　　新感覚の脱力ニュースバラエティ！",
+   "date": "2027-01-06",
+   "start": "09:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAEzEXgAI",
    "program_id": -1
   }
  ]

@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-29T06:45:16+09:00",
+ "fetched_at": "2026-12-29T16:22:31+09:00",
  "tv_count": 8,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ゴッドタンＳＰ　芸人マジ歌選手権🈑",
-   "date": "2026-12-29",
-   "start": "23:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQwIX8AM",
-   "program_id": 2720
-  },
   {
    "title": "クイズ☆正解は一年後 2026",
    "date": "2026-12-30",
@@ -87,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgwQwKc8AM",
    "program_id": 1023689
+  },
+  {
+   "title": "キキとカンリ　地（じ）しんのときの行動２🈖🈑",
+   "date": "2027-01-06",
+   "start": "09:00",
+   "channel": "NHKEテレ１東京",
+   "genre": "趣味／教育",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQIHo0AM",
+   "program_id": 765201
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",

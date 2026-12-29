@@ -4,30 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-29T06:46:44+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-29T16:24:03+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "Ｘ秒後の新世界🈑ほろ酔いで帰宅すると自宅で他人が生活！疑うのは自分？相手？大検証",
-   "date": "2026-12-29",
-   "start": "22:30",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQQMC4AM",
-   "program_id": 908810
-  },
-  {
-   "title": "令和に足りないテレビ　第10話【令和に足りないアレコレ年末１時間ＳＰ】せいや東野🈡",
-   "date": "2026-12-30",
-   "start": "00:10",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQYy64AM",
-   "program_id": 971041
-  },
   {
    "title": "“思い出テープ”救出大作戦　さよならビデオ🈑",
    "date": "2026-12-30",
@@ -157,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgwQQMMcAM",
    "program_id": 820
+  },
+  {
+   "title": "あのちゃんの電電電波♪",
+   "date": "2027-01-06",
+   "start": "02:00",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQwI1wAM",
+   "program_id": 790461
   },
   {
    "title": "霜降り明星のオールナイトニッポン",

@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-29T06:45:51+09:00",
+ "fetched_at": "2026-12-29T16:23:09+09:00",
  "tv_count": 12,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "バナナサンド☆輝く！ハモリ我慢大賞２０２６！年間つられ王者は誰だ３時間SP🈖🈑🈓",
-   "date": "2026-12-29",
-   "start": "18:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQYy6EAM",
-   "program_id": 566326
-  },
   {
    "title": "サンド＆キスマイの気になるマン　傑作選　【高級おせち】ランキングＳＰ🈑",
    "date": "2026-12-30",
@@ -127,6 +117,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgQQoYyoAM",
    "program_id": 1023397
+  },
+  {
+   "title": "🅊志村座#45-48",
+   "date": "2027-01-06",
+   "start": "01:20",
+   "channel": "ファミリー劇場",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAEl1doAI",
+   "program_id": -1
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（12時～14時）",

@@ -4,40 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-29T06:46:52+09:00",
- "tv_count": 17,
+ "fetched_at": "2026-12-29T16:24:11+09:00",
+ "tv_count": 15,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "あちこちオードリー年末SP【私の最高＆最悪オブザイヤー】🈑",
-   "date": "2026-12-29",
-   "start": "22:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQwIYMAM",
-   "program_id": 534918
-  },
-  {
-   "title": "シンギュラ　ＭＣ若林▽アイドルや漫画家がＡＩ大喜利▽おヨネのロケをＡＩ生成！🈑🈓",
-   "date": "2026-12-29",
-   "start": "23:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQgfdMAM",
-   "program_id": 968265
-  },
-  {
-   "title": "１００カメ　オードリー東京ドームライブ１６万人が熱狂“伝説”の舞台裏🈖🈑🈞",
-   "date": "2026-12-30",
-   "start": "00:10",
-   "channel": "NHK総合1・東京",
-   "genre": "ドキュメンタリー／教養",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQAGl8AM",
-   "program_id": 717212
-  },
   {
    "title": "[初]オードリーのNFL倶楽部 16",
    "date": "2026-12-30",
@@ -177,6 +147,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgwE29wUAI",
    "program_id": -1
+  },
+  {
+   "title": "あちこちオードリー🈑",
+   "date": "2027-01-06",
+   "start": "00:30",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQwI1kAM",
+   "program_id": 534918
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",

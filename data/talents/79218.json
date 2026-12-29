@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-29T06:45:43+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-29T16:23:01+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
@@ -137,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgwQgZZgAM",
    "program_id": 648585
+  },
+  {
+   "title": "🈑かまいたちの掟 #243",
+   "date": "2027-01-06",
+   "start": "17:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAEJqnYAE",
+   "program_id": 712591
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

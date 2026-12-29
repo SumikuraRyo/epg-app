@@ -4,30 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-29T06:45:59+09:00",
- "tv_count": 23,
+ "fetched_at": "2026-12-29T16:23:17+09:00",
+ "tv_count": 21,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "大晦日の夕方5時から「オールスター体育祭」★バスケ八村塁＆サッカーW杯代表参戦！🈑",
-   "date": "2026-12-29",
-   "start": "14:00",
-   "channel": "TBS1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQYy5sAM",
-   "program_id": 1022094
-  },
-  {
-   "title": "バナナサンド☆輝く！ハモリ我慢大賞２０２６！年間つられ王者は誰だ３時間SP🈖🈑🈓",
-   "date": "2026-12-29",
-   "start": "18:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQYy6EAM",
-   "program_id": 566326
-  },
   {
    "title": "🈟流星の絆 #1🈑",
    "date": "2026-12-30",
