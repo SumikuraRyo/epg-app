@@ -4,20 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-28T18:51:56+09:00",
- "tv_count": 22,
+ "fetched_at": "2026-12-29T06:45:59+09:00",
+ "tv_count": 23,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "沸騰ワード傑作選🈑吉沢亮の歴代最高カニ料理３選＆志麻さん古民家改装4年！一挙公開",
-   "date": "2026-12-29",
-   "start": "07:55",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQQMCEAM",
-   "program_id": 277470
-  },
   {
    "title": "大晦日の夕方5時から「オールスター体育祭」★バスケ八村塁＆サッカーW杯代表参戦！🈑",
    "date": "2026-12-29",
@@ -227,6 +217,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmggQwKaIAM",
    "program_id": 923070
+  },
+  {
+   "title": "🈑ウォーキングのひむ太郎　「いと次郎が歩く！熱田神宮～金山編」",
+   "date": "2027-01-05",
+   "start": "22:00",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwCXNjABQ",
+   "program_id": 720262
+  },
+  {
+   "title": "🈑ウォーキングのひむ太郎　「いと次郎が歩く！熱田神宮〜金山編」",
+   "date": "2027-01-05",
+   "start": "22:00",
+   "channel": "BS朝日1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwCXNjAAE",
+   "program_id": 680714
   },
   {
    "title": "JUNK バナナマンのバナナムーンGOLD",

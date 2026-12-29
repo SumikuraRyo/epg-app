@@ -4,40 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-28T18:51:41+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-29T06:45:43+09:00",
+ "tv_count": 13,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "＜ＦＮＳソフト工場＞世界のありえな違法クイズ",
-   "date": "2026-12-29",
-   "start": "04:30",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQgfcQAM",
-   "program_id": 1004881
-  },
-  {
-   "title": "１月７日は「かまいまち」🈑",
-   "date": "2026-12-29",
-   "start": "10:50",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQgfckAM",
-   "program_id": 1022647
-  },
-  {
-   "title": "なんで勉強しなくちゃいけないの？🈑",
-   "date": "2026-12-29",
-   "start": "12:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQwKCsAM",
-   "program_id": 981738
-  },
   {
    "title": "千鳥かまいたちゴールデンアワー【北関東クイズＳＰ】年末に爆笑名場面をお届け！🈑",
    "date": "2026-12-30",
@@ -157,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmggQwKaIAM",
    "program_id": 923070
+  },
+  {
+   "title": "華大さんと千鳥くん　長濱ねる＆ジャンボがスパイ参戦！山内が『漢モード』発動⁉🈑🈓",
+   "date": "2027-01-05",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwQgZZgAM",
+   "program_id": 648585
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

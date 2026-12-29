@@ -4,8 +4,8 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-28T18:52:40+09:00",
- "tv_count": 13,
+ "fetched_at": "2026-12-29T06:46:44+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
   {
@@ -139,14 +139,24 @@
    "program_id": 688231
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-26",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281108",
-   "program_id": null
+   "title": "ウルトラマンＤＡＳＨ🈑🈓箱根駅伝３連覇中青学vs蒸気機関車！原監督引退ラスト任務",
+   "date": "2027-01-04",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmggQQMK8AM",
+   "program_id": 6028
+  },
+  {
+   "title": "はじめてのおつかい3時間SP🈑新春！笑って泣こう！日本全国で小さな大冒険！",
+   "date": "2027-01-05",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwQQMMcAM",
+   "program_id": 820
   },
   {
    "title": "霜降り明星のオールナイトニッポン",
@@ -156,6 +166,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14362354",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-26",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281108",
    "program_id": null
   }
  ]

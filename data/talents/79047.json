@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-28T18:51:37+09:00",
- "tv_count": 12,
+ "fetched_at": "2026-12-29T06:45:38+09:00",
+ "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "テレビ千鳥　傑作選　千鳥二人ロケＳＰ",
-   "date": "2026-12-29",
-   "start": "01:55",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQoHCQAM",
-   "program_id": 580928
-  },
-  {
-   "title": "ドッキリ大晦日　千鳥＆直美の泥棒だらけの美術館　見どころＳＰ🈑",
-   "date": "2026-12-29",
-   "start": "11:25",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQQMCUAM",
-   "program_id": 1022062
-  },
   {
    "title": "千鳥かまいたちゴールデンアワー【北関東クイズＳＰ】年末に爆笑名場面をお届け！🈑",
    "date": "2026-12-30",
@@ -119,14 +99,24 @@
    "program_id": 1023544
   },
   {
-   "title": "【完全版】東京大衆歌謡楽団 東京公演 〜春の音色〜2026.3.1セシオン杉並",
+   "title": "華大さんと千鳥くん　長濱ねる＆ジャンボがスパイ参戦！山内が『漢モード』発動⁉🈑🈓",
    "date": "2027-01-05",
-   "start": "16:30",
-   "channel": "GAORA SPORTS",
-   "genre": "音楽",
+   "start": "22:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
    "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgwD-ecUAI",
-   "program_id": -1
+   "event_url": "https://bangumi.org/tv_events/AmgwQgZZgAM",
+   "program_id": 648585
+  },
+  {
+   "title": "テレビ千鳥　もう一度見たい豪華ゲストSP　松潤＆佐藤健＆広瀬すず＆オダギリジョー🈑",
+   "date": "2027-01-05",
+   "start": "23:45",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwQoZRcAM",
+   "program_id": 452956
   }
  ]
 }

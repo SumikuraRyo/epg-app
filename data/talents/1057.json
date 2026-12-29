@@ -4,30 +4,10 @@
  "reading": "アカシヤ サンマ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1057",
- "fetched_at": "2026-12-28T18:52:33+09:00",
- "tv_count": 9,
+ "fetched_at": "2026-12-29T06:46:36+09:00",
+ "tv_count": 7,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "１月３日はさんタクゴールデンＳＰ◆目黒蓮・杉咲花・森保監督ら豪華ゲストが参戦！🈑",
-   "date": "2026-12-29",
-   "start": "08:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQgfcYAM",
-   "program_id": 1022944
-  },
-  {
-   "title": "古畑任三郎（第２シリーズ）＜デジタルリマスター版＞ #1-#5 ※#4は放送なし",
-   "date": "2026-12-29",
-   "start": "09:45",
-   "channel": "日本映画専門ｃｈ",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAEkBoUAI",
-   "program_id": -1
-  },
   {
    "title": "県民スター栄誉賞🈑超豪華地元の顔が集結！堺雅人・綾瀬はるか・八村塁・さんま",
    "date": "2026-12-29",

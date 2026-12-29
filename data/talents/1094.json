@@ -4,30 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-28T18:52:04+09:00",
+ "fetched_at": "2026-12-29T06:46:07+09:00",
  "tv_count": 23,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#344「石神井公園」",
-   "date": "2026-12-29",
-   "start": "06:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAEzEEAAI",
-   "program_id": -1
-  },
-  {
-   "title": "有吉くんの正直さんぽ　#345「奥浅草」",
-   "date": "2026-12-29",
-   "start": "07:15",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAEzEEEAI",
-   "program_id": -1
-  },
   {
    "title": "有吉のお金発見　突撃！カネオくん　生放送カネオくん！紅白歌合戦予習ＳＰ🈑",
    "date": "2026-12-29",
@@ -237,6 +217,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgwEzEVUAI",
    "program_id": -1
+  },
+  {
+   "title": "🈑夢が咲く 有吉園芸　「縁起の良い植物大集合」",
+   "date": "2027-01-05",
+   "start": "22:30",
+   "channel": "ＢＳ朝日 ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwCXNjEBQ",
+   "program_id": 888415
+  },
+  {
+   "title": "🈑夢が咲く 有吉園芸　「縁起の良い植物大集合」",
+   "date": "2027-01-05",
+   "start": "22:30",
+   "channel": "BS朝日1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwCXNjEAE",
+   "program_id": 826982
   }
  ]
 }

@@ -4,20 +4,10 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-28T18:52:18+09:00",
+ "fetched_at": "2026-12-29T06:46:22+09:00",
  "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "笑ってコラえて！岐阜＆福井のうまいもんづくし道の駅伝！所ジョージが絶景ダーツ旅🈑",
-   "date": "2026-12-29",
-   "start": "06:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfAQQMCAAM",
-   "program_id": 174
-  },
   {
    "title": "県民スター栄誉賞🈑超豪華地元の顔が集結！堺雅人・綾瀬はるか・八村塁・さんま",
    "date": "2026-12-29",
@@ -117,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgQCXNd4BQ",
    "program_id": 486101
+  },
+  {
+   "title": "はじめてのおつかい3時間SP🈑新春！笑って泣こう！日本全国で小さな大冒険！",
+   "date": "2027-01-05",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmgwQQMMcAM",
+   "program_id": 820
   }
  ]
 }
