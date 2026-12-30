@@ -4,40 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-30T15:56:35+09:00",
- "tv_count": 22,
- "radio_count": 22,
+ "fetched_at": "2026-12-30T21:57:17+09:00",
+ "tv_count": 19,
+ "radio_count": 21,
  "programs": [
-  {
-   "title": "2026年を振り返り！年末年始の音楽特番を賑わせたヒットソング特集",
-   "date": "2026-12-30",
-   "start": "23:30",
-   "channel": "スペースシャワーTV",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQFCxE8AI",
-   "program_id": -1
-  },
-  {
-   "title": "推しが見つかる! 注目のガールズグループ特集▼乃木坂46、HANA 他",
-   "date": "2026-12-31",
-   "start": "00:00",
-   "channel": "エムオン!",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgFFmY8AI",
-   "program_id": -1
-  },
-  {
-   "title": "平成の最強ヒットソングメドレー #1▼NEWS、東方神起、乃木坂46 他",
-   "date": "2026-12-31",
-   "start": "01:00",
-   "channel": "エムオン!",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgFFmZAAI",
-   "program_id": -1
-  },
   {
    "title": "ＣＤＴＶライブ！ライブ！年越しカウントダウンFes.★総勢75組が大集結！🈑🈓",
    "date": "2026-12-31",
@@ -289,16 +259,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！",
-   "date": "2026-12-29",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14384598",
-   "program_id": null
-  },
-  {
    "title": "レコメン！ 24時～25時",
    "date": "2026-12-29",
    "start": "00:00",
@@ -306,6 +266,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14390156",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2026-12-29",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14384598",
    "program_id": null
   },
   {
@@ -436,16 +406,6 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14385151",
-   "program_id": null
-  },
-  {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2027-01-07",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14427057",
    "program_id": null
   }
  ]

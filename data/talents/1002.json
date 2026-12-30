@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-30T15:58:25+09:00",
- "tv_count": 19,
+ "fetched_at": "2026-12-30T21:59:11+09:00",
+ "tv_count": 17,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "オードリーのＮＦＬ倶楽部",
-   "date": "2026-12-31",
-   "start": "02:04",
-   "channel": "日テレ1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQQME4AM",
-   "program_id": 22975
-  },
-  {
-   "title": "有吉くんの正直さんぽ　#348「新春SP」",
-   "date": "2026-12-31",
-   "start": "06:00",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgEzEH8AI",
-   "program_id": -1
-  },
   {
    "title": "第７７回ＮＨＫ紅白歌合戦　司会は芦田愛菜・堺雅人・二宮和也🈕🈑🈒",
    "date": "2026-12-31",
@@ -209,16 +189,6 @@
    "program_id": null
   },
   {
-   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281128",
-   "program_id": null
-  },
-  {
    "title": "オードリーのオールナイトニッポン",
    "date": "2026-12-27",
    "start": "01:00",
@@ -226,6 +196,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14366269",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-12-27",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281128",
    "program_id": null
   }
  ]

@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-30T15:57:13+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-30T21:57:55+09:00",
+ "tv_count": 11,
  "radio_count": 0,
  "programs": [
   {
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAQQMOAAM",
    "program_id": 916452
+  },
+  {
+   "title": "いろはに千鳥🈑　♯４０７　もう一つのＭ－１　前説－１グランプリ",
+   "date": "2027-01-07",
+   "start": "22:00",
+   "channel": "チバテレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhWw4BioAM",
+   "program_id": 161597
   }
  ]
 }
