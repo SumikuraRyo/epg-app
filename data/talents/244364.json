@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-30T05:51:04+09:00",
+ "fetched_at": "2026-12-30T15:58:17+09:00",
  "tv_count": 13,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
-   "date": "2026-12-30",
-   "start": "17:30",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
-   "program_id": 419
-  },
   {
    "title": "クイズ☆正解は一年後 2026",
    "date": "2026-12-30",
@@ -137,6 +127,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAQwI1wAM",
    "program_id": 790461
+  },
+  {
+   "title": "吉田と粗品と▽１０年間で誘われたのは５回だけ…親友とは？に悩む４１歳男性",
+   "date": "2027-01-07",
+   "start": "01:35",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhQQQMOgAM",
+   "program_id": 950276
   },
   {
    "title": "霜降り明星のオールナイトニッポン",

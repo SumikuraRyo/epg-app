@@ -4,20 +4,10 @@
  "reading": "アリヨシ ヒロイキ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1094",
- "fetched_at": "2026-12-30T05:50:25+09:00",
+ "fetched_at": "2026-12-30T15:57:40+09:00",
  "tv_count": 20,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
-   "date": "2026-12-30",
-   "start": "17:30",
-   "channel": "テレビ朝日",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQoHiMAM",
-   "program_id": 419
-  },
   {
    "title": "クイズ☆正解は一年後 2026",
    "date": "2026-12-30",
@@ -206,6 +196,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAEzEXYAI",
+   "program_id": -1
+  },
+  {
+   "title": "有吉くんの正直さんぽ　#329「町屋」",
+   "date": "2027-01-07",
+   "start": "07:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhQEzEZoAI",
    "program_id": -1
   }
  ]

@@ -4,20 +4,10 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-30T05:49:48+09:00",
+ "fetched_at": "2026-12-30T15:57:04+09:00",
  "tv_count": 5,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ボクの女に手を出すな",
-   "date": "2026-12-30",
-   "start": "13:00",
-   "channel": "東映チャンネル",
-   "genre": "映画",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQDa4zcAI",
-   "program_id": -1
-  },
   {
    "title": "くりぃむナンタラ　ダイアン津田を知ろう＆次の審査員は俺だ－１ＧＰ　名作大放出ＳＰ",
    "date": "2027-01-03",
@@ -56,6 +46,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAEzEXgAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#204　　新感覚の脱力ニュースバラエティ！",
+   "date": "2027-01-07",
+   "start": "09:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhQEzEZwAI",
    "program_id": -1
   }
  ]

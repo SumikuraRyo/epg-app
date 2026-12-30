@@ -4,60 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-30T05:50:17+09:00",
- "tv_count": 16,
+ "fetched_at": "2026-12-30T15:57:32+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "流星の絆 #6🈑",
-   "date": "2026-12-30",
-   "start": "14:25",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTfsAI",
-   "program_id": -1
-  },
-  {
-   "title": "流星の絆 #7🈑",
-   "date": "2026-12-30",
-   "start": "15:15",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTfwAI",
-   "program_id": -1
-  },
-  {
-   "title": "流星の絆 #8🈑",
-   "date": "2026-12-30",
-   "start": "16:05",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTf0AI",
-   "program_id": -1
-  },
-  {
-   "title": "流星の絆 #9🈑",
-   "date": "2026-12-30",
-   "start": "16:55",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTf4AI",
-   "program_id": -1
-  },
-  {
-   "title": "🈡流星の絆 #10🈑",
-   "date": "2026-12-30",
-   "start": "17:45",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTf8AI",
-   "program_id": -1
-  },
   {
    "title": "このあと開幕！大晦日オールスター体育祭★八村塁！W杯日本代表！柳楽優弥がガチ対決",
    "date": "2026-12-31",

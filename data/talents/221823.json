@@ -4,8 +4,8 @@
  "reading": "ミトリズ",
  "group": "",
  "source_url": "https://bangumi.org/talents/221823",
- "fetched_at": "2026-12-30T05:51:29+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-30T15:58:39+09:00",
+ "tv_count": 7,
  "radio_count": 5,
  "programs": [
   {
@@ -69,24 +69,14 @@
    "program_id": 646577
   },
   {
-   "title": "喋るズ「リリー・嶋佐のソプラノC」",
-   "date": "2026-12-23",
-   "start": "20:00",
-   "channel": "TOKYO FM",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14353309",
-   "program_id": null
-  },
-  {
-   "title": "スタンド・バイ・見取り図",
-   "date": "2026-12-24",
-   "start": "00:00",
-   "channel": "TBSラジオ",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14354664",
-   "program_id": null
+   "title": "ラヴィット！　日本でいちばん明るい朝番組🈑",
+   "date": "2027-01-07",
+   "start": "08:00",
+   "channel": "TBS1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhQQYzSkAM",
+   "program_id": 646577
   },
   {
    "title": "オールナイトニッポンGOLD～映画『アベンジャーズ／ドゥームズデイ』SP～",
@@ -116,6 +106,26 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14404428",
+   "program_id": null
+  },
+  {
+   "title": "喋るズ「リリー・嶋佐のソプラノC」",
+   "date": "2027-01-06",
+   "start": "20:00",
+   "channel": "TOKYO FM",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14423017",
+   "program_id": null
+  },
+  {
+   "title": "スタンド・バイ・見取り図",
+   "date": "2027-01-07",
+   "start": "00:00",
+   "channel": "TBSラジオ",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14422604",
    "program_id": null
   }
  ]
