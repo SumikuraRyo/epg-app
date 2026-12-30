@@ -4,20 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-29T16:22:15+09:00",
- "tv_count": 23,
+ "fetched_at": "2026-12-30T05:49:17+09:00",
+ "tv_count": 22,
  "radio_count": 22,
  "programs": [
-  {
-   "title": "２０２６ＮＨＫ杯フィギュア　総集編🈑",
-   "date": "2026-12-30",
-   "start": "00:56",
-   "channel": "NHK BS",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQBlGIcAE",
-   "program_id": 1017100
-  },
   {
    "title": "VIVANT AKASAKA MISSION 拡大版",
    "date": "2026-12-30",
@@ -249,16 +239,6 @@
    "program_id": null
   },
   {
-   "title": "オールナイトニッポン",
-   "date": "2026-12-24",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281065",
-   "program_id": null
-  },
-  {
    "title": "乃木坂46のオールナイトニッポン",
    "date": "2026-12-24",
    "start": "01:00",
@@ -266,6 +246,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14357392",
+   "program_id": null
+  },
+  {
+   "title": "オールナイトニッポン",
+   "date": "2026-12-24",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281065",
    "program_id": null
   },
   {

@@ -4,20 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-29T16:22:06+09:00",
+ "fetched_at": "2026-12-30T05:49:06+09:00",
  "tv_count": 8,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "小峠地蔵とお狐風磨【年末ＳＰ】菊池風磨と同じアラサー高学歴の美女三人衆参上の巻",
-   "date": "2026-12-30",
-   "start": "01:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQwJmkAM",
-   "program_id": 979362
-  },
   {
    "title": "ＴＨＥ　スリル▼劇団ひとり主演！スリリングな映画が進む中ミッションゲームが始まる",
    "date": "2026-12-31",
@@ -87,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/Amglw4w7UAM",
    "program_id": 698827
+  },
+  {
+   "title": "千鳥かまいたち２０２７年１０大最強神社SP平日でも長蛇の行列！運気アップ名所🈑🈓",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQQMOAAM",
+   "program_id": 916452
   },
   {
    "title": "ラランド・ツキの兎",

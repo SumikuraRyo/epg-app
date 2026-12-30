@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-29T16:23:01+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-30T05:50:01+09:00",
+ "tv_count": 15,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "千鳥かまいたちゴールデンアワー【北関東クイズＳＰ】年末に爆笑名場面をお届け！🈑",
-   "date": "2026-12-30",
-   "start": "09:50",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQQMD8AM",
-   "program_id": 916452
-  },
   {
    "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
    "date": "2026-12-30",
@@ -147,6 +137,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAEJqnYAE",
    "program_id": 712591
+  },
+  {
+   "title": "千鳥かまいたち２０２７年１０大最強神社SP平日でも長蛇の行列！運気アップ名所🈑🈓",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQQMOAAM",
+   "program_id": 916452
+  },
+  {
+   "title": "かまいガチ　【APの大ミスに山内激怒！橋本環奈、吉沢亮に「番組が舐められてる」】🈑",
+   "date": "2027-01-06",
+   "start": "23:15",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQoZhYAM",
+   "program_id": 594970
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

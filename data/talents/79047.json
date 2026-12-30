@@ -4,20 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-29T16:22:56+09:00",
+ "fetched_at": "2026-12-30T05:49:56+09:00",
  "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "千鳥かまいたちゴールデンアワー【北関東クイズＳＰ】年末に爆笑名場面をお届け！🈑",
-   "date": "2026-12-30",
-   "start": "09:50",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQQQMD8AM",
-   "program_id": 916452
-  },
   {
    "title": "アメトーーク年末６時間ＳＰ　①運動神経②さんま③家電④大賞…千鳥かまいたち🈑",
    "date": "2026-12-30",
@@ -117,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmgwQoZRcAM",
    "program_id": 452956
+  },
+  {
+   "title": "千鳥かまいたち２０２７年１０大最強神社SP平日でも長蛇の行列！運気アップ名所🈑🈓",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQQMOAAM",
+   "program_id": 916452
   }
  ]
 }

@@ -4,8 +4,8 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2026-12-29T16:24:11+09:00",
- "tv_count": 15,
+ "fetched_at": "2026-12-30T05:51:12+09:00",
+ "tv_count": 17,
  "radio_count": 3,
  "programs": [
   {
@@ -157,6 +157,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAQwI1kAM",
    "program_id": 534918
+  },
+  {
+   "title": "ソレダメ！【正月明けが超お得゛熱海＆箱根＆伊東＆伊香保”人気温泉の新発見ＳＰ】🈑",
+   "date": "2027-01-06",
+   "start": "18:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQwI3cAM",
+   "program_id": 238432
+  },
+  {
+   "title": "アンパラレルド〜ニッポン発、世界へ〜🈑",
+   "date": "2027-01-06",
+   "start": "23:06",
+   "channel": "テレ東",
+   "genre": "ニュース／報道",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhAQwI3wAM",
+   "program_id": 985211
   },
   {
    "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",

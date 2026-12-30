@@ -4,60 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-29T16:23:17+09:00",
- "tv_count": 21,
+ "fetched_at": "2026-12-30T05:50:17+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈟流星の絆 #1🈑",
-   "date": "2026-12-30",
-   "start": "10:00",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTfYAI",
-   "program_id": -1
-  },
-  {
-   "title": "流星の絆 #2🈑",
-   "date": "2026-12-30",
-   "start": "11:05",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTfcAI",
-   "program_id": -1
-  },
-  {
-   "title": "流星の絆 #3🈑",
-   "date": "2026-12-30",
-   "start": "11:55",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTfgAI",
-   "program_id": -1
-  },
-  {
-   "title": "流星の絆 #4🈑",
-   "date": "2026-12-30",
-   "start": "12:45",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTfkAI",
-   "program_id": -1
-  },
-  {
-   "title": "流星の絆 #5🈑",
-   "date": "2026-12-30",
-   "start": "13:35",
-   "channel": "TBSチャンネル1",
-   "genre": "ドラマ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfQEoTfoAI",
-   "program_id": -1
-  },
   {
    "title": "流星の絆 #6🈑",
    "date": "2026-12-30",
