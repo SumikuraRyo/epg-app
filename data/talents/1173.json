@@ -4,20 +4,10 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-30T21:57:32+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-31T05:51:29+09:00",
+ "tv_count": 6,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "有吉くんの正直さんぽ　#349「糀谷」",
-   "date": "2026-12-31",
-   "start": "06:50",
-   "channel": "フジテレビONE",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgEzEyQAI",
-   "program_id": -1
-  },
   {
    "title": "有吉くんの正直さんぽ新春ＳＰ　ｉｎ富山【氷見・高岡の絶品冬グルメを満喫！】🈑",
    "date": "2027-01-02",
