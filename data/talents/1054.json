@@ -4,30 +4,10 @@
  "reading": "バナナマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/1054",
- "fetched_at": "2026-12-31T05:52:10+09:00",
- "tv_count": 11,
+ "fetched_at": "2026-12-31T16:13:07+09:00",
+ "tv_count": 9,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "このあと開幕！大晦日オールスター体育祭★八村塁！W杯日本代表！柳楽優弥がガチ対決",
-   "date": "2026-12-31",
-   "start": "16:30",
-   "channel": "TBS1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQYy_cAM",
-   "program_id": 1022868
-  },
-  {
-   "title": "大晦日オールスター体育祭★バスケ八村塁＆サッカーW杯代表電撃参戦！柳楽優弥が対決",
-   "date": "2026-12-31",
-   "start": "17:00",
-   "channel": "TBS1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQYy_wAM",
-   "program_id": 903746
-  },
   {
    "title": "バナナマンの早起きせっかくグルメ元旦SP★初詣スポット＆正月オリジナルゲーム挑戦🈑",
    "date": "2027-01-01",

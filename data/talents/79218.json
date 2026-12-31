@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-31T05:51:55+09:00",
- "tv_count": 14,
+ "fetched_at": "2026-12-31T16:12:51+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
   {
@@ -147,6 +147,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhQQgfu4AM",
    "program_id": 685124
+  },
+  {
+   "title": "かまいたちの知らんけど「かまいたち、笑い飯西田、NON STYLE井上」#189",
+   "date": "2027-01-08",
+   "start": "09:00",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgD-eggAI",
+   "program_id": -1
+  },
+  {
+   "title": "かまいたちの知らんけど「かまいたち、紅しょうが、オダウエダ植田、納言薄幸」#190",
+   "date": "2027-01-08",
+   "start": "10:30",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgD-egoAI",
+   "program_id": -1
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

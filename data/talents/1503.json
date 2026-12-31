@@ -4,8 +4,8 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-31T05:51:43+09:00",
- "tv_count": 6,
+ "fetched_at": "2026-12-31T16:12:37+09:00",
+ "tv_count": 9,
  "radio_count": 0,
  "programs": [
   {
@@ -67,6 +67,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhQQgZhsAM",
    "program_id": 983915
+  },
+  {
+   "title": "全力！脱力タイムズ　#222　　新感覚の脱力ニュースバラエティ！",
+   "date": "2027-01-08",
+   "start": "03:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEzEaQAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#224　　新感覚の脱力ニュースバラエティ！",
+   "date": "2027-01-08",
+   "start": "03:35",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEzEaUAI",
+   "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ　#230　　新感覚の脱力ニュースバラエティ！",
+   "date": "2027-01-08",
+   "start": "09:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEzE2YAI",
+   "program_id": -1
   }
  ]
 }

@@ -4,30 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-31T05:51:06+09:00",
- "tv_count": 7,
+ "fetched_at": "2026-12-31T16:11:58+09:00",
+ "tv_count": 5,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "このあと開幕！大晦日オールスター体育祭★八村塁！W杯日本代表！柳楽優弥がガチ対決",
-   "date": "2026-12-31",
-   "start": "16:30",
-   "channel": "TBS1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQYy_cAM",
-   "program_id": 1022868
-  },
-  {
-   "title": "大晦日オールスター体育祭★バスケ八村塁＆サッカーW杯代表電撃参戦！柳楽優弥が対決",
-   "date": "2026-12-31",
-   "start": "17:00",
-   "channel": "TBS1",
-   "genre": "スポーツ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQYy_wAM",
-   "program_id": 903746
-  },
   {
    "title": "フットンダ王決定戦２０２７【Ｍ－１王者参戦！王者・真空川北は初の４回優勝か】🈓",
    "date": "2027-01-01",

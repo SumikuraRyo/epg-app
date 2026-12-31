@@ -4,30 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-31T05:52:54+09:00",
- "tv_count": 10,
+ "fetched_at": "2026-12-31T16:13:54+09:00",
+ "tv_count": 8,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "新しいカギ　超大晦日かくれんぼＳＰ！杉咲花・亀梨和也・間宮祥太朗隠れきれるか🈑🈓",
-   "date": "2026-12-31",
-   "start": "18:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQgfhEAM",
-   "program_id": 629888
-  },
-  {
-   "title": "ツッコミスター年またぎ【粗品が本気で向き合うツッコミ芸人Ｎｏ．１決定戦】🈑🈓",
-   "date": "2026-12-31",
-   "start": "22:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQgfhIAM",
-   "program_id": 1009313
-  },
   {
    "title": "正月映画大百科２０２７",
    "date": "2027-01-01",

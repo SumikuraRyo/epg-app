@@ -4,30 +4,10 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-31T05:51:50+09:00",
+ "fetched_at": "2026-12-31T16:12:46+09:00",
  "tv_count": 11,
  "radio_count": 0,
  "programs": [
-  {
-   "title": "ドッキリ大晦日 千鳥＆直美の泥棒だらけの美術館🈑橋本環奈＆一ノ瀬ワタル＆広瀬すず",
-   "date": "2026-12-31",
-   "start": "18:00",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQQMGEAM",
-   "program_id": 1022637
-  },
-  {
-   "title": "いろはに千鳥🈑▽番組１０年目に突入！千鳥の二人に必要なもの",
-   "date": "2026-12-31",
-   "start": "22:00",
-   "channel": "チバテレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amfmw4BKUAM",
-   "program_id": 161597
-  },
   {
    "title": "いろはに千鳥🈑🅂🈞",
    "date": "2027-01-03",
@@ -117,6 +97,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhWw4BioAM",
    "program_id": 161597
+  },
+  {
+   "title": "千鳥のクセスゴ！　#95　2時間SP",
+   "date": "2027-01-08",
+   "start": "20:00",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEzEcAAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥のクセスゴ！　#96　2時間SP",
+   "date": "2027-01-08",
+   "start": "21:40",
+   "channel": "フジテレビONE",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEzEcEAI",
+   "program_id": -1
   }
  ]
 }

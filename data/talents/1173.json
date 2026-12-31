@@ -4,9 +4,9 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-31T05:51:29+09:00",
+ "fetched_at": "2026-12-31T16:12:22+09:00",
  "tv_count": 6,
- "radio_count": 2,
+ "radio_count": 1,
  "programs": [
   {
    "title": "有吉くんの正直さんぽ新春ＳＰ　ｉｎ富山【氷見・高岡の絶品冬グルメを満喫！】🈑",
@@ -69,23 +69,13 @@
    "program_id": 765201
   },
   {
-   "title": "第52回 ラジオ・チャリティ・ミュージックソン（18時～21時）",
-   "date": "2026-12-24",
-   "start": "18:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14358871",
-   "program_id": null
-  },
-  {
    "title": "JUNK おぎやはぎのメガネびいき",
-   "date": "2026-12-25",
+   "date": "2027-01-08",
    "start": "01:00",
    "channel": "TBSラジオ",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14375154",
+   "event_url": "https://bangumi.org/radio_events/r_14427096",
    "program_id": null
   }
  ]
