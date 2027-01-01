@@ -4,8 +4,8 @@
  "reading": "オギヤハギ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1173",
- "fetched_at": "2026-12-31T16:12:22+09:00",
- "tv_count": 6,
+ "fetched_at": "2027-01-01T06:14:17+09:00",
+ "tv_count": 7,
  "radio_count": 1,
  "programs": [
   {
@@ -67,6 +67,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAQIHo0AM",
    "program_id": 765201
+  },
+  {
+   "title": "ＤａｙＤａｙ．【MCは武田真一と山里亮太！情報＆エンタメ＆おしゃべり】🈑",
+   "date": "2027-01-08",
+   "start": "09:00",
+   "channel": "日テレ1",
+   "genre": "情報／ワイドショー",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgQQMQoAM",
+   "program_id": 786693
   },
   {
    "title": "JUNK おぎやはぎのメガネびいき",

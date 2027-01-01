@@ -4,50 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2026-12-31T16:12:51+09:00",
- "tv_count": 16,
+ "fetched_at": "2027-01-01T06:14:43+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "🈑OmOセレクション Y-tube大賞 Thursday #39",
-   "date": "2027-01-01",
-   "start": "03:30",
-   "channel": "ＢＳよしもと",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwEJp7wAE",
-   "program_id": 1009698
-  },
-  {
-   "title": "新春！爆笑ヒットパレード２０２７〜祝！放送６０回〜新年初笑いを生放送でお届け！🈑",
-   "date": "2027-01-01",
-   "start": "07:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQgfkgAM",
-   "program_id": 6037
-  },
-  {
-   "title": "かまいたちの知らんけど「かまいたち、ダイアン津田、銀シャリ」#188",
-   "date": "2027-01-01",
-   "start": "09:00",
-   "channel": "GAORA SPORTS",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwD-eU8AI",
-   "program_id": -1
-  },
-  {
-   "title": "新春！爆笑ヒットパレード２０２７〜祝！放送６０回〜新年初笑いを生放送でお届け！🈑",
-   "date": "2027-01-01",
-   "start": "13:50",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQgfkoAM",
-   "program_id": 6037
-  },
   {
    "title": "ＧＲＡＮＤ３【芸人最強オリジナルトリオ決定戦】新ネタ＆大喜利で競う新たな大会",
    "date": "2027-01-02",
@@ -149,6 +109,16 @@
    "program_id": 685124
   },
   {
+   "title": "川島・山内のマンガ沼★妄想企画！マンガ沼的“夢のナイン”を作ろう！",
+   "date": "2027-01-08",
+   "start": "02:05",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgQQMQMAM",
+   "program_id": 630960
+  },
+  {
    "title": "かまいたちの知らんけど「かまいたち、笑い飯西田、NON STYLE井上」#189",
    "date": "2027-01-08",
    "start": "09:00",
@@ -167,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhgD-egoAI",
    "program_id": -1
+  },
+  {
+   "title": "🈑かまいたちの掟 #244",
+   "date": "2027-01-08",
+   "start": "22:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEJqscAE",
+   "program_id": 712591
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

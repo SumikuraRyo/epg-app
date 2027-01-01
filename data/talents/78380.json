@@ -4,20 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2026-12-31T16:12:59+09:00",
- "tv_count": 10,
+ "fetched_at": "2027-01-01T06:14:50+09:00",
+ "tv_count": 12,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "かのサンド増刊号◆新春！葛飾柴又で国仲涼子と帝釈天参道グルメ堪能！絶品うなぎも！",
-   "date": "2027-01-01",
-   "start": "05:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQgfkYAM",
-   "program_id": 924003
-  },
   {
    "title": "上沼×サンドの最幸運グランプリ２０２７🈑🈓",
    "date": "2027-01-01",
@@ -107,6 +97,36 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhQQQMPgAM",
    "program_id": 457374
+  },
+  {
+   "title": "ウワサのお客さま▼新春ＳＰ！レジェンド寮母＆力士がコストコ集結！新年初ちゃんこ🈑",
+   "date": "2027-01-08",
+   "start": "19:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgQgfvgAM",
+   "program_id": 549331
+  },
+  {
+   "title": "🈑サンド伊達のコロッケあがってます▼伊達ちゃんおかえり！手塚治虫が愛したコロッケ",
+   "date": "2027-01-08",
+   "start": "22:00",
+   "channel": "BS-TBS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgChJUMAE",
+   "program_id": 714636
+  },
+  {
+   "title": "🈑サンド伊達のコロッケあがってます▼伊達ちゃんおかえり！手塚治虫が愛したコロッケ",
+   "date": "2027-01-08",
+   "start": "22:00",
+   "channel": "ＢＳ-ＴＢＳ ４Ｋ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgChJXoBQ",
+   "program_id": 717096
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

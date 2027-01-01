@@ -4,30 +4,10 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2026-12-31T16:11:58+09:00",
- "tv_count": 5,
+ "fetched_at": "2027-01-01T06:13:54+09:00",
+ "tv_count": 3,
  "radio_count": 3,
  "programs": [
-  {
-   "title": "フットンダ王決定戦２０２７【Ｍ－１王者参戦！王者・真空川北は初の４回優勝か】🈓",
-   "date": "2027-01-01",
-   "start": "01:59",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQQMGQAM",
-   "program_id": 698322
-  },
-  {
-   "title": "新春！爆笑ヒットパレード２０２７〜祝！放送６０回〜新年初笑いを生放送でお届け！🈑",
-   "date": "2027-01-01",
-   "start": "07:00",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQgfkgAM",
-   "program_id": 6037
-  },
   {
    "title": "それＳｎｏｗ　Ｍａｎにやらせて下さい★新春フレンドパーク４時間SP🈑🈓",
    "date": "2027-01-02",

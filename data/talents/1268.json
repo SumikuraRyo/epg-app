@@ -4,8 +4,8 @@
  "reading": "トコロ ジョージ",
  "group": "",
  "source_url": "https://bangumi.org/talents/1268",
- "fetched_at": "2026-12-31T16:13:31+09:00",
- "tv_count": 10,
+ "fetched_at": "2027-01-01T06:15:21+09:00",
+ "tv_count": 11,
  "radio_count": 0,
  "programs": [
   {
@@ -107,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhQQAIPYAM",
    "program_id": 718659
+  },
+  {
+   "title": "所でナンじゃこりゃ!?【鬼滅の刃の世界＆令和の軍艦島大発見！禁断ゾーンに潜入SP】🈑",
+   "date": "2027-01-08",
+   "start": "19:25",
+   "channel": "テレ東",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgQwKIAAM",
+   "program_id": 154667
   }
  ]
 }

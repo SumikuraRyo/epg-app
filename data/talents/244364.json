@@ -4,20 +4,10 @@
  "reading": "シモフリミョウジョウ",
  "group": "",
  "source_url": "https://bangumi.org/talents/244364",
- "fetched_at": "2026-12-31T16:13:54+09:00",
+ "fetched_at": "2027-01-01T06:15:44+09:00",
  "tv_count": 8,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "正月映画大百科２０２７",
-   "date": "2027-01-01",
-   "start": "13:15",
-   "channel": "tvk1",
-   "genre": "映画",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/Amf2A4EgUAM",
-   "program_id": 694583
-  },
   {
    "title": "霜降り明星せいやのスーパーキングTVお正月を探そう　30分拡大SP　★せいやの新春芸",
    "date": "2027-01-02",
@@ -87,6 +77,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhQQQMOgAM",
    "program_id": 950276
+  },
+  {
+   "title": "🈑霜降り明星のあてみなげ #78",
+   "date": "2027-01-08",
+   "start": "22:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEJqsYAE",
+   "program_id": 935896
   },
   {
    "title": "オールナイトニッポン",

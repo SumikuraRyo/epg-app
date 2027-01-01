@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2026-12-31T16:12:46+09:00",
- "tv_count": 11,
+ "fetched_at": "2027-01-01T06:14:38+09:00",
+ "tv_count": 12,
  "radio_count": 0,
  "programs": [
   {
@@ -97,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhWw4BioAM",
    "program_id": 161597
+  },
+  {
+   "title": "🈑いろはに千鳥 #241 ロケ恒例！居酒屋打ち上げ企画",
+   "date": "2027-01-08",
+   "start": "19:30",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgEJqsMAE",
+   "program_id": 712901
   },
   {
    "title": "千鳥のクセスゴ！　#95　2時間SP",

@@ -4,8 +4,8 @@
  "reading": "アリタ テッペイ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1503",
- "fetched_at": "2026-12-31T16:12:37+09:00",
- "tv_count": 9,
+ "fetched_at": "2027-01-01T06:14:31+09:00",
+ "tv_count": 10,
  "radio_count": 0,
  "programs": [
   {
@@ -97,6 +97,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhgEzE2YAI",
    "program_id": -1
+  },
+  {
+   "title": "全力！脱力タイムズ【さらば森田＆杉咲花▼もう、いいです！わたし帰ります⁉】🈑🈖",
+   "date": "2027-01-08",
+   "start": "23:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhgQgZmIAM",
+   "program_id": 239387
   }
  ]
 }

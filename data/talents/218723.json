@@ -4,20 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2026-12-31T16:12:07+09:00",
- "tv_count": 19,
+ "fetched_at": "2027-01-01T06:14:01+09:00",
+ "tv_count": 18,
  "radio_count": 21,
  "programs": [
-  {
-   "title": "ＣＤＴＶライブ！ライブ！年越しカウントダウンFes.★総勢75組が大集結！🈑🈓",
-   "date": "2026-12-31",
-   "start": "23:45",
-   "channel": "TBS1",
-   "genre": "音楽",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfgQYzJwAM",
-   "program_id": 581065
-  },
   {
    "title": "伊藤かりんのアナログゲーム同好会season３ #3",
    "date": "2027-01-01",
@@ -259,16 +249,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！ 24時～25時",
-   "date": "2026-12-29",
-   "start": "00:00",
-   "channel": "文化放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14390156",
-   "program_id": null
-  },
-  {
    "title": "レコメン！",
    "date": "2026-12-29",
    "start": "00:00",
@@ -276,6 +256,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14384598",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！ 24時～25時",
+   "date": "2026-12-29",
+   "start": "00:00",
+   "channel": "文化放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14390156",
    "program_id": null
   },
   {
@@ -299,16 +289,6 @@
    "program_id": null
   },
   {
-   "title": "乃木坂46のオールナイトニッポン",
-   "date": "2026-12-31",
-   "start": "01:00",
-   "channel": "ニッポン放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14391431",
-   "program_id": null
-  },
-  {
    "title": "オールナイトニッポン",
    "date": "2026-12-31",
    "start": "01:00",
@@ -316,6 +296,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14384646",
+   "program_id": null
+  },
+  {
+   "title": "乃木坂46のオールナイトニッポン",
+   "date": "2026-12-31",
+   "start": "01:00",
+   "channel": "ニッポン放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14391431",
    "program_id": null
   },
   {
