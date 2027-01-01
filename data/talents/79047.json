@@ -4,8 +4,8 @@
  "reading": "チドリ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79047",
- "fetched_at": "2027-01-01T06:14:38+09:00",
- "tv_count": 12,
+ "fetched_at": "2027-01-01T16:31:30+09:00",
+ "tv_count": 13,
  "radio_count": 0,
  "programs": [
   {
@@ -126,6 +126,16 @@
    "genre": "バラエティ",
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhgEzEcEAI",
+   "program_id": -1
+  },
+  {
+   "title": "千鳥の相席食堂 #308",
+   "date": "2027-01-09",
+   "start": "02:00",
+   "channel": "スカイA",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwD6eaMAI",
    "program_id": -1
   }
  ]

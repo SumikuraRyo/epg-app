@@ -4,30 +4,10 @@
  "reading": "サンドウィッチマン",
  "group": "",
  "source_url": "https://bangumi.org/talents/78380",
- "fetched_at": "2027-01-01T06:14:50+09:00",
- "tv_count": 12,
+ "fetched_at": "2027-01-01T16:31:43+09:00",
+ "tv_count": 11,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "上沼×サンドの最幸運グランプリ２０２７🈑🈓",
-   "date": "2027-01-01",
-   "start": "14:20",
-   "channel": "日テレ1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQQMGgAM",
-   "program_id": 968259
-  },
-  {
-   "title": "バナナサンド元日SP★M!LK全員集合＆Adoハモリ我慢＆豪華俳優が対抗戦🈖🈑🈓",
-   "date": "2027-01-01",
-   "start": "17:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQYzCYAM",
-   "program_id": 566326
-  },
   {
    "title": "新春！朝まで帰れま１０　大人気ファミレス＆牛丼チェーンに今旬芸能人が挑戦ＳＰ🈑",
    "date": "2027-01-02",
@@ -127,6 +107,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhgChJXoBQ",
    "program_id": 717096
+  },
+  {
+   "title": "帰れマンデー見っけ隊！！　傑作選🈑",
+   "date": "2027-01-09",
+   "start": "11:00",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwQoaRsAM",
+   "program_id": -1
   },
   {
    "title": "サンドウィッチマン ザ・ラジオショー サタデー",

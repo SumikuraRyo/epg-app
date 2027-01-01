@@ -4,30 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2027-01-01T06:15:52+09:00",
- "tv_count": 18,
+ "fetched_at": "2027-01-01T16:32:46+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "爆買い☆スター恩返し　ミセス藤澤＆チョコプラ長田が故郷で元日から爆買いＳＰ🈑",
-   "date": "2027-01-01",
-   "start": "14:50",
-   "channel": "フジテレビ",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmfwQgfksAM",
-   "program_id": 563536
-  },
-  {
-   "title": "ＧＲＡＮＤ３【芸人最強オリジナルトリオ決定戦】新ネタ＆大喜利で競う新たな大会",
-   "date": "2027-01-02",
-   "start": "00:10",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgAQYzDUAM",
-   "program_id": 1003497
-  },
   {
    "title": "いくらかわかる金？9日（土）3時間SP★春日デカ盛りグルメに鈴木亮平大興奮！🈑",
    "date": "2027-01-02",
@@ -189,16 +169,6 @@
    "program_id": -1
   },
   {
-   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281128",
-   "program_id": null
-  },
-  {
    "title": "オードリーのオールナイトニッポン",
    "date": "2026-12-27",
    "start": "01:00",
@@ -206,6 +176,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14366269",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2026-12-27",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14281128",
    "program_id": null
   }
  ]

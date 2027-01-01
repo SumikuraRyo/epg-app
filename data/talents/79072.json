@@ -4,8 +4,8 @@
  "reading": "ダイアン",
  "group": "",
  "source_url": "https://bangumi.org/talents/79072",
- "fetched_at": "2027-01-01T06:16:00+09:00",
- "tv_count": 8,
+ "fetched_at": "2027-01-01T16:32:55+09:00",
+ "tv_count": 9,
  "radio_count": 2,
  "programs": [
   {
@@ -87,6 +87,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhXQ4JNYAM",
    "program_id": 717027
+  },
+  {
+   "title": "🈑ダイアンのガチで！ごめんやす #242",
+   "date": "2027-01-09",
+   "start": "09:00",
+   "channel": "ＢＳよしもと",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwEJqtsAE",
+   "program_id": 718746
   },
   {
    "title": "ダイアンのＴＯＫＹＯ ＳＴＹＬＥ",

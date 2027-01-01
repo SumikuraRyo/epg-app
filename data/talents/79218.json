@@ -4,20 +4,10 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2027-01-01T06:14:43+09:00",
+ "fetched_at": "2027-01-01T16:31:35+09:00",
  "tv_count": 14,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "ＧＲＡＮＤ３【芸人最強オリジナルトリオ決定戦】新ネタ＆大喜利で競う新たな大会",
-   "date": "2027-01-02",
-   "start": "00:10",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgAQYzDUAM",
-   "program_id": 1003497
-  },
   {
    "title": "🈑OmOセレクション Y-tube大賞 Friday #39",
    "date": "2027-01-02",
@@ -147,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhgEJqscAE",
    "program_id": 712591
+  },
+  {
+   "title": "かまいたちの知らんけど「お正月同期旅 未公開SP」#205",
+   "date": "2027-01-09",
+   "start": "12:00",
+   "channel": "GAORA SPORTS",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwD-eiQAI",
+   "program_id": -1
   },
   {
    "title": "かまいたちのヘイ！タクシー！",
