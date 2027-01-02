@@ -4,8 +4,8 @@
  "reading": "ラランド",
  "group": "",
  "source_url": "https://bangumi.org/talents/346743",
- "fetched_at": "2027-01-01T16:30:42+09:00",
- "tv_count": 3,
+ "fetched_at": "2027-01-02T05:40:56+09:00",
+ "tv_count": 4,
  "radio_count": 3,
  "programs": [
   {
@@ -37,6 +37,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhAQQMOAAM",
    "program_id": 916452
+  },
+  {
+   "title": "🈟ドラマ２５「8月31日のロングサマー」　第1話【ループ脱出方法は…童貞卒業!?】🈑",
+   "date": "2027-01-09",
+   "start": "00:52",
+   "channel": "テレ東",
+   "genre": "ドラマ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwQwIwoAM",
+   "program_id": 1024204
   },
   {
    "title": "ラランド・ツキの兎",

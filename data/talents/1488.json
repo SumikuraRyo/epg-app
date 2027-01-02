@@ -4,8 +4,8 @@
  "reading": "ウエダ シンヤ",
  "group": "くりぃむしちゅー",
  "source_url": "https://bangumi.org/talents/1488",
- "fetched_at": "2027-01-01T16:31:00+09:00",
- "tv_count": 6,
+ "fetched_at": "2027-01-02T05:41:12+09:00",
+ "tv_count": 8,
  "radio_count": 0,
  "programs": [
   {
@@ -67,6 +67,26 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhQQgZhsAM",
    "program_id": 983915
+  },
+  {
+   "title": "土曜くりぃむ雑学　傑作選🈑",
+   "date": "2027-01-09",
+   "start": "15:30",
+   "channel": "テレビ朝日",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwQoaQcAM",
+   "program_id": 1018338
+  },
+  {
+   "title": "Ｇｏｉｎｇ！箱根駅伝舞台裏SP！優勝校を井桁直撃▼独占密着！巨人エース戸郷翔征🈑",
+   "date": "2027-01-09",
+   "start": "23:55",
+   "channel": "日テレ1",
+   "genre": "スポーツ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwQQMTkAM",
+   "program_id": 554
   }
  ]
 }

@@ -4,30 +4,10 @@
  "reading": "ノギザカフォーティーシックス",
  "group": "",
  "source_url": "https://bangumi.org/talents/218723",
- "fetched_at": "2027-01-01T16:30:51+09:00",
- "tv_count": 17,
+ "fetched_at": "2027-01-02T05:41:05+09:00",
+ "tv_count": 16,
  "radio_count": 19,
  "programs": [
-  {
-   "title": "VIVANT AKASAKA MISSION 拡大版",
-   "date": "2027-01-02",
-   "start": "02:20",
-   "channel": "TBSチャンネル1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgAEoYhQAI",
-   "program_id": -1
-  },
-  {
-   "title": "乃木坂お試し中 #70",
-   "date": "2027-01-02",
-   "start": "10:30",
-   "channel": "TBSチャンネル1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgAEoYRgAI",
-   "program_id": -1
-  },
   {
    "title": "爆笑レッドカーペット〜笑う門には満点大笑い！最新ショートネタ大連発ＳＰ〜🈑🈓",
    "date": "2027-01-02",
@@ -179,6 +159,16 @@
    "program_id": -1
   },
   {
+   "title": "土曜プレミアム・逃走中【Ａぇ末澤＆金メダリスト乃木坂ＡＫＢハンターと対決】🈑🈖🈓",
+   "date": "2027-01-09",
+   "start": "21:00",
+   "channel": "フジテレビ",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmhwQgZpwAM",
+   "program_id": 284
+  },
+  {
    "title": "乃木坂46の「の」",
    "date": "2026-12-27",
    "start": "18:00",
@@ -309,16 +299,6 @@
    "program_id": null
   },
   {
-   "title": "レコメン！",
-   "date": "2027-01-05",
-   "start": "00:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14385106",
-   "program_id": null
-  },
-  {
    "title": "レコメン！ 24時～25時",
    "date": "2027-01-05",
    "start": "00:00",
@@ -326,6 +306,16 @@
    "genre": "",
    "medium": "radio",
    "event_url": "https://bangumi.org/radio_events/r_14426077",
+   "program_id": null
+  },
+  {
+   "title": "レコメン！",
+   "date": "2027-01-05",
+   "start": "00:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14385106",
    "program_id": null
   },
   {
