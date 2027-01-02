@@ -4,8 +4,8 @@
  "reading": "カマイタチ",
  "group": "",
  "source_url": "https://bangumi.org/talents/79218",
- "fetched_at": "2027-01-02T05:41:45+09:00",
- "tv_count": 13,
+ "fetched_at": "2027-01-02T15:15:19+09:00",
+ "tv_count": 14,
  "radio_count": 2,
  "programs": [
   {
@@ -137,6 +137,16 @@
    "medium": "tv",
    "event_url": "https://bangumi.org/tv_events/AmhwD-eiQAI",
    "program_id": -1
+  },
+  {
+   "title": "一茂×かまいたちゲンバ🈑",
+   "date": "2027-01-10",
+   "start": "10:25",
+   "channel": "日テレ1",
+   "genre": "バラエティ",
+   "medium": "tv",
+   "event_url": "https://bangumi.org/tv_events/AmiAQQMUkAM",
+   "program_id": 897923
   },
   {
    "title": "かまいたちのヘイ！タクシー！",

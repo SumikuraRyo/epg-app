@@ -4,20 +4,10 @@
  "reading": "オードリー",
  "group": "",
  "source_url": "https://bangumi.org/talents/1002",
- "fetched_at": "2027-01-02T05:42:50+09:00",
- "tv_count": 17,
+ "fetched_at": "2027-01-02T15:16:29+09:00",
+ "tv_count": 16,
  "radio_count": 2,
  "programs": [
-  {
-   "title": "いくらかわかる金？9日（土）3時間SP★春日デカ盛りグルメに鈴木亮平大興奮！🈑",
-   "date": "2027-01-02",
-   "start": "14:00",
-   "channel": "TBS1",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgAQYzFAAM",
-   "program_id": 1023186
-  },
   {
    "title": "しくじり先生　俺みたいになるな‼　　新春特別授業　宇宙飛行士・野口聡一先生🈑",
    "date": "2027-01-03",
@@ -179,23 +169,23 @@
    "program_id": 832042
   },
   {
-   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
-   "start": "01:00",
-   "channel": "LuckyFM 茨城放送",
-   "genre": "",
-   "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14281128",
-   "program_id": null
-  },
-  {
    "title": "オードリーのオールナイトニッポン",
-   "date": "2026-12-27",
+   "date": "2027-01-10",
    "start": "01:00",
    "channel": "ニッポン放送",
    "genre": "",
    "medium": "radio",
-   "event_url": "https://bangumi.org/radio_events/r_14366269",
+   "event_url": "https://bangumi.org/radio_events/r_14437891",
+   "program_id": null
+  },
+  {
+   "title": "ニチレイプレゼンツ　オードリーのオールナイトニッポン",
+   "date": "2027-01-10",
+   "start": "01:00",
+   "channel": "LuckyFM 茨城放送",
+   "genre": "",
+   "medium": "radio",
+   "event_url": "https://bangumi.org/radio_events/r_14385214",
    "program_id": null
   }
  ]

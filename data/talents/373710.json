@@ -4,19 +4,8 @@
  "reading": "コタケセイギカン",
  "group": "",
  "source_url": "https://bangumi.org/talents/373710",
- "fetched_at": "2027-01-02T05:40:49+09:00",
- "tv_count": 1,
+ "fetched_at": "2027-01-02T15:14:20+09:00",
+ "tv_count": 0,
  "radio_count": 0,
- "programs": [
-  {
-   "title": "新春！お笑い名人寄席【サンド軍VSナイツ軍】爆笑ネタ対決！浅草から初笑いをお届け🈑",
-   "date": "2027-01-02",
-   "start": "15:00",
-   "channel": "テレ東",
-   "genre": "バラエティ",
-   "medium": "tv",
-   "event_url": "https://bangumi.org/tv_events/AmgAQwKEgAM",
-   "program_id": 6066
-  }
- ]
+ "programs": []
 }
